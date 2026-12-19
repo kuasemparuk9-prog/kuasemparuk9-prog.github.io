@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Renungan &amp; I'tibar - KUA Kecamatan Semparuk</title>
+    <title>Air Mata di Meja Akad - Renungan Pernikahan KUA Semparuk</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
@@ -18,182 +18,120 @@
             --bg-body: #f8fafc;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-body); color: var(--text-dark); line-height: 1.65; }
-
-        /* Header Halaman */
-        .page-header {
-            background: linear-gradient(135deg, var(--dark-green), var(--primary-green));
-            color: #ffffff;
-            padding: 3rem 1.5rem 4.5rem;
-            border-bottom: 5px solid var(--gold-accent);
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-body); color: var(--text-dark); line-height: 1.75; }
+        .article-header { background: linear-gradient(135deg, var(--dark-green), var(--primary-green)); color: #ffffff; padding: 3.5rem 1.5rem; text-align: center; border-bottom: 5px solid var(--gold-accent); }
+        .category-badge { display: inline-block; background-color: rgba(255, 255, 255, 0.15); color: #fde68a; padding: 0.35rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; text-transform: uppercase; }
+        .article-header h1 { max-width: 800px; margin: 0 auto 1rem; font-size: 2rem; font-weight: 700; line-height: 1.3; }
+        .article-meta { font-size: 0.9rem; color: #d1fae5; }
+        .container { max-width: 850px; margin: -2rem auto 3rem; background: #ffffff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06); }
+        .intro-box { background-color: var(--light-green); border-left: 4px solid var(--primary-green); padding: 1.25rem 1.5rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem; font-style: italic; color: var(--dark-green); }
+        h2 { color: var(--primary-green); font-size: 1.45rem; margin: 2.25rem 0 1.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--light-green); }
+        .dalil-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .dalil-title { font-weight: 700; color: var(--dark-green); font-size: 1.05rem; margin-bottom: 0.75rem; }
+        .arabic-text { font-family: 'Amiri', serif; font-size: 1.65rem; line-height: 2.2; text-align: right; direction: rtl; color: #0f172a; background-color: #f8fafc; padding: 1rem 1.25rem; border-radius: 8px; margin: 0.75rem 0; border-right: 4px solid var(--gold-accent); }
+        .translation { font-style: italic; color: var(--text-muted); margin-bottom: 0.75rem; font-size: 0.98rem; }
+        .source-tag { font-weight: 600; color: var(--primary-green); font-style: normal; }
+        .itibar-note { background-color: #fffbeb; border: 1px solid #fef3c7; padding: 0.85rem 1.1rem; border-radius: 6px; font-size: 0.95rem; color: #78350f; }
+        .ulama-card { background-color: #f8fafc; border-left: 4px solid var(--gold-accent); padding: 1.35rem 1.5rem; border-radius: 0 8px 8px 0; margin-bottom: 1.25rem; }
+        .ulama-name { font-weight: 700; color: var(--dark-green); margin-bottom: 0.5rem; font-size: 1.05rem; }
+        .btn-back { display: inline-block; margin-top: 2rem; background-color: var(--primary-green); color: #ffffff; text-decoration: none; padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 600; }
+        .btn-back:hover { background-color: var(--dark-green); }
+        footer { text-align: center; padding: 1.5rem; color: var(--text-muted); font-size: 0.9rem; }
+        @media (max-width: 640px) {
+            .article-header h1 { font-size: 1.5rem; }
+            .container { margin: -1.5rem 1rem 2rem; padding: 1.5rem; }
+            .arabic-text { font-size: 1.4rem; }
         }
-        .header-inner { max-width: 1240px; margin: 0 auto; }
-        .breadcrumb { font-size: 0.85rem; color: #a7f3d0; margin-bottom: 0.75rem; }
-        .breadcrumb a { color: #ffffff; text-decoration: none; }
-        .breadcrumb a:hover { text-decoration: underline; }
-        .page-header h1 { font-size: 2.1rem; font-weight: 700; margin-bottom: 0.5rem; }
-        .page-header p { color: #d1fae5; font-size: 1rem; max-width: 680px; }
-
-        /* Grid 4 Kotak Kartu Sejajar */
-        .container { max-width: 1240px; margin: -2.5rem auto 3.5rem; padding: 0 1.5rem; }
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
-        }
-
-        /* Desain Kartu */
-        .card {
-            background: #ffffff;
-            border-radius: 14px;
-            padding: 1.5rem;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
-            border: 1px solid #e2e8f0;
-            display: flex;
-            flex-direction: column;
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(11, 94, 54, 0.12);
-        }
-        .card-badge {
-            align-self: flex-start;
-            background-color: var(--primary-green);
-            color: #ffffff;
-            font-size: 0.72rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            padding: 0.3rem 0.8rem;
-            border-radius: 50px;
-            letter-spacing: 0.5px;
-            margin-bottom: 1.1rem;
-        }
-        .card-icon-box {
-            background-color: var(--light-green);
-            border-radius: 10px;
-            height: 96px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.1rem;
-            color: var(--primary-green);
-        }
-        .card h3 { font-size: 1.08rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.7rem; line-height: 1.4; }
-        .card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.15rem; flex-grow: 1; }
-        .card-meta { font-size: 0.78rem; color: #64748b; margin-bottom: 1.1rem; padding-top: 0.7rem; border-top: 1px solid #f1f5f9; }
-
-        .btn-card {
-            display: block;
-            text-align: center;
-            background-color: var(--primary-green);
-            color: #ffffff;
-            text-decoration: none;
-            padding: 0.7rem 0.9rem;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.88rem;
-            transition: background-color 0.2s;
-        }
-        .btn-card:hover { background-color: var(--dark-green); }
-
-        .back-home-wrap { text-align: center; margin-top: 2.5rem; }
-        .btn-outline {
-            display: inline-block;
-            border: 2px solid var(--primary-green);
-            color: var(--primary-green);
-            text-decoration: none;
-            padding: 0.65rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: all 0.2s;
-        }
-        .btn-outline:hover { background-color: var(--primary-green); color: #ffffff; }
-
-        footer { text-align: center; padding: 1.5rem; color: var(--text-muted); font-size: 0.88rem; }
-
-        @media (max-width: 1024px) { .cards-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media (max-width: 600px) { .cards-grid { grid-template-columns: 1fr; } .page-header h1 { font-size: 1.65rem; } }
     </style>
 </head>
 <body>
 
-    <header class="page-header">
-        <div class="header-inner">
-            <div class="breadcrumb">
-                <a href="index.html">Beranda</a> &rsaquo; Wawasan Syariat &rsaquo; Renungan &amp; I'tibar
-            </div>
-            <h1>4. Renungan, Nasihat &amp; I'tibar Keluarga Sakinah</h1>
-            <p>Kumpulan Nasihat Perkawinan dan Refleksi Keagamaan KUA Kecamatan Semparuk</p>
-        </div>
+    <header class="article-header">
+        <span class="category-badge">Renungan &amp; Nasihat Perkawinan</span>
+        <h1>Air Mata di Meja Akad: Mengambil I'tibar dari Peralihan Tanggung Jawab Wali Nikah</h1>
+        <div class="article-meta">Bidang Kepenghuluan &amp; Penyuluhan Agama &bull; KUA Kecamatan Semparuk</div>
     </header>
 
     <main class="container">
-        <div class="cards-grid">
-
-            <!-- KOTAK 1 -->
-            <article class="card">
-                <span class="card-badge">Nasihat Pernikahan</span>
-                <div class="card-icon-box">
-                    <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
-                    </svg>
-                </div>
-                <h3>1. Hakikat di Balik Kalimat &ldquo;Saya Terima Nikahnya...&rdquo;</h3>
-                <p>Renungan mendalam tentang beratnya perjanjian suci (Mitsaqan Ghalizha) di meja akad dan tanggung jawab besar suami istri setelah pesta usai.</p>
-                <div class="card-meta">KUA Semparuk &bull; 19 Des 2026</div>
-                <a href="renungan-itibar.html" class="btn-card">Baca Selengkapnya &rarr;</a>
-            </article>
-
-            <!-- KOTAK 2 -->
-            <article class="card">
-                <span class="card-badge">Nasihat Pernikahan</span>
-                <div class="card-icon-box">
-                    <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-                        <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/>
-                    </svg>
-                </div>
-                <h3>2. Air Mata di Meja Akad: Peralihan Tanggung Jawab Wali Nikah</h3>
-                <p>Refleksi haru saat seorang ayah melepas putrinya melalui lafaz ijab, perpindahan amanah kepada suami, serta pengingat bakti kepada orang tua.</p>
-                <div class="card-meta">KUA Semparuk &bull; 19 Des 2026</div>
-                <a href="renungan-wali-nikah.html" class="btn-card">Baca Selengkapnya &rarr;</a>
-            </article>
-            <!-- KOTAK 3 -->
-            <article class="card">
-                <span class="card-badge">Nasihat Pernikahan</span>
-                <div class="card-icon-box">
-                    <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-                    </svg>
-                </div>
-                <h3>3. Buku Nikah Bukan Akhir Perjuangan, Melainkan Awal Ujian Kesabaran</h3>
-                <p>Merenungi bahwa akad hanyalah pintu gerbang; hakikat mitsaqan ghalizha diuji saat menghadapi perbedaan sifat, ujian ekonomi, dan dinamika rumah tangga.</p>
-                <div class="card-meta">KUA Semparuk &bull; 19 Des 2026</div>
-                <a href="renungan-ujian-kesabaran.html" class="btn-card">Baca Selengkapnya &rarr;</a>
-            </article>
-
-            <!-- KOTAK 4 -->
-            <article class="card">
-                <span class="card-badge">Nasihat Pernikahan</span>
-                <div class="card-icon-box">
-                    <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
-                        <circle cx="12" cy="12" r="3"/>
-                    </svg>
-                </div>
-                <h3>4. Menjaga Lisan dan Pandangan di Dalam Rumah Tangga</h3>
-                <p>Pelajaran bahwa keretakan rumah tangga sering berawal dari ucapan kasar saat emosi atau membandingkan pasangan di media sosial.</p>
-                <div class="card-meta">KUA Semparuk &bull; 19 Des 2026</div>
-                <a href="renungan-lisan-pandangan.html" class="btn-card">Baca Selengkapnya &rarr;</a>
-            </article>
-
+        <div class="intro-box">
+            <strong>Inti Renungan:</strong> Refleksi tentang momen haru saat seorang ayah atau wali melepas putrinya melalui lafaz ijab, perpindahan tanggung jawab nafkah dan bimbingan agama kepada suami, serta pengingat bagi pengantin agar tidak melupakan bakti kepada orang tua setelah berumah tangga.
         </div>
 
-        <div class="back-home-wrap">
-            <a href="index.html" class="btn-outline">&larr; Kembali ke Beranda KUA Semparuk</a>
+        <h2>1. Dalil Al-Qur'an</h2>
+
+        <div class="dalil-card">
+            <div class="dalil-title">a. Perjanjian Agung (Mitsaqan Ghalizha) dan Peralihan Amanah</div>
+            <div class="arabic-text">وَأَخَذْنَ مِنكُم مِّيثَٰقًا غَلِيظًا</div>
+            <div class="translation">"Dan mereka (istri-istrimu) telah mengambil dari kamu perjanjian yang kuat." <span class="source-tag">(QS. An-Nisa: 21)</span></div>
+            <div class="itibar-note"><strong>I'tibar:</strong> Kata <em>mitsaqan ghalizha</em> menggambarkan betapa berat dan sucinya serah terima amanah antara seorang ayah dan suami. Suami tidak sekadar menikahi seorang wanita, tetapi mengambil alih estafet penjagaan kehormatan dan keselamatan dunia-akhirat seorang anak perempuan yang selama ini dijaga ayahnya.</div>
         </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">b. Tanggung Jawab Suami sebagai Pemimpin dan Penjaga Keluarga</div>
+            <div class="arabic-text">ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَآ أَنفَقُوا۟ مِنْ أَمْوَٰلِهِمْ</div>
+            <div class="translation">"Kaum laki-laki itu adalah pemimpin bagi kaum wanita, oleh karena Allah telah melebihkan sebahagian mereka (laki-laki) atas sebahagian yang lain (wanita), dan karena mereka (laki-laki) telah menafkahkan sebagian dari harta mereka." <span class="source-tag">(QS. An-Nisa: 34)</span></div>
+            <div class="itibar-note"><strong>I'tibar:</strong> Saat lafaz kabul terucap, kewajiban nafkah lahir dan bimbingan ruhani berpindah sepenuhnya ke pundak suami.</div>
+        </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">c. Kewajiban Menjaga Keluarga dari Api Neraka</div>
+            <div class="arabic-text">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ</div>
+            <div class="translation">"Wahai orang-orang yang beriman! Peliharalah dirimu dan keluargamu dari api neraka yang bahan bakarnya adalah manusia dan batu." <span class="source-tag">(QS. At-Tahrim: 6)</span></div>
+        </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">d. Perintah Tetap Berbakti kepada Kedua Orang Tua (Meski Telah Menikah)</div>
+            <div class="arabic-text">وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا</div>
+            <div class="translation">"Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapakmu dengan sebaik-baiknya." <span class="source-tag">(QS. Al-Isra: 23)</span></div>
+        </div>
+        <h2>2. Dalil Hadis Sahih</h2>
+
+        <div class="dalil-card">
+            <div class="dalil-title">a. Pesan Khusus Nabi &#65018; di Padang Arafah (Istri sebagai Amanah Allah)</div>
+            <div class="arabic-text">فَاتَّقُوا اللَّهَ فِي النِّسَاءِ، فَإِنَّكُمْ أَخَذْتُمُوهُنَّ بِأَمَانَةِ اللَّهِ، وَاسْتَحْلَلْتُمْ فُرُوجَهُنَّ بِكَلِمَةِ اللَّهِ</div>
+            <div class="translation">"Bertakwalah kepada Allah dalam memperlakukan para wanita, karena sesungguhnya kalian mengambil mereka dengan amanah Allah, dan kalian menghalalkan kehormatan mereka dengan kalimat Allah." <span class="source-tag">(HR. Muslim no. 1218)</span></div>
+        </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">b. Tanggung Jawab Kepemimpinan yang Akan Dihisab</div>
+            <div class="arabic-text">كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ... وَالرَّجُلُ رَاعٍ فِي أَهْلِهِ وَهُوَ مَسْئُولٌ عَنْ رَعِيَّتِهِ</div>
+            <div class="translation">"Setiap kalian adalah pemimpin, dan setiap kalian akan dimintai pertanggungjawaban atas yang dipimpinnya... Seorang suami adalah pemimpin bagi keluarganya, dan ia akan dimintai pertanggungjawaban atas mereka." <span class="source-tag">(HR. Bukhari no. 893 &amp; Muslim no. 1829)</span></div>
+        </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">c. Larangan Menyia-nyiakan Orang yang Menjadi Tanggungan</div>
+            <div class="arabic-text">كَفَى بِالْمَرْءِ إِثْمًا أَنْ يُضَيِّعَ مَنْ يَقُوتُ</div>
+            <div class="translation">"Cukuplah seseorang dikatakan berdosa apabila ia menyia-nyiakan orang yang menjadi tanggungannya (nafkah dan agamanya)." <span class="source-tag">(HR. Abu Dawud no. 1692; hasan sahih menurut Syekh Al-Albani)</span></div>
+        </div>
+
+        <div class="dalil-card">
+            <div class="dalil-title">d. Pintu Surga Bagi Anak yang Tetap Berbakti kepada Orang Tua</div>
+            <div class="arabic-text">الْوَالِدُ أَوْسَطُ أَبْوَابِ الْجَنَّةِ، فَإِنْ شِئْتَ فَأَضِعْ ذَلِكَ الْبَابَ أَوِ احْفَظْهُ</div>
+            <div class="translation">"Orang tua adalah pintu surga yang paling tengah. Jika engkau mau, silakan sia-siakan pintu itu atau jagalah ia." <span class="source-tag">(HR. Tirmidzi no. 1900 &amp; Ibnu Majah no. 3663; sahih menurut Syekh Al-Albani)</span></div>
+        </div>
+        <h2>3. Perkataan Ulama Salafus Shalih &amp; Kibar Ulama</h2>
+
+        <div class="ulama-card">
+            <div class="ulama-name">Ali bin Abi Thalib radhiyallahu 'anhu (Tafsir QS. At-Tahrim: 6)</div>
+            <p>Ketika menafsirkan ayat <em>"Peliharalah dirimu dan keluargamu dari api neraka"</em>, sahabat Ali bin Abi Thalib berkata: <strong>"أَدِّبُوهُمْ وَعَلِّمُوهُمْ"</strong> (<em>Didiklah mereka dengan adab Islam dan ajarilah mereka ilmu agama</em>). Air mata wali di meja akad adalah bentuk penyerahan estafet pendidikan iman dan adab kepada menantu laki-lakinya.</p>
+        </div>
+
+        <div class="ulama-card">
+            <div class="ulama-name">Imam Al-Qurthubi rahimahullah (Tafsir Al-Jami' li Ahkamil Qur'an)</div>
+            <p>Menjelaskan makna <em>mitsaqan ghalizha</em> (QS. An-Nisa: 21), beliau mengutip penjelasan bahwa perjanjian agung tersebut adalah kalimat Allah saat ijab kabul, di mana seorang wanita keluar dari penjagaan orang tuanya menuju ikatan suaminya atas nama Allah. Maka suami wajib menjaganya dengan cara yang makruf (<em>imsak bi ma'ruf</em>).</p>
+        </div>
+
+        <div class="ulama-card">
+            <div class="ulama-name">Syekh Abdurrahman bin Nashir As-Sa'di rahimahullah (Taisir Al-Karim Ar-Rahman)</div>
+            <p>Saat menafsirkan QS. An-Nisa ayat 34 mengenai kepemimpinan (<em>qiwamah</em>) suami, beliau menjelaskan bahwa laki-laki adalah pemimpin atas wanita dengan mewajibkan mereka menunaikan hak-hak Allah, menjaga diri dari hal-hal yang diharamkan, serta mencukupi mereka dengan nafkah, pakaian, dan tempat tinggal.</p>
+        </div>
+
+        <div class="ulama-card">
+            <div class="ulama-name">Syekh Abdul Aziz bin Baz rahimahullah (Majmu' Fatawa)</div>
+            <p>Beliau sering berpesan kepada pasangan yang baru menikah agar menunaikan hak masing-masing secara adil: suami wajib bersabar membimbing istri dan berbuat baik kepada keluarga istri, sementara istri meskipun wajib taat kepada suami dalam hal yang makruf, <strong>tidak boleh memutus bakti dan silaturahmi kepada kedua orang tuanya</strong> yang telah membesarkannya sejak kecil.</p>
+        </div>
+
+        <a href="renungan.html" class="btn-back">&larr; Kembali ke Daftar Renungan &amp; I'tibar</a>
     </main>
 
     <footer>
