@@ -2996,13 +2996,24 @@ n-btn span.arrow {
     <div style="font-size: 0.7rem; color: #475569; margin-top: 2px;">Akses Cepat Portal KUA Semparuk</div>
   </div>
 
-      <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
-  <div style="margin-top: 14px; display: flex; justify-content: center; align-items: center;">
-    <div style="background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(212, 175, 55, 0.6); border-radius: 30px; padding: 6px 18px; display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #ffffff;">
-      <span>👁️ Total Pengunjung:</span>
-      <span id="kua-visitor-count" style="font-weight: 800; color: #facc15; letter-spacing: 0.5px;">Memuat...</span>
-    </div>
-  </div>
+     <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
+<div style="text-align: center; margin: 20px 0;">
+  <a href="https://hits.sh" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.1); border: 1.5px solid #facc15; padding: 8px 18px; border-radius: 50px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+    
+    <!-- Ikon Mata & Teks -->
+    <span style="color: #ffffff; font-family: sans-serif; font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 6px;">
+      👁️ Total Pengunjung:
+    </span>
+
+    <!-- Badge Angka Otomatis (Hari Ini / Total) -->
+    <img 
+      src="https://hits.sh" 
+      alt="Statistik Pengunjung KUA Semparuk" 
+      style="height: 22px; border-radius: 6px; display: block;"
+    />
+    
+  </a>
+</div>
 
     <script>
     const qrDomain = "api." + "qrserver.com";
