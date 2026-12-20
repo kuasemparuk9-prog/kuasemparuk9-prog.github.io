@@ -1137,7 +1137,6 @@
       }
     }
  <style>
-   <style>
   /* 1. Memunculkan teks di Tabel Agenda Kegiatan (mengatasi color, opacity, visibility, & font-size) */
   .table-wrapper table tbody tr td,
   .table-wrapper table tbody tr td * {
@@ -1328,7 +1327,172 @@
   color: #047857 !important;
   -webkit-text-fill-color: #047857 !important;
 }
-  
+   /* === TAMPILAN BARU AGENDA KEGIATAN === */
+  .agenda-section {
+    position: relative;
+    background-color: #f6efe4 !important;
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(196, 138, 128, 0.28) 0%, transparent 22%),
+      radial-gradient(circle at 100% 0%, rgba(114, 158, 148, 0.25) 0%, transparent 22%),
+      radial-gradient(circle at 0% 100%, rgba(196, 138, 128, 0.25) 0%, transparent 22%),
+      radial-gradient(circle at 100% 100%, rgba(139, 134, 163, 0.25) 0%, transparent 22%),
+      repeating-linear-gradient(45deg, rgba(175, 150, 115, 0.06) 0px, rgba(175, 150, 115, 0.06) 1px, transparent 1px, transparent 16px),
+      repeating-linear-gradient(-45deg, rgba(175, 150, 115, 0.06) 0px, rgba(175, 150, 115, 0.06) 1px, transparent 1px, transparent 16px) !important;
+    padding: 48px 24px !important;
+    border-radius: 20px;
+    border: 1px solid #e4d5c0;
+    max-width: 1100px;
+    margin: 30px auto;
+    box-shadow: 0 8px 24px rgba(130, 110, 80, 0.08);
+  }
+
+  .agenda-header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+
+  .agenda-ornament {
+    color: #9e8c6c !important;
+    font-size: 18px;
+    letter-spacing: 6px;
+    margin-bottom: 6px;
+  }
+
+  .agenda-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1f2d3d !important;
+    -webkit-text-fill-color: #1f2d3d !important;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+  }
+
+  .agenda-header p {
+    font-size: 15px;
+    color: #4a5568 !important;
+    -webkit-text-fill-color: #4a5568 !important;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  .agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+  }
+
+  .agenda-card {
+    position: relative;
+    background-color: #ffffff !important;
+    border-radius: 16px;
+    padding: 24px 20px 18px 24px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ede4d7;
+    border-left: 6px solid #3d8b85 !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .agenda-card:nth-child(4n+2) { border-left-color: #565278 !important; }
+  .agenda-card:nth-child(4n+3) { border-left-color: #c77d63 !important; }
+  .agenda-card:nth-child(4n+4) { border-left-color: #c29b40 !important; }
+
+  .agenda-number {
+    position: absolute;
+    top: -12px;
+    left: -12px;
+    width: 32px;
+    height: 32px;
+    background-color: #3d8b85 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  }
+
+  .agenda-card:nth-child(4n+2) .agenda-number { background-color: #565278 !important; }
+  .agenda-card:nth-child(4n+3) .agenda-number { background-color: #c77d63 !important; }
+  .agenda-card:nth-child(4n+4) .agenda-number { background-color: #c29b40 !important; }
+
+  .agenda-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+
+  .agenda-date {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2d3d !important;
+    -webkit-text-fill-color: #1f2d3d !important;
+  }
+
+  .agenda-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .badge-kua-akad { background-color: #c98a88 !important; }
+  .badge-kua-rakor { background-color: #6b9ac4 !important; }
+  .badge-kua-bp4 { background-color: #d68c65 !important; }
+
+  .agenda-body {
+    background-color: #fbf8f3 !important;
+    border: 1px solid #efe7db;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #2d3748 !important;
+    -webkit-text-fill-color: #2d3748 !important;
+    margin-bottom: 16px;
+  }
+
+  .agenda-card:nth-child(4) .agenda-body {
+    columns: 2;
+    column-gap: 16px;
+  }
+
+  .agenda-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 13px;
+    color: #4a5568 !important;
+    border-top: 1px dashed #e2d8c8;
+    padding-top: 12px;
+    line-height: 1.5;
+  }
+
+  .agenda-footer strong {
+    color: #2d3748 !important;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+  }
+
+  @media (max-width: 600px) {
+    .agenda-section { padding: 32px 14px !important; }
+    .agenda-header h1 { font-size: 22px; }
+    .agenda-card:nth-child(4) .agenda-body { columns: 1; }
+  }
+ 
 </style>
 
 <script>
