@@ -1492,7 +1492,14 @@
     .agenda-header h1 { font-size: 22px; }
     .agenda-card:nth-child(4) .agenda-body { columns: 1; }
   }
- 
+   /* Mencegah teks terpotong pada kartu dengan daftar panjang */
+  .agenda-card,
+  .agenda-body {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
 </style>
 
 <script>
