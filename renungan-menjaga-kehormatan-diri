@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menjaga Kehormatan Diri: Bahaya Hamil di Luar Nikah dan Jalan Keselamatan</title>
+    <style>
+        :root {
+            --primary: #1b4332;
+            --secondary: #2d6a4f;
+            --accent: #d4a373;
+            --bg-light: #f8f9fa;
+            --text-dark: #212529;
+            --text-muted: #5c636a;
+            --box-bg: #eef5f0;
+            --border-color: #cde0d5;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        header {
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .category-badge {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: #ffffff;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            line-height: 1.3;
+            margin: 10px 0;
+        }
+        .meta-info {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.45rem;
+            margin-top: 35px;
+            padding-left: 12px;
+            border-left: 4px solid var(--accent);
+        }
+        h3 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-top: 25px;
+        }
+        p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+        .arabic-quote {
+            background-color: var(--box-bg);
+            border-right: 4px solid var(--primary);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        .arabic-text {
+            font-family: 'Traditional Arabic', 'Amiri', serif;
+            font-size: 1.65rem;
+            text-align: right;
+            direction: rtl;
+            color: var(--primary);
+            line-height: 2;
+            margin-bottom: 10px;
+        }
+        .translation {
+            font-style: italic;
+            color: #333;
+            font-size: 0.98rem;
+            margin: 0;
+        }
+        .highlight-box {
+            background-color: #fff9f0;
+            border: 1px solid #f0d9b5;
+            border-left: 5px solid var(--accent);
+            padding: 18px 22px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        .fiqh-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95rem;
+        }
+        .fiqh-table th, .fiqh-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .fiqh-table th {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+        .fiqh-table tr:nth-child(even) {
+            background-color: #f4f8f5;
+        }
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            h1 {
+                font-size: 1.55rem;
+            }
+            .arabic-text {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="category-badge">Wawasan Syariat &amp; Bimbingan Keluarga</span>
+        <h1>Menjaga Kehormatan Diri: Bahaya Hamil di Luar Nikah dan Jalan Keselamatan</h1>
+        <div class="meta-info">Rubrik Edukasi Pra-Nikah &amp; Kajian Fikih Munakahat | Kantor Urusan Agama (KUA)</div>
+    </header>
+
+    <section id="mukadimah">
+        <p>Kehormatan diri (<em>al-'iffah</em>) adalah mahkota termahal yang dianugerahkan Allah Subhanahu wa Ta'ala kepada setiap insan. Dalam pandangan Islam, menjaga kesucian nasab dan kehormatan keluarga merupakan salah satu dari lima tujuan utama syariat (<em>Maqashid asy-Syari'ah</em>), yakni <em>Hifzhun Nasl</em> (menjaga keturunan). Ketika benteng kehormatan ini runtuh akibat pergaulan bebas, dampaknya tidak hanya menimpa dua insan yang berbuat khilaf, tetapi juga merembet pada masa depan anak yang tidak berdosa, kehormatan keluarga besar, hingga tatanan sosial masyarakat.</p>
+
+        <p>Fenomena hamil di luar nikah sering kali berawal dari meremehkan pintu-pintu kemaksiatan: khalwat (berdua-duaan), ikhtilat (bercampur baur tanpa batas), hingga pandangan mata yang tidak terjaga. Oleh karena itu, Al-Qur'an tidak sekadar melarang perbuatan zina, melainkan melarang segala jalan yang mendekatinya.</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">وَلَا تَقْرَبُوا الزِّنَىٰ ۖ إِنَّهُ كَانَ فَاحِشَةً وَسَاءَ سَبِيلًا</div>
+            <p class="translation">"Dan janganlah kamu mendekati zina; sesungguhnya zina itu adalah suatu perbuatan yang keji dan suatu jalan yang buruk." (QS. Al-Isra' [17]: 32)</p>
+        </div>
+
+        <div class="highlight-box">
+            <strong>Renungan Batin bagi Calon Pengantin dan Orang Tua:</strong><br>
+            Pernikahan dalam Islam adalah perjanjian yang amat kokoh (<em>mitsaqan ghalizha</em>). Jangan sampai gerbang suci rumah tangga diawali dengan pelanggaran terhadap batas-batas Allah. Sebab, keberkahan sebuah keluarga sangat bergantung pada kesucian awal mula ia dibangun.
+        </div>
+    </section>
+    <section id="madzhab-hanbali">
+        <h2>1. Pandangan Imam Ahmad bin Hanbal Rahimahullah dan Para Ulama yang Mengikutinya</h2>
+
+        <p>Dalam khazanah fikih Islam, <strong>Imam Ahmad bin Hanbal</strong> <em>rahimahullah</em> (wafat 241 H) beserta para ulama besar dalam mazhab Hanbali dikenal memiliki sikap yang sangat tegas dan penuh kehati-hatian (<em>ihtiyath</em>) dalam menjaga kesucian nasab serta menutup pintu perzinaan. Menurut pandangan mazhab ini, wanita yang berzina dan hamil tidak boleh langsung dinikahkan begitu saja—baik dengan laki-laki yang menghamilinya maupun dengan laki-laki lain—kecuali apabila terpenuhi <strong>dua syarat mutlak</strong>.</p>
+
+        <h3>Dua Syarat Mutlak Menurut Imam Ahmad bin Hanbal</h3>
+        <ol>
+            <li>
+                <strong>Selesai Masa 'Iddah atau Istibra' (Kosongnya Rahim):</strong><br>
+                Apabila wanita tersebut dalam keadaan hamil akibat zina, maka ia wajib menunggu hingga <strong>melahirkan kandungannya</strong>. Jika tidak hamil, ia wajib menjalani masa <em>istibra'</em> (menunggu minimal satu kali masa haid, atau menurut sebagian riwayat dalam mazhab selama tiga kali masa suci/haid) untuk memastikan rahimnya benar-benar bersih. Akad nikah yang dilangsungkan sebelum ia melahirkan atau sebelum selesai masa <em>istibra'</em> dihukumi <strong>tidak sah (batil)</strong>.
+            </li>
+            <li>
+                <strong>Taubat Nasuha yang Sungguh-Sungguh:</strong><br>
+                Baik pihak laki-laki maupun perempuan yang terjerumus dalam perzinaan wajib bertaubat kepada Allah dengan taubat yang tulus (<em>taubatan nashuha</em>), menyesali perbuatannya, dan bertekad tidak mengulanginya. Selama keduanya belum bertaubat dan masih menganggap ringan dosa zina, haram hukumnya melangsungkan pernikahan di antara mereka.
+            </li>
+        </ol>
+
+        <h3>Dalil-Dalil yang Dijadikan Landasan Mazhab Hanbali</h3>
+        <p>Imam Ahmad bin Hanbal dan para pengikutnya membangun pendapat ini di atas dalil-dalil yang sangat kuat dari Al-Qur'an, Hadis Nabi shallallahu 'alaihi wa sallam, serta atsar para sahabat:</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">الزَّانِي لَا يَنكِحُ إِلَّا زَانِيَةً أَوْ مُشْرِكَةً وَالزَّانِيَةُ لَا يَنكِحُهَا إِلَّا زَانٍ أَوْ مُشْرِكٌ ۚ وَحُرِّمَ ذَٰلِكَ عَلَى الْمُؤْمِنِينَ</div>
+            <p class="translation">"Laki-laki yang berzina tidak mengawini melainkan perempuan yang berzina, atau perempuan yang musyrik; dan perempuan yang berzina tidak dikawini melainkan oleh laki-laki yang berzina atau laki-laki musyrik, dan yang demikian itu diharamkan atas orang-orang yang mukmin." (QS. An-Nur: 3)</p>
+        </div>
+
+        <p>Selain ayat di atas, Imam Ahmad berhujjah dengan sabda Rasulullah <em>shallallahu 'alaihi wa sallam</em> mengenai larangan mencampurkan benih pernikahan yang sah dengan benih kehamilan yang tidak sah:</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">لَا يَحِلُّ لِامْرِئٍ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ أَنْ يَسْقِيَ مَاءَهُ زَرْعَ غَيْرِهِ</div>
+            <p class="translation">"Tidak halal bagi seorang laki-laki yang beriman kepada Allah dan hari akhir untuk menyiramkan airnya (benih/mani) pada tanaman milik orang lain (janin yang bukan dari pernikahan sah)." (HR. Abu Dawud no. 2158 dan At-Tirmidzi no. 1131, dinilai hasan oleh para ulama hadis)</p>
+        </div>
+
+        <h3>Penjelasan Para Ulama Pengikut Imam Ahmad</h3>
+        <ul>
+            <li>
+                <strong>Imam Ibnu Qudamah al-Maqdisi</strong> <em>rahimahullah</em> dalam kitab induk mazhab Hanbali, <em>Al-Mughni</em> (7/108), menegaskan: <em>"Apabila seorang wanita berzina, maka tidak halal bagi laki-laki yang mengetahui keadaan tersebut untuk menikahinya kecuali dengan dua syarat: pertama, selesainya masa 'iddah (jika hamil, 'iddahnya adalah hingga melahirkan); dan kedua, ia telah bertaubat dari perbuatan zinanya."</em>
+            </li>
+            <li>
+                <strong>Syaikhul Islam Ibnu Taimiyah</strong> <em>rahimahullah</em> dan muridnya, <strong>Imam Ibnu Qayyim al-Jauziyyah</strong> <em>rahimahullah</em> (dalam <em>Zadul Ma'ad</em> dan <em>I'lamul Muwaqqi'in</em>), mendukung penuh pendapat Imam Ahmad ini. Ibnu Qayyim menjelaskan bahwa menyatukan air mani pernikahan yang halal dengan air mani zina yang haram di dalam satu rahim adalah sesuatu yang ditolak oleh fitrah syariat, sehingga rahim wajib dikosongkan terlebih dahulu hingga kelahiran bayi.
+            </li>
+            <li>
+                <strong>Pandangan Sahabat Nabi:</strong> Pendapat ini juga selaras dengan fatwa para sahabat mulia seperti <strong>Ali bin Abi Thalib, Ibnu Abbas, Ibnu Mas'ud, dan Jabir bin Abdillah</strong> <em>radhiyallahu 'anhum</em> yang memandang bahwa orang yang berzina hendaknya dipisahkan terlebih dahulu, bertaubat, dan menuntaskan masa <em>istibra'</em> sebelum memulai ikatan pernikahan yang suci.
+            </li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Hikmah Utama Ketegasan Mazhab Hanbali:</strong><br>
+            Syarat menunggu kelahiran dan bertaubat ini bertujuan agar akad nikah tidak dijadikan sekadar "stempel penutup aib" tanpa ada rasa penyesalan kepada Allah, sekaligus menjaga agar tidak terjadi kerancuan nasab antara anak hasil zina dengan anak yang lahir dari pernikahan yang sah.
+        </div>
+    </section>
+    <section id="madzhab-syafii">
+        <h2>2. Pandangan Imam Asy-Syafi'i Rahimahullah dan Mazhab Syafi'iyah</h2>
+
+        <p>Berbeda dengan ketegasan mazhab Hanbali, <strong>Imam Muhammad bin Idris asy-Syafi'i</strong> <em>rahimahullah</em> (wafat 204 H) beserta para ulama dalam mazhab Syafi'iyah—yang juga diikuti oleh mayoritas ulama mazhab Hanafi dalam banyak aspeknya—berpendapat bahwa <strong>akad nikah dengan wanita yang hamil akibat zina hukumnya adalah SAH</strong> secara syariat, tanpa harus menunggu ia melahirkan kandungannya terlebih dahulu dan tanpa mensyaratkan masa <em>'iddah</em>.</p>
+
+        <p>Keabsahan akad nikah ini berlaku dalam dua kondisi:</p>
+        <ul>
+            <li><strong>Dinikahi oleh laki-laki yang menghamilinya:</strong> Akad nikahnya sah karena janin tersebut berasal dari benihnya sendiri, sehingga tidak ada kekhawatiran tercampurnya nasab dari dua laki-laki yang berbeda.</li>
+            <li><strong>Dinikahi oleh laki-laki lain (bukan yang menghamilinya):</strong> Akad nikahnya tetap sah secara hukum fikih, namun disertai dengan ketentuan hukum khusus mengenai hubungan suami istri sebelum bayi lahir.</li>
+        </ul>
+
+        <h3>Dalil dan Kaidah Fikih yang Dijadikan Landasan Mazhab Syafi'i</h3>
+        <p>Imam Asy-Syafi'i dan para ulama Syafi'iyah membangun hujjah mereka di atas beberapa dalil utama dari Al-Qur'an, Hadis, dan kaidah syariat:</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">وَأُحِلَّ لَكُم مَّا وَرَاءَ ذَٰلِكُمْ</div>
+            <p class="translation">"Dan dihalalkan bagi kamu selain yang demikian (wanita-wanita yang haram dinikahi)..." (QS. An-Nisa': 24)</p>
+        </div>
+
+        <p>Dalam ayat-ayat sebelumnya (QS. An-Nisa': 22–24), Allah Subhanahu wa Ta'ala telah merinci secara tegas siapa saja wanita yang haram dinikahi (seperti ibu, saudara perempuan, istri orang lain, dan wanita dalam masa <em>'iddah</em> pernikahan yang sah), lalu Allah menutupnya dengan kalimat <em>"Dan dihalalkan bagi kamu selain yang demikian"</em>. Menurut Imam Asy-Syafi'i, wanita yang hamil karena zina tidak termasuk dalam daftar wanita yang haram dinikahi tersebut.</p>
+
+        <p>Selain itu, mazhab Syafi'i berlandaskan pada hadis Nabi <em>shallallahu 'alaihi wa sallam</em> tentang kaidah hukum perbuatan zina:</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">الْوَلَدُ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ</div>
+            <p class="translation">"Anak itu dinisbatkan kepada pemilik ranjang (suami yang sah), sedangkan bagi pezina adalah kerugian (tidak memiliki hak nasab)." (HR. Bukhari no. 2053 dan Muslim no. 1457)</p>
+        </div>
+
+        <p>Dari hadis ini, para ulama Syafi'iyah menarik dua kesimpulan penting:</p>
+        <ol>
+            <li><strong>Air Mani Zina Tidak Memiliki Kehormatan Syar'i (<em>La Hurmata Lahu</em>):</strong><br>
+            Masa <em>'iddah</em> disyariatkan dalam Islam untuk menjaga kehormatan nasab dari pernikahan yang sah (atau <em>wathi syubhat</em>). Karena hubungan zina tidak melahirkan ikatan nasab yang sah kepada ayah biologisnya, maka kehamilan akibat zina tidak mewajibkan masa <em>'iddah</em> sebagaimana kehamilan dari pernikahan yang sah.</li>
+            <li><strong>Perbuatan Haram Tidak Mengharamkan yang Halal:</strong><br>
+            Imam Asy-Syafi'i menegaskan kaidah masyhur dalam kitab <em>Al-Umm</em> (5/147): <em>"Al-haram la yuharrimul halal"</em> (Perbuatan yang haram—yakni zina—tidak dapat mengharamkan pernikahan yang hukum asalnya halal).</li>
+            <li><strong>Penafsiran QS. An-Nur Ayat 3:</strong><br>
+            Menurut Imam Asy-Syafi'i (dan juga dikuatkan oleh sahabat Abu Bakar ash-Shiddiq serta Ibnu Umar <em>radhiyallahu 'anhuma</em> dalam beberapa riwayat), larangan dalam surah An-Nur ayat 3 bermakna celaan keras terhadap perilaku zina dan peringatan agar orang beriman tidak memilih pasangan yang gemar berzina, bukan pembatalan sahnya rukun dan syarat akad nikah.</li>
+        </ol>
+
+        <h3>Rincian Adab dan Hukum Bergaul Setelah Akad Menurut Mazhab Syafi'i</h3>
+        <p><strong>Imam An-Nawawi</strong> <em>rahimahullah</em> dalam kitab <em>Al-Majmu' Syarh al-Muhadzdzab</em> (16/253) dan <em>Raudhatuth Thalibin</em> menjelaskan perbedaan perlakuan pasca-akad apabila wanita tersebut dinikahi oleh laki-laki yang menghamilinya dibandingkan dengan laki-laki lain:</p>
+        <ul>
+            <li><strong>Jika dinikahi oleh laki-laki yang menghamilinya:</strong> Suami boleh langsung menggauli istrinya setelah akad nikah sah dilaksanakan, karena janin di dalam rahim adalah benihnya sendiri (<em>ma'uhu</em>).</li>
+            <li><strong>Jika dinikahi oleh laki-laki lain (bukan yang menghamilinya):</strong> Akad nikahnya tetap sah, namun suami <strong>diharamkan atau dimakruhkan dengan sangat keras (<em>makruh tahrim</em>)</strong> untuk menggaulinya sebelum bayi tersebut lahir. Hal ini berpedoman pada hadis larangan "menyiramkan air pada tanaman orang lain" agar tidak tercampur benih di dalam rahim sampai kandungannya lahir.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Catatan Penting dari Ulama Syafi'iyah:</strong><br>
+            Meskipun akad nikahnya sah menurut Imam Asy-Syafi'i, kedua pelaku zina tetap memikul dosa besar yang tidak otomatis terhapus hanya dengan menikah. Keduanya wajib bertaubat dengan sungguh-sungguh (<em>taubat nasuha</em>) sebelum maupun sesudah akad nikah dilangsungkan.
+        </div>
+    </section>
+
+    <section id="kompilasi-hukum-islam">
+        <h2>3. Ketentuan Kompilasi Hukum Islam (KHI) di Indonesia</h2>
+
+        <p>Di Indonesia, pelaksanaan pelayanan pencatatan perkawinan bagi umat Islam di Kantor Urusan Agama (KUA) berpedoman pada Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan (beserta perubahannya dalam UU Nomor 16 Tahun 2019) dan <strong>Instruksi Presiden Nomor 1 Tahun 1991 tentang Penyebarluasan Kompilasi Hukum Islam (KHI)</strong>. Dalam menyikapi peristiwa wanita yang terlanjur hamil di luar nikah, KHI mengadopsi pendekatan fikih mazhab Syafi'i dengan memberikan pengaturan khusus dalam <strong>Bab VIII Pasal 53</strong> tentang <em>Kawin Hamil</em>.</p>
+
+        <div class="highlight-box">
+            <strong>Bunyi Lengkap Pasal 53 Kompilasi Hukum Islam (KHI):</strong>
+            <ol>
+                <li><em>"Seorang wanita hamil di luar nikah, dapat dikawinkan dengan pria yang menghamilinya."</em></li>
+                <li><em>"Perkawinan dengan wanita hamil yang disebut pada ayat (1) dapat dilangsungkan tanpa menunggu lebih dahulu kelahiran anaknya."</em></li>
+                <li><em>"Dengan dilangsungkannya perkawinan pada saat wanita hamil, tidak diperlukan perkawinan ulang setelah anak yang dikandung lahir."</em></li>
+            </ol>
+        </div>
+
+        <h3>Penjelasan Poin-Poin Krusial dalam Pasal 53 KHI</h3>
+        <p>Agar masyarakat tidak salah paham dan tidak menganggap aturan ini sebagai bentuk pembiaran terhadap pergaulan bebas, berikut adalah batasan-batasan hukum yang melekat pada Pasal 53 KHI:</p>
+
+        <ul>
+            <li>
+                <strong>Hanya dengan Pria yang Menghamilinya (Pasal 53 Ayat 1):</strong><br>
+                Berbeda dengan fikih Syafi'iyah klasik yang masih membolehkan pernikahan dengan laki-laki lain (dengan syarat tidak digauli sampai melahirkan), KHI memperketat aturan tersebut: <strong>wanita hamil di luar nikah hanya dapat dikawinkan dengan pria yang benar-benar menghamilinya</strong>. Apabila ada laki-laki lain (bukan ayah biologis janin) yang hendak menikahinya, maka secara regulasi KHI ia wajib menunggu hingga bayi tersebut lahir terlebih dahulu.
+            </li>
+            <li>
+                <strong>Tidak Perlu Menunggu Kelahiran &amp; Tanpa Nikah Ulang (Pasal 53 Ayat 2 &amp; 3):</strong><br>
+                Apabila persyaratan administrasi dan syariat (wali, saksi, mahar, serta ijab kabul) terpenuhi, penghulu KUA dapat melangsungkan dan mencatat akad nikahnya saat wanita tersebut sedang mengandung. Karena akad tersebut sudah sah sejak diucapkan, maka tidak perlu diadakan akad nikah ulang (<em>tajdidun nikah</em>) setelah bayinya lahir.
+            </li>
+            <li>
+                <strong>Status Hukum Nasab Anak (Pasal 100 KHI):</strong><br>
+                Meskipun orang tuanya dinikahkan saat hamil berdasarkan Pasal 53 KHI, status keperdataan dan nasab anak yang lahir di luar perkawinan yang sah tetap tunduk pada ketentuan syariat dan <strong>Pasal 100 KHI</strong>: <em>"Anak yang lahir di luar perkawinan hanya mempunyai hubungan nasab dengan ibunya dan keluarga ibunya."</em> (Diperkuat pula oleh Fatwa MUI Nomor 11 Tahun 2012 tentang Kedudukan Anak Hasil Zina dan Perlakuan Terhadapnya).
+            </li>
+        </ul>
+
+        <h3>Hikmah dan Pertimbangan Kemaslahatan (<em>Maqashid Syari'ah</em>) di Balik KHI</h3>
+        <p>Para ulama Indonesia dan perumus Kompilasi Hukum Islam menetapkan Pasal 53 bukan untuk melegalkan kemaksiatan, melainkan sebagai jalan darurat untuk menyelamatkan kemaslahatan yang lebih besar (<em>dar'ul mafasid</em>):</p>
+        <ol>
+            <li><strong>Melindungi Jiwa Janin (<em>Hifzhun Nafs</em>):</strong> Mencegah keputusasaan yang kerap mendorong tindakan aborsi ilegal, pembuangan bayi, atau tindakan bunuh diri akibat tekanan sosial yang berat.</li>
+            <li><strong>Mencegah Berlanjutnya Perzinaan:</strong> Memberikan payung hukum dan ikatan halal agar kedua pelaku segera berhenti dari hubungan haram dan memulai lembaran hidup yang sah di hadapan Allah dan negara.</li>
+            <li><strong>Perlindungan Psikologis dan Sosial Ibu serta Anak:</strong> Memberikan kepastian identitas hukum (akta kelahiran) serta nafkah dan pengasuhan yang layak bagi tumbuh kembang sang anak di tengah masyarakat.</li>
+        </ol>
+    </section>
+
+    <section id="tarjih-pendapat-terkuat">
+        <h2>4. Komparasi dan Pendapat yang Paling Kuat (<em>Tarjih</em>) Beserta Dalilnya</h2>
+
+        <p>Untuk memahami perbedaan pandangan para ulama secara jernih dan utuh, berikut adalah ringkasan perbandingan antara pandangan Mazhab Hanbali (Imam Ahmad bin Hanbal), Mazhab Syafi'i (Imam Asy-Syafi'i), serta ketentuan Kompilasi Hukum Islam (KHI) di Indonesia:</p>
+
+        <table class="fiqh-table">
+            <thead>
+                <tr>
+                    <th style="width: 22%;">Aspek Fikih</th>
+                    <th style="width: 26%;">Imam Ahmad bin Hanbal &amp; Pengikutnya</th>
+                    <th style="width: 26%;">Imam Asy-Syafi'i &amp; Syafi'iyah</th>
+                    <th style="width: 26%;">Kompilasi Hukum Islam (KHI)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Hukum Akad Saat Hamil Zina</strong></td>
+                    <td><strong>Tidak Sah (Batil)</strong> jika dilakukan sebelum melahirkan dan sebelum bertaubat.</td>
+                    <td><strong>Sah</strong>, baik dinikahi oleh laki-laki yang menghamilinya maupun laki-laki lain.</td>
+                    <td><strong>Sah</strong>, khusus jika dinikahi oleh pria yang menghamilinya (Pasal 53 KHI).</td>
+                </tr>
+                <tr>
+                    <td><strong>Syarat 'Iddah / Istibra'</strong></td>
+                    <td><strong>Wajib</strong> menunggu hingga melahirkan (kosongnya rahim).</td>
+                    <td><strong>Tidak wajib</strong> masa 'iddah (karena air mani zina tidak bernasab).</td>
+                    <td><strong>Tidak perlu</strong> menunggu kelahiran anak (jika dengan pria yang menghamilinya).</td>
+                </tr>
+                <tr>
+                    <td><strong>Syarat Taubat Nasuha</strong></td>
+                    <td><strong>Syarat sah akad</strong>; haram dinikahkan sebelum keduanya bertaubat.</td>
+                    <td><strong>Wajib secara dosa</strong>, namun bukan syarat sah akad nikah.</td>
+                    <td>Dianjurkan bertaubat secara moral, tidak menjadi syarat administratif akad.</td>
+                </tr>
+                <tr>
+                    <td><strong>Hubungan Badan Pasca Akad</strong></td>
+                    <td>Boleh setelah melahirkan dan akad nikah baru dilangsungkan secara sah.</td>
+                    <td>Langsung boleh jika dengan penghamilnya; haram/makruh tahrim jika dengan pria lain hingga lahir.</td>
+                    <td>Boleh setelah akad sah dilaksanakan dengan pria yang menghamilinya.</td>
+                </tr>
+                <tr>
+                    <td><strong>Nasab Anak Hasil Zina</strong></td>
+                    <td>Dinisbatkan hanya kepada <strong>ibunya</strong>, bukan ayah biologisnya.</td>
+                    <td>Dinisbatkan hanya kepada <strong>ibunya</strong> (kecuali jika lahir minimal 6 bulan setelah akad sah).</td>
+                    <td>Hanya bernasab kepada <strong>ibunya</strong> dan keluarga ibunya (Pasal 100 KHI).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Analisis Dalil dan Pendapat yang Paling Kuat (<em>Tarjih</em>)</h3>
+        <p>Apabila menimbang kekuatan dalil dari Al-Qur'an, Hadis Nabi <em>shallallahu 'alaihi wa sallam</em>, serta prinsip kehati-hatian (<em>al-ihtiyath fid-din</em>) dalam menjaga kehormatan syariat, maka <strong>pendapat yang paling kuat (<em>rajih</em>) secara dalil syar'i adalah pendapat Imam Ahmad bin Hanbal <em>rahimahullah</em> dan para ulama yang sejalan dengannya (seperti Syaikhul Islam Ibnu Taimiyah, Imam Ibnu Qayyim, serta mayoritas ulama ahli hadis dan fatwa-fatwa ulama kontemporer seperti Lajnah Da'imah)</strong>, dengan rincian dalil penguat sebagai berikut:</p>
+
+        <ol>
+            <li>
+                <strong>Keumuman dan Kejelasan Nash Al-Qur'an (QS. An-Nur: 3):</strong><br>
+                Allah Subhanahu wa Ta'ala berfirman dengan redaksi pengharaman yang sangat tegas: <em>"...dan yang demikian itu diharamkan atas orang-orang yang mukmin."</em> (QS. An-Nur: 3). Penghalalan pernikahan baru terbuka kembali setelah gugurnya sifat "pezina" dari diri keduanya melalui <strong>taubat nasuha yang tulus</strong> kepada Allah. Menganggap sah pernikahan orang yang masih berstatus pezina tanpa taubat bertentangan dengan lahiriah ayat yang mulia ini.
+            </li>
+            <li>
+                <strong>Ketegasan Hadis Larangan Menyiramkan Air pada Tanaman Orang Lain:</strong><br>
+                Sabda Nabi <em>shallallahu 'alaihi wa sallam</em>: <em>"Tidak halal bagi seorang laki-laki yang beriman kepada Allah dan hari akhir untuk menyiramkan airnya pada tanaman milik orang lain"</em> (HR. Abu Dawud dan At-Tirmidzi) merupakan dalil yang jelas (<em>sharih</em>) tentang larangan mencampurkan benih pernikahan yang suci ke dalam rahim yang sedang berisi janin akibat perzinaan—terlebih lagi jika yang menikahinya bukan laki-laki yang menghamilinya.
+            </li>
+            <li>
+                <strong>Hadis Larangan Menggauli Wanita Hamil Tawanan Hingga Melahirkan:</strong><br>
+                Dalam hadis Abu Sa'id al-Khudri <em>radhiyallahu 'anhu</em> tentang tawanan perang Authas, Rasulullah <em>shallallahu 'alaihi wa sallam</em> bersabda:
+                <div class="arabic-quote">
+                    <div class="arabic-text">لَا تُوطَأُ حَامِلٌ حَتَّى تَضَعَ</div>
+                    <p class="translation">"Tidak boleh digauli wanita yang sedang hamil sampai ia melahirkan kandungannya." (HR. Abu Dawud no. 2157 dan Ahmad, dinilai shahih oleh Al-Hakim dan Al-Albani)</p>
+                </div>
+                Hadis ini menunjukkan kaidah besar bahwa <strong>rahim yang sedang terisi janin tidak boleh dimasukki akad atau hubungan baru sebelum rahim tersebut kosong</strong>, demi menjaga kesucian nasab dan membedakan secara tegas antara benih yang sah dengan benih yang tidak sah.
+            </li>
+            <li>
+                <strong>Menutup Pintu Kerusakan (<em>Saddudz Dzari'ah</em>):</strong><br>
+                Apabila pernikahan saat hamil dianggap mudah dan otomatis menghapus aib tanpa jeda waktu kelahiran dan bukti taubat, maka masyarakat dikhawatirkan akan meremehkan dosa zina dengan anggapan <em>"jika terlanjur hamil, tinggal dinikahkan saja"</em>. Menunggu kelahiran dan membuktikan taubat memberikan efek jera sekaligus membersihkan jiwa sebelum membangun rumah tangga.
+            </li>
+        </ol>
+
+        <div class="highlight-box">
+            <strong>Sikap Bijak dalam Praktik Pelayanan KUA di Indonesia:</strong><br>
+            Meskipun pendapat Imam Ahmad bin Hanbal lebih kuat dari sisi kehati-hatian dalil (<em>ihtiyath</em>), namun dalam konteks hukum negara dan administrasi pencatatan nikah di Indonesia, <strong>Kompilasi Hukum Islam (Pasal 53 KHI)</strong> tetap menjadi aturan resmi yang berlaku (<em>Qanun</em>) berdasarkan kaidah fikih <em>"Hukmul hakimi yarfa'ul khilaf"</em> (Keputusan pemerintah/hakim mengangkat perbedaan pendapat dalam ranah kebijakan publik) demi mencegah mudarat yang lebih besar seperti aborsi dan penelantaran anak.<br><br>
+            Oleh karena itu, bagi pasangan yang terlanjur mengalami musibah ini dan dinikahkan berdasarkan ketentuan KHI (khususnya dengan pria yang menghamilinya), <strong>wajib bagi keduanya untuk segera bertaubat dengan taubat nasuha</strong> sebelum akad diucapkan, dan sangat dianjurkan untuk menahan diri dari hubungan suami istri hingga bayi lahir sebagai bentuk kehati-hatian keluar dari perbedaan pendapat ulama (<em>al-khuruj minal khilaf mustahab</em>).
+        </div>
+    </section>
+
+    <section id="jalan-keselamatan">
+        <h2>5. Jalan Keselamatan: Pintu Taubat dan Benteng Penjaga Kehormatan</h2>
+
+        <p>Islam adalah agama yang sangat tegas melarang kemaksiatan, namun sekaligus agama yang paling luas membukakan pintu ampunan bagi hamba-Nya yang mau kembali. Bagi siapa pun yang terlanjur tergelincir ke dalam jurang perzinaan dan kehamilan di luar nikah, <strong>jangan pernah berputus asa dari rahmat Allah</strong>, dan jangan sekali-kali menambah dosa besar dengan menggugurkan kandungan (aborsi) atau menelantarkan janin yang tidak berdosa.</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</div>
+            <p class="translation">"Katakanlah: 'Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri, janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang.'" (QS. Az-Zumar: 53)</p>
+        </div>
+
+        <h3>A. Empat Langkah Nyata Bagi yang Terlanjur Terjerumus</h3>
+        <ol>
+            <li>
+                <strong>Menutup Aib dan Bertaubat Nasuha:</strong><br>
+                Segera putuskan segala bentuk hubungan haram, sesali perbuatan dengan tangis penyesalan yang tulus di hadapan Allah, serta tutup rapat aib tersebut dari pengetahuan umum sebagaimana sabda Nabi <em>shallallahu 'alaihi wa sallam</em> agar setiap mukmin menyembunyikan aib yang telah Allah tutupi.
+            </li>
+            <li>
+                <strong>Menjaga dan Merawat Janin dengan Penuh Tanggung Jawab:</strong><br>
+                Bayi dalam kandungan adalah jiwa yang suci dan bersih dari dosa orang tuanya (<em>"Dan seorang yang berdosa tidak akan memikul dosa orang lain"</em> — QS. Al-An'am: 164). Rawat kehamilan dengan baik hingga melahirkan dengan selamat.
+            </li>
+            <li>
+                <strong>Memperbanyak Amal Saleh Penggugur Dosa:</strong><br>
+                Perbaiki kualitas shalat lima waktu, perbanyak istighfar, sedekah, serta berbakti kepada kedua orang tua yang hatinya terluka akibat musibah ini. Sesungguhnya kebaikan-kebaikan itu menghapuskan kesalahan (QS. Hud: 114).
+            </li>
+            <li>
+                <strong>Berkonsultasi dengan Penyuluh Agama / Penghulu KUA:</strong><br>
+                Datanglah ke Kantor Urusan Agama (KUA) setempat dengan hati yang jujur dan terbuka untuk mendapatkan bimbingan pernikahan, pemahaman hukum fikih dan negara yang benar, serta pendampingan membangun keluarga sakinah yang diridhai Allah.
+            </li>
+        </ol>
+
+        <h3>B. Benteng Pencegahan Bagi Generasi Muda dan Orang Tua</h3>
+        <ul>
+            <li><strong>Menjaga Pandangan dan Pergaulan:</strong> Hindari pacaran, <em>khalwat</em> (berdua-duaan di tempat sepi maupun di ruang digital), serta pergaulan bebas yang mengikis rasa malu.</li>
+            <li><strong>Peran Aktif Orang Tua:</strong> Awasi pergaulan putra-putri dengan penuh kasih sayang, tanamkan pendidikan agama sejak dini, dan mudahkan jalan pernikahan apabila anak sudah siap secara lahir dan batin.</li>
+            <li><strong>Memperkuat Rasa Malu (<em>Al-Haya'</em>):</strong> Ingatlah selalu bahwa Allah Maha Melihat di mana pun kita berada, dan rasa malu adalah cabang keimanan yang menjadi perisai utama kehormatan seorang mukmin.</li>
+        </ul>
+
+        <h3>C. Untaian Doa Memohon Perlindungan dan Kesucian Diri</h3>
+        <p>Mari senantiasa memanjatkan doa yang diajarkan oleh Rasulullah <em>shallallahu 'alaihi wa sallam</em> agar diri kita, pasangan kita, dan anak keturunan kita dijaga dari fitnah syahwat dan perbuatan keji:</p>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى</div>
+            <p class="translation">"Ya Allah, sesungguhnya aku memohon kepada-Mu petunjuk, ketakwaan, keterjagaan kehormatan diri (dari perbuatan haram), dan kecukupan hati." (HR. Muslim no. 2721)</p>
+        </div>
+
+        <div class="arabic-quote">
+            <div class="arabic-text">اللَّهُمَّ اغْفِرْ ذَنْبِي وَطَهِّرْ قَلْبِي وَحَصِّنْ فَرْجِي</div>
+            <p class="translation">"Ya Allah, ampunilah dosaku, sucikanlah hatiku, dan jagalah kehormatanku (kemaluanku dari perbuatan zina)." (HR. Ahmad no. 22211, doa Nabi untuk seorang pemuda yang meminta izin berzina)</p>
+        </div>
+
+        <div class="highlight-box">
+            <strong>Penutup Renungan:</strong><br>
+            Semoga Allah Subhanahu wa Ta'ala senantiasa menjaga kehormatan diri kita, menyelamatkan generasi muda umat Islam dari jurang pergaulan bebas, serta memberkahi setiap rumah tangga yang dibangun di atas ketaatan kepada-Nya. <em>Wallahu a'lam bish-shawab.</em>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Rubrik Wawasan Syariat &amp; Bimbingan Keluarga Sakinah — Kantor Urusan Agama (KUA)<br>
+        Disusun sebagai bahan edukasi masyarakat dan bimbingan pra-nikah.</p>
+    </footer>
+</div>
+
+</body>
+</html>
+
