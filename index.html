@@ -1328,14 +1328,14 @@
   -webkit-text-fill-color: #047857 !important;
 }
    /* === TAMPILAN BARU AGENDA KEGIATAN === */
-   .agenda-section {
+     .agenda-section {
     position: relative;
-    background-color: #fbf7f0 !important;
-    background-image: url('bg-agenda.png') !important;
-    background-size: 100% 100% !important;
-    background-position: top center !important;
-    background-repeat: no-repeat !important;
-    padding: 36px 24px 64px 24px !important;
+    /* Lapisan 1: Gambar proporsional di atas | Lapisan 2: Gambar proporsional di bawah | Lapisan 3: Warna dasar penyambung tengah */
+    background: 
+      url('bg-agenda-panjang.png') top center / 100% auto no-repeat,
+      url('bg-agenda-panjang.png') bottom center / 100% auto no-repeat,
+      #fbf7f0 !important;
+    padding: 44px 24px 70px 24px !important;
     border-radius: 20px;
     border: 1px solid #e4d5c0;
     max-width: 1100px;
@@ -1343,10 +1343,11 @@
     box-shadow: 0 8px 24px rgba(130, 110, 80, 0.08);
   }
 
+  /* Menyesuaikan posisi teks judul agar pas di antara dua garis emas atas */
   .agenda-header {
     text-align: center;
-    padding-top: 22px;
-    margin-bottom: 48px;
+    padding-top: 12px;
+    margin-bottom: 56px;
   }
 
   .agenda-ornament {
