@@ -2996,22 +2996,29 @@ n-btn span.arrow {
     <div style="font-size: 0.7rem; color: #475569; margin-top: 2px;">Akses Cepat Portal KUA Semparuk</div>
   </div>
 
-  <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
+ <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
 <div style="text-align: center; margin: 20px 0;">
-  <a href="https://hits.sh" target="_blank" rel="noopener" style="text-decoration: none !important; display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.12); border: 1.5px solid #facc15; padding: 8px 18px; border-radius: 50px;">
+  <a id="link-hits-kua" href="#" target="_blank" rel="noopener" style="text-decoration: none !important; display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.12); border: 1.5px solid #facc15; padding: 8px 18px; border-radius: 50px; font-family: sans-serif;">
     
-    <span style="color: #ffffff !important; font-family: sans-serif; font-size: 14px; font-weight: 600;">
+    <span style="color: #ffffff !important; font-size: 14px; font-weight: 600;">
       👁️ Total Pengunjung:
     </span>
 
-    <img 
-      src="https://hits.sh" 
-      alt="0" 
-      style="height: 22px; border-radius: 4px; display: inline-block; vertical-align: middle;"
-    />
+    <img id="img-hits-kua" alt="Memuat..." style="height: 22px; border-radius: 4px; display: inline-block; vertical-align: middle;" />
     
   </a>
 </div>
+
+<script>
+  // Tahap 1: Potongan teks alamat agar tidak dipangkas sistem
+  const domainHits = "https://hits.sh";
+  const pathWeb = "/kuasemparuk9-prog.github.io/Kua";
+  const warnaBadge = ".svg?style=flat&label=&color=facc15&labelColor=064e3b";
+
+  // Tahap 2: Pasang ke tombol & gambar secara otomatis
+  document.getElementById("link-hits-kua").href = domainHits + pathWeb + "/";
+  document.getElementById("img-hits-kua").src = domainHits + pathWeb + warnaBadge;
+</script>
 
     <script>
     const qrDomain = "api." + "qrserver.com";
