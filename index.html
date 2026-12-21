@@ -2663,15 +2663,25 @@ n-btn span.arrow {
     column-gap: 16px !important;
   }
 
-  /* Menghilangkan label TEMPAT & WAKTU ganda dari tema bawaan */
+   /* Menampilkan label TEMPAT & WAKTU tunggal dan rapi di bagian bawah */
   .agenda-footer > div::before {
     content: none !important;
     display: none !important;
   }
 
+  .agenda-footer strong {
+    display: inline-block !important;
+    color: #14452F !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 4px !important;
+  }
+
   .agenda-footer {
-    margin-top: 2px !important;
-    padding-top: 10px !important;
+    margin-top: auto !important;
+    padding-top: 12px !important;
     border-top: 1px dashed #CBD5E1 !important;
     display: grid !important;
     grid-template-columns: 1.35fr 0.85fr !important;
@@ -2680,15 +2690,10 @@ n-btn span.arrow {
     line-height: 1.5 !important;
     color: #334155 !important;
   }
-  .agenda-footer strong {
-    display: none !important;
-  }
-  .agenda-footer {
-    margin-top: auto !important;
-    padding-top: 14px !important;
-  }
+
   .agenda-card {
     justify-content: space-between !important;
+    min-height: 210px !important;
   }
 
 </style>
