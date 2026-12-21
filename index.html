@@ -2588,7 +2588,7 @@ n-btn span.arrow {
   </div>
 </div>
 <!-- SELESAI PERINGATAN ANTI PENIPUAN -->
-<!-- PERBAIKAN TAMPILAN AGENDA KEGIATAN DESEMBER 2026 -->
+<!-- PERBAIKAN TAMPILAN AGENDA KEGIATAN DESEMBER 2026 (VERSI BERSIH) -->
 <style>
   .agenda-section {
     background-size: 100% auto !important;
@@ -2621,7 +2621,7 @@ n-btn span.arrow {
     display: flex !important;
     flex-direction: column !important;
     justify-content: flex-start !important;
-    gap: 12px !important;
+    gap: 10px !important;
     padding: 18px 18px 16px 18px !important;
     border-radius: 12px !important;
     background: rgba(255, 255, 255, 0.97) !important;
@@ -2649,7 +2649,7 @@ n-btn span.arrow {
     align-items: center !important;
     gap: 8px !important;
     padding-left: 14px !important;
-    margin-bottom: 10px !important;
+    margin-bottom: 8px !important;
   }
 
   .agenda-body {
@@ -2660,6 +2660,13 @@ n-btn span.arrow {
     font-size: 0.9rem !important;
     line-height: 1.55 !important;
     color: #1E293B !important;
+    column-gap: 16px !important;
+  }
+
+  /* Menghilangkan label TEMPAT & WAKTU ganda dari tema bawaan */
+  .agenda-footer > div::before {
+    content: none !important;
+    display: none !important;
   }
 
   .agenda-footer {
@@ -2667,13 +2674,14 @@ n-btn span.arrow {
     padding-top: 10px !important;
     border-top: 1px dashed #CBD5E1 !important;
     display: grid !important;
-    grid-template-columns: 1.3fr 0.9fr !important;
+    grid-template-columns: 1.35fr 0.85fr !important;
     gap: 10px !important;
     font-size: 0.85rem !important;
     line-height: 1.5 !important;
     color: #334155 !important;
   }
 </style>
+
 
      <section class="agenda-section">
     <header class="agenda-header">
