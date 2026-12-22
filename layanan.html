@@ -1,123 +1,301 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Layanan Utama Masyarakat - KUA Kecamatan Semparuk</title>
-    <style>
-        :root { --primary-green: #064e3b; --secondary-green: #047857; --light-green: #ecfdf5; --accent-gold: #facc15; --text-dark: #1f2937; --text-muted: #4b5563; --bg-light: #f8fafc; }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
-        .top-header { background: linear-gradient(135deg, var(--primary-green), var(--secondary-green)); color: #fff; padding: 18px 20px; border-bottom: 4px solid var(--accent-gold); }
-        .header-container { max-width: 1050px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-        .brand-title h1 { font-size: 1.25rem; font-weight: 700; }
-        .brand-title p { font-size: 0.85rem; color: #d1fae5; }
-        .btn-back { background-color: var(--accent-gold); color: var(--primary-green); text-decoration: none; font-weight: 700; font-size: 0.9rem; padding: 8px 16px; border-radius: 6px; }
-        .container { max-width: 1050px; margin: 28px auto; padding: 0 16px; }
-        .page-title { text-align: center; margin-bottom: 28px; }
-        .page-title h2 { color: var(--primary-green); font-size: 1.6rem; }
-        .page-title p { color: var(--text-muted); font-size: 0.95rem; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-        .card { background: #fff; border-radius: 12px; padding: 22px; border: 1px solid #e5e7eb; box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: space-between; scroll-margin-top: 24px; }
-        .card:target { border: 2px solid var(--secondary-green); background-color: #f0fdf4; }
-        .tag { font-size: 0.72rem; font-weight: 700; color: var(--secondary-green); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
-        .card h3 { color: var(--primary-green); font-size: 1.15rem; margin-bottom: 10px; }
-        .card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; }
-        .btn-group { display: flex; flex-direction: column; gap: 8px; }
-        .btn-item { display: block; text-align: center; background-color: var(--light-green); color: var(--primary-green); border: 1px solid #a7f3d0; text-decoration: none; font-weight: 600; font-size: 0.88rem; padding: 9px 12px; border-radius: 6px; }
-        .btn-item:hover { background-color: var(--primary-green); color: #fff; }
-        footer { text-align: center; padding: 24px 16px; color: var(--text-muted); font-size: 0.85rem; margin-top: 20px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Utama Masyarakat - KUA Kecamatan Semparuk</title>
+  <meta name="description" content="Daftar lengkap informasi layanan Balai Nikah dan Manasik Haji KUA Kecamatan Semparuk, Kabupaten Sambas.">
+  <link rel="icon" type="image/png" href="logo-kemenag.png?v=2">
+  <style>
+    :root {
+      --primary: #006633;
+      --primary-dark: #004d26;
+      --accent: #facc15;
+      --bg-light: #f4f7f6;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --white: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    /* Header Hijau Khas KUA Semparuk */
+    .top-header {
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 18px 20px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-box img {
+      height: 46px;
+      width: auto;
+    }
+    .brand-title h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .brand-title p {
+      font-size: 0.82rem;
+      color: #d1fae5;
+    }
+    .btn-home {
+      background-color: var(--accent);
+      color: #064e3b;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: background 0.2s;
+    }
+    .btn-home:hover {
+      background-color: #eab308;
+    }
+
+    /* Judul Seksi */
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 25px;
+    }
+    .page-title h2 {
+      color: var(--primary);
+      font-size: 1.75rem;
+      margin-bottom: 6px;
+    }
+    .page-title p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Grid 6 Kartu Layanan (3x2) */
+    .cards-container {
+      max-width: 1100px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 26px 24px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      border-top: 4px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 102, 51, 0.12);
+    }
+    .card-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .service-card h3 {
+      font-size: 1.15rem;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn-article {
+      display: block;
+      text-align: center;
+      background-color: #ecfdf5;
+      color: var(--primary-dark);
+      border: 1px solid #a7f3d0;
+      padding: 10px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .btn-article:hover {
+      background-color: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+    .btn-portal {
+      display: block;
+      text-align: center;
+      background-color: #f8fafc;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .btn-portal:hover {
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 22px 15px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid #e2e8f0;
+      background: var(--white);
+    }
+
+    @media (max-width: 900px) {
+      .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .cards-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header class="top-header">
-        <div class="header-container">
-            <div class="brand-title">
-                <h1>KUA KECAMATAN SEMPARUK</h1>
-                <p>Kementerian Agama Republik Indonesia &bull; Kabupaten Sambas</p>
-            </div>
-            <a href="index.html" class="btn-back">&larr; Kembali ke Beranda</a>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand-box">
+        <img src="logo-kemenag.png?v=2" alt="Logo Kemenag">
+        <div class="brand-title">
+          <h1>KUA KECAMATAN SEMPARUK</h1>
+          <p>Kementerian Agama Republik Indonesia &bull; Kabupaten Sambas</p>
         </div>
-    </header>
+      </div>
+      <a href="index.html" class="btn-home">&larr; Kembali ke Beranda</a>
+    </div>
+  </header>
 
-    <main class="container">
-        <div class="page-title">
-            <h2>Layanan Utama Masyarakat</h2>
-            <p>Informasi layanan Balai Nikah dan Manasik Haji KUA Kecamatan Semparuk</p>
-        </div>
+  <section class="page-title">
+    <h2>Layanan Utama Masyarakat</h2>
+    <p>Panduan resmi dan informasi terbaru layanan Balai Nikah dan Manasik Haji KUA Kecamatan Semparuk</p>
+  </section>
 
-        <div class="grid">
-            <div id="layanan-nikah" class="card">
-                <div>
-                    <div class="tag">Nikah &amp; Rujuk</div>
-                    <h3>1. Pencatatan Nikah &amp; Rujuk</h3>
-                    <p>Pendaftaran kehendak nikah, pemeriksaan berkas calon pengantin, serta penerbitan Buku Nikah resmi.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="https://kemenag.go.id" target="_blank" class="btn-item">Akses SIMKAH Kemenag &rarr;</a>
-                </div>
-            </div>
+  <main class="cards-container">
+    <!-- Kartu 1 -->
+    <article class="service-card" id="layanan-nikah">
+      <div>
+        <div class="card-tag">NIKAH &amp; RUJUK</div>
+        <h3>1. Pencatatan Nikah &amp; Rujuk</h3>
+        <p>Panduan syarat pendaftaran kehendak nikah, alur SIMKAH, rincian biaya resmi (PP No. 59/2018), serta tata cara pencatatan rujuk sesuai PMA No. 30 Tahun 2024.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-nikah-rujuk.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+        <a href="https://kemenag.go.id" target="_blank" rel="noopener" class="btn-portal">Akses Portal SIMKAH Kemenag &nearr;</a>
+      </div>
+    </article>
 
-            <div id="layanan-kartu" class="card">
-                <div>
-                    <div class="tag">Digital &bull; Gratis</div>
-                    <h3>2. Cetak Kartu Nikah Digital</h3>
-                    <p>Penerbitan, unduh mandiri (PDF/QR Code), serta bantuan cetak Kartu Nikah Digital bagi pengantin baru maupun pasangan lama yang telah terdata di SIMKAH.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="https://kemenag.go.id" target="_blank" class="btn-item">Cek / Unduh di SIMKAH &rarr;</a>
-                </div>
-            </div>
+    <!-- Kartu 2 -->
+    <article class="service-card" id="kartu-nikah">
+      <div>
+        <div class="card-tag">DIGITAL &bull; GRATIS</div>
+        <h3>2. Cetak Kartu Nikah Digital</h3>
+        <p>Cara unduh dan cetak mandiri Kartu Nikah Digital bagi pengantin baru maupun pasangan lama, syarat legalisasi, serta duplikat Buku Nikah hilang/rusak.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-kartu-nikah-dokumen.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+        <a href="https://kemenag.go.id" target="_blank" rel="noopener" class="btn-portal">Cek / Unduh di SIMKAH &nearr;</a>
+      </div>
+    </article>
 
-            <div id="layanan-bp4" class="card">
-                <div>
-                    <div class="tag">Pranikah</div>
-                    <h3>3. Bimbingan Perkawinan (BP4)</h3>
-                    <p>Panduan Lengkap Bimbingan Perkawinan (Bimwin) 2026. Bekal Wajib Calon Pengantin Sebelum Nikah bekerja sama dengan Penyuluh Agama, PLKB, dan Puskesmas Semparuk.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="index.html#agenda" class="btn-item">Lihat Jadwal BP4 &rarr;</a>
-                </div>
-            </div>
+    <!-- Kartu 3 -->
+    <article class="service-card" id="bimbingan-perkawinan">
+      <div>
+        <div class="card-tag">PRANIKAH</div>
+        <h3>3. Bimbingan Perkawinan (BP4)</h3>
+        <p>Informasi wajib Bimbingan Perkawinan (Bimwin) calon pengantin sebelum akad nikah, materi pembekalan keluarga sakinah, pilihan jadwal, dan sertifikat Bimwin.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-bimwin.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+      </div>
+    </article>
 
-            <div id="layanan-wakaf" class="card">
-                <div>
-                    <div class="tag">Wakaf &amp; Masjid</div>
-                    <h3>4. Layanan Wakaf &amp; Kemasjidan</h3>
-                    <p>Pembuatan Akta Ikrar Wakaf (AIW), konsultasi tanah wakaf, serta pendataan rumah ibadah dan arah kiblat.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="index.html#persyaratan" class="btn-item">Lihat Syarat &amp; Prosedur AIW &rarr;</a>
-                    <a href="https://kemenag.go.id" target="_blank" class="btn-item">Cek Data Wakaf (SIWAK) &rarr;</a>
-                </div>
-            </div>
+    <!-- Kartu 4 -->
+    <article class="service-card" id="wakaf-kemasjidan">
+      <div>
+        <div class="card-tag">WAKAF, KIBLAT &amp; ZAKAT</div>
+        <h3>4. Layanan Wakaf, Kiblat &amp; Zakat</h3>
+        <p>Syarat pembuatan Akta Ikrar Wakaf (AIW) gratis, permohonan pengukuran arah kiblat masjid/surau, serta konsultasi zakat &amp; pemberdayaan ekonomi umat.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-wakaf-zakat-kiblat.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+        <a href="https://kemenag.go.id" target="_blank" rel="noopener" class="btn-portal">Cek Data Wakaf (SIWAK) &nearr;</a>
+      </div>
+    </article>
 
-            <div id="layanan-manasik" class="card">
-                <div>
-                    <div class="tag">Haji &amp; Halal</div>
-                    <h3>5. Bimbingan Manasik &amp; Halal</h3>
-                    <p>Informasi manasik haji tingkat kecamatan, konsultasi keluarga sakinah, serta pendampingan sertifikasi halal UMKM.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="https://halal.go.id" target="_blank" class="btn-item">Info Sertifikasi Halal &rarr;</a>
-                </div>
-            </div>
+    <!-- Kartu 5 -->
+    <article class="service-card" id="sertifikasi-halal">
+      <div>
+        <div class="card-tag">UMKM &bull; PROGRAM SEHATI</div>
+        <h3>5. Sertifikasi Halal Gratis (SEHATI)</h3>
+        <p>Panduan pendaftaran Sertifikat Halal Gratis jalur Self Declare bagi pelaku UMKM Kecamatan Semparuk bersama Pendamping Proses Produk Halal (P3H) KUA.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-sertifikasi-halal.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+        <a href="https://halal.go.id" target="_blank" rel="noopener" class="btn-portal">Akses Portal SIHALAL &nearr;</a>
+      </div>
+    </article>
 
-            <div id="layanan-mualaf" class="card">
-                <div>
-                    <div class="tag">Bimbingan Keagamaan</div>
-                    <h3>6. Layanan Masuk Islam (Mualaf)</h3>
-                    <p>Pelayanan ikrar syahadat, penerbitan Piagam/Sertifikat Masuk Islam, serta bimbingan dasar keagamaan bagi mualaf.</p>
-                </div>
-                <div class="btn-group">
-                    <a href="index.html#persyaratan" class="btn-item">Lihat Syarat &amp; Prosedur Mualaf &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </main>
+    <!-- Kartu 6 -->
+    <article class="service-card" id="layanan-mualaf">
+      <div>
+        <div class="card-tag">BIMBINGAN KEAGAMAAN</div>
+        <h3>6. Layanan Masuk Islam (Mualaf)</h3>
+        <p>Prosedur pengucapan ikrar syahadat secara sukarela, penerbitan Piagam/Sertifikat Masuk Islam, panduan ubah kolom agama KTP/KK, dan bimbingan mualaf.</p>
+      </div>
+      <div class="card-actions">
+        <a href="artikel-layanan-mualaf.html" class="btn-article">Baca Panduan Lengkap &rarr;</a>
+      </div>
+    </article>
+  </main>
 
-    <footer>
-        <p>&copy; 2026 Kantor Urusan Agama (KUA) Kecamatan Semparuk &bull; Jalan Anugerah No. 09 Desa Semparuk, Kab. Sambas</p>
-    </footer>
+  <footer>
+    &copy; 2026 Kantor Urusan Agama (KUA) Kecamatan Semparuk &bull; Jalan Anugerah No. 09 Desa Semparuk, Kab. Sambas
+  </footer>
+
 </body>
 </html>
