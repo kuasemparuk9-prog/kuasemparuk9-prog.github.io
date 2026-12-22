@@ -2899,14 +2899,9 @@
 
         };
 
-    function bukaBerita(id) {
-      const item = dataBerita[id];
-      document.getElementById('modalImg').src = item.img;
-      document.getElementById('modalDate').innerText = item.date;
-      document.getElementById('modalTitle').innerText = item.title;
-      document.getElementById('modalText').innerText = item.text;
-      document.getElementById('popupBerita').style.display = 'flex';
-    }
+    f  function bukaBerita(id) {
+    window.open('baca.html?id=' + id, '_blank');
+  }
 
     function tutupBerita(e) {
       if (e.target.id === 'popupBerita') {
