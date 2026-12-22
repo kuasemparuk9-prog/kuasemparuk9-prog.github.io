@@ -5,198 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pengumuman &amp; Info Terkini - KUA Kecamatan Semparuk</title>
     <style>
-        :root {
-            --primary-green: #064e3b;
-            --secondary-green: #047857;
-            --light-green: #ecfdf5;
-            --accent-gold: #facc15;
-            --dark-gold: #ca8a04;
-            --text-dark: #1f2937;
-            --text-muted: #4b5563;
-            --bg-light: #f8fafc;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-            line-height: 1.65;
-        }
-
-        .top-header {
-            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
-            color: #ffffff;
-            padding: 18px 20px;
-            border-bottom: 4px solid var(--accent-gold);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
-        }
-
-        .header-container {
-            max-width: 960px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .brand-title h1 {
-            font-size: 1.25rem;
-            font-weight: 700;
-            letter-spacing: 0.3px;
-        }
-
-        .brand-title p {
-            font-size: 0.85rem;
-            color: #d1fae5;
-        }
-
-        .btn-back {
-            display: inline-block;
-            background-color: var(--accent-gold);
-            color: var(--primary-green);
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.9rem;
-            padding: 8px 16px;
-            border-radius: 6px;
-            transition: background-color 0.2s ease;
-        }
-
-        .btn-back:hover {
-            background-color: #fde047;
-        }
-
-        .container {
-            max-width: 960px;
-            margin: 28px auto;
-            padding: 0 16px;
-        }
-
-        .card {
-            background: #ffffff;
-            border-radius: 12px;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
-            overflow: hidden;
-            border: 1px solid #e5e7eb;
-        }
-
-        .card-banner {
-            background-color: var(--light-green);
-            border-bottom: 1px solid #a7f3d0;
-            padding: 24px 28px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--primary-green);
-            color: var(--accent-gold);
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin-bottom: 10px;
-            letter-spacing: 0.5px;
-        }
-
-        .card-banner h2 {
-            color: var(--primary-green);
-            font-size: 1.5rem;
-            line-height: 1.35;
-            margin-bottom: 8px;
-        }
-
-        .meta-info {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        .card-body {
-            padding: 28px;
-        }
-
-        .intro-text {
-            font-size: 1rem;
-            margin-bottom: 22px;
-            color: var(--text-dark);
-        }
-
-        h3 {
-            color: var(--primary-green);
-            font-size: 1.15rem;
-            margin: 26px 0 12px;
-            padding-bottom: 6px;
-            border-bottom: 2px solid var(--accent-gold);
-            display: inline-block;
-        }
-
-        h4 {
-            color: var(--secondary-green);
-            font-size: 1rem;
-            margin: 18px 0 8px;
-        }
-
-        ul, ol {
-            margin-left: 22px;
-            margin-bottom: 16px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .highlight-box {
-            background-color: #fffbeb;
-            border-left: 4px solid var(--dark-gold);
-            padding: 16px 18px;
-            border-radius: 6px;
-            margin: 22px 0;
-        }
-
-        .highlight-box strong {
-            color: #92400e;
-        }
-
-        .info-note {
-            background-color: var(--light-green);
-            border-left: 4px solid var(--secondary-green);
-            padding: 16px 18px;
-            border-radius: 6px;
-            margin-top: 24px;
-        }
-
-        .info-note strong {
-            color: var(--primary-green);
-        }
-
-        footer {
-            text-align: center;
-            padding: 24px 16px;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            margin-top: 20px;
-        }
-
-        @media (max-width: 600px) {
-            .card-banner, .card-body {
-                padding: 20px 18px;
-            }
-            .card-banner h2 {
-                font-size: 1.25rem;
-            }
-        }
+        :root { --primary-green: #064e3b; --secondary-green: #047857; --light-green: #ecfdf5; --accent-gold: #facc15; --dark-gold: #ca8a04; --text-dark: #1f2937; --text-muted: #4b5563; --bg-light: #f8fafc; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.65; }
+        .top-header { background: linear-gradient(135deg, var(--primary-green), var(--secondary-green)); color: #fff; padding: 18px 20px; border-bottom: 4px solid var(--accent-gold); box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+        .header-container { max-width: 960px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+        .brand-title h1 { font-size: 1.25rem; font-weight: 700; }
+        .brand-title p { font-size: 0.85rem; color: #d1fae5; }
+        .btn-back { display: inline-block; background-color: var(--accent-gold); color: var(--primary-green); text-decoration: none; font-weight: 700; font-size: 0.9rem; padding: 8px 16px; border-radius: 6px; }
+        .btn-back:hover { background-color: #fde047; }
+        .container { max-width: 960px; margin: 28px auto; padding: 0 16px; }
+        .card { background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.06); overflow: hidden; border: 1px solid #e5e7eb; }
+        .card-banner { background-color: var(--light-green); border-bottom: 1px solid #a7f3d0; padding: 24px 28px; }
+        .badge { display: inline-block; background-color: var(--primary-green); color: var(--accent-gold); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 10px; }
+        .card-banner h2 { color: var(--primary-green); font-size: 1.5rem; line-height: 1.35; margin-bottom: 8px; }
+        .meta-info { font-size: 0.85rem; color: var(--text-muted); }
+        .card-body { padding: 28px; }
+        .intro-text { font-size: 1rem; margin-bottom: 22px; }
+        h3 { color: var(--primary-green); font-size: 1.15rem; margin: 26px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--accent-gold); display: inline-block; }
+        h4 { color: var(--secondary-green); font-size: 1rem; margin: 18px 0 8px; }
+        ul, ol { margin-left: 22px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        .highlight-box { background-color: #fffbeb; border-left: 4px solid var(--dark-gold); padding: 16px 18px; border-radius: 6px; margin: 22px 0; }
+        .highlight-box strong { color: #92400e; }
+        .info-note { background-color: var(--light-green); border-left: 4px solid var(--secondary-green); padding: 16px 18px; border-radius: 6px; margin-top: 24px; }
+        .info-note strong { color: var(--primary-green); }
+        footer { text-align: center; padding: 24px 16px; color: var(--text-muted); font-size: 0.85rem; margin-top: 20px; }
+        @media (max-width: 600px) { .card-banner, .card-body { padding: 20px 18px; } .card-banner h2 { font-size: 1.25rem; } }
     </style>
 </head>
 <body>
-
     <header class="top-header">
         <div class="header-container">
             <div class="brand-title">
@@ -216,9 +54,7 @@
             </div>
 
             <div class="card-body">
-                <p class="intro-text">
-                    <strong>Kantor Urusan Agama (KUA) Kecamatan Semparuk</strong> mengimbau kepada seluruh masyarakat agar memperhatikan ketentuan batas usia minimal perkawinan sesuai peraturan perundang-undangan yang berlaku sebelum mendaftarkan kehendak nikah.
-                </p>
+                <p class="intro-text"><strong>Kantor Urusan Agama (KUA) Kecamatan Semparuk</strong> mengimbau kepada seluruh masyarakat agar memperhatikan ketentuan batas usia minimal perkawinan sesuai peraturan perundang-undangan yang berlaku sebelum mendaftarkan kehendak nikah.</p>
 
                 <h3>1. Dasar Hukum &amp; Ketentuan Umum</h3>
                 <ul>
@@ -241,65 +77,6 @@
                     <li><strong>Fotokopi KTP / KIA dan Akta Kelahiran</strong> calon suami/istri.</li>
                     <li><strong>Fotokopi Ijazah Pendidikan Terakhir</strong> anak dan calonnya, <strong>atau Surat Keterangan Masih Sekolah</strong> dari sekolah masing-masing.</li>
                 </ol>
-
-                <h4>B. Dokumen Pendukung (Wajib Dilampirkan Sebelum Persidangan)</h4>
-                <ol>
-                    <li><strong>Surat Keterangan Sehat / Pemeriksaan Kesehatan Reproduksi</strong> dari Puskesmas atau Rumah Sakit (khusus calon pengantin perempuan disertai <strong>hasil pemeriksaan kehamilan / tes hamil</strong>).</li>
-                    <li><strong>Surat Rekomendasi Konseling &amp; Pendampingan Anak</strong> dari Dinas Pemberdayaan Perempuan dan Perlindungan Anak (<strong>DP3A / PUSPAGA Kabupaten Sambas</strong>).</li>
-                    <li><strong>Surat Keterangan Penghasilan / Slip Gaji</strong> orang tua atau calon pengantin pria (sebagai bahan pertimbangan hakim mengenai kesiapan ekonomi).</li>
-                </ol>
-
-                <h3>3. Tata Cara Pemberkasan &amp; Ketentuan Sidang</h3>
-                <div class="highlight-box">
-                    <p><strong>Penting Diperhatikan Pemohon:</strong></p>
-                    <ul>
-<body>
-
-    <header class="top-header">
-        <div class="header-container">
-            <div class="brand-title">
-                <h1>KUA KECAMATAN SEMPARUK</h1>
-                <p>Kementerian Agama Republik Indonesia &bull; Kabupaten Sambas</p>
-            </div>
-            <a href="index.html" class="btn-back">&larr; Kembali ke Beranda</a>
-        </div>
-    </header>
-
-    <main class="container">
-        <article class="card">
-            <div class="card-banner">
-                <span class="badge">Pengumuman &amp; Informasi Terkini</span>
-                <h2>Panduan Resmi Syarat Pengurusan Dispensasi Kawin (Calon Pengantin di Bawah Usia 19 Tahun)</h2>
-                <p class="meta-info">Diterbitkan oleh: Layanan Kepenghuluan &amp; Penyuluhan KUA Kecamatan Semparuk</p>
-            </div>
-
-            <div class="card-body">
-                <p class="intro-text">
-                    <strong>Kantor Urusan Agama (KUA) Kecamatan Semparuk</strong> mengimbau kepada seluruh masyarakat agar memperhatikan ketentuan batas usia minimal perkawinan sesuai peraturan perundang-undangan yang berlaku sebelum mendaftarkan kehendak nikah.
-                </p>
-
-                <h3>1. Dasar Hukum &amp; Ketentuan Umum</h3>
-                <ul>
-                    <li><strong>Batas Usia Minimal Menikah:</strong> Berdasarkan <strong>Undang-Undang Nomor 16 Tahun 2019</strong> tentang Perubahan atas UU Nomor 1 Tahun 1974 tentang Perkawinan (Pasal 7 ayat 1), perkawinan hanya diizinkan apabila pihak <strong>pria dan wanita sudah mencapai umur 19 (sembilan belas) tahun</strong>.</li>
-                    <li><strong>Kewajiban Dispensasi Kawin:</strong> Apabila salah satu atau kedua calon pengantin <strong>belum genap berusia 19 tahun</strong>, KUA wajib menerbitkan <strong>Surat Penolakan Kehendak Nikah (Model N7)</strong> dan pernikahan hanya dapat dilaksanakan setelah mendapat penetapan <strong>Dispensasi Kawin dari Pengadilan Agama Sambas</strong> karena alasan sangat mendesak disertai bukti-bukti pendukung yang cukup.</li>
-                    <li><strong>Pihak Pemohon:</strong> Berdasarkan <strong>PERMA Nomor 5 Tahun 2019 Pasal 6</strong>, permohonan Dispensasi Kawin <strong>diajukan oleh Kedua Orang Tua</strong> (atau Wali apabila kedua orang tua telah meninggal dunia/tidak diketahui keberadaannya), <strong>bukan diajukan oleh anak atau calon pengantin sendiri</strong>.</li>
-                </ul>
-
-                <h3>2. Persyaratan Dokumen ke Pengadilan Agama Sambas</h3>
-                <p>Mengacu pada <strong>PERMA Nomor 5 Tahun 2019 Pasal 5</strong> serta standar pelayanan administrasi perkara di <strong>Pengadilan Agama Sambas</strong>, pemohon wajib menyiapkan berkas berikut:</p>
-
-                <h4>A. Dokumen Administratif Utama (Wajib)</h4>
-                <ol>
-                    <li><strong>Surat Permohonan Dispensasi Kawin</strong> yang ditujukan kepada Ketua Pengadilan Agama Sambas (memuat alasan sangat mendesak).</li>
-                    <li><strong>Surat Penolakan Kehendak Nikah dari KUA (Model N7)</strong> asli karena calon pengantin belum cukup umur.</li>
-                    <li><strong>Fotokopi KTP Ayah dan Ibu</strong> (Pemohon I dan Pemohon II).</li>
-                    <li><strong>Fotokopi Kartu Keluarga (KK)</strong> orang tua.</li>
-                    <li><strong>Fotokopi Buku Nikah / Duplikat Kutipan Akta Nikah</strong> orang tua (atau <strong>Akta Cerai</strong> apabila orang tua telah bercerai; atau <strong>Akta Kematian</strong> apabila salah satu orang tua telah meninggal dunia).</li>
-                    <li><strong>Fotokopi KTP / KIA (Kartu Identitas Anak) dan Akta Kelahiran</strong> anak yang akan dinikahkan.</li>
-                    <li><strong>Fotokopi KTP / KIA dan Akta Kelahiran</strong> calon suami/istri.</li>
-                    <li><strong>Fotokopi Ijazah Pendidikan Terakhir</strong> anak dan calonnya, <strong>atau Surat Keterangan Masih Sekolah</strong> dari sekolah masing-masing.</li>
-                </ol>
-
                 <h4>B. Dokumen Pendukung (Wajib Dilampirkan Sebelum Persidangan)</h4>
                 <ol>
                     <li><strong>Surat Keterangan Sehat / Pemeriksaan Kesehatan Reproduksi</strong> dari Puskesmas atau Rumah Sakit (khusus calon pengantin perempuan disertai <strong>hasil pemeriksaan kehamilan / tes hamil</strong>).</li>
@@ -329,6 +106,5 @@
     <footer>
         <p>&copy; 2026 Kantor Urusan Agama (KUA) Kecamatan Semparuk &bull; Jalan Anugerah No. 09 Desa Semparuk, Kab. Sambas</p>
     </footer>
-
 </body>
 </html>
