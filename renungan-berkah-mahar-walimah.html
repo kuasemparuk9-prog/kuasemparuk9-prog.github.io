@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10. Menjemput Berkah dari Mahar yang Mudah dan Walimah Tanpa Beban Utang - KUA Kecamatan Semparuk</title>
+    <link rel="icon" type="image/png" href="logo-kemenag.png?v=2">
+    <link rel="apple-touch-icon" href="logo-kemenag.png?v=2">
+    <style>
+        :root {
+            --primary-green: #0b4628;
+            --dark-green: #07331d;
+            --light-green: #e9f3ee;
+            --accent-gold: #c59b27;
+            --text-dark: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f4f7f5;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        .article-header {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 45px 20px 55px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .breadcrumb {
+            font-size: 0.85rem;
+            color: #cbd5e1;
+            margin-bottom: 14px;
+        }
+
+        .breadcrumb a {
+            color: #e2e8f0;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .badge-header {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #fde68a;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+        }
+
+        .article-header h1 {
+            font-size: 1.85rem;
+            line-height: 1.35;
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+
+        .article-meta {
+            font-size: 0.9rem;
+            color: #d1fae5;
+        }
+
+        .article-wrapper {
+            margin-top: -30px;
+            margin-bottom: 50px;
+        }
+
+        .article-box {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            border-top: 4px solid var(--accent-gold);
+        }
+
+        .lead-paragraph {
+            font-size: 1.08rem;
+            color: #374151;
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+
+        h2 {
+            color: var(--primary-green);
+            font-size: 1.35rem;
+            margin-top: 32px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--light-green);
+        }
+
+        p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+
+        .dalil-box {
+            background-color: var(--light-green);
+            border-left: 4px solid var(--primary-green);
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+            margin: 22px 0;
+        }
+
+        .arabic-text {
+            font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade', serif;
+            font-size: 1.65rem;
+            line-height: 2.1;
+            text-align: right;
+            direction: rtl;
+            color: var(--dark-green);
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .dalil-translation {
+            font-style: italic;
+            color: #1f2937;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+        .dalil-source {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            text-align: left;
+        }
+
+        .atsar-box {
+            background-color: #fffbeb;
+            border-left: 4px solid var(--accent-gold);
+            padding: 18px 22px;
+            border-radius: 0 8px 8px 0;
+            margin: 22px 0;
+        }
+
+        .atsar-title {
+            font-weight: 700;
+            color: #92400e;
+            margin-bottom: 8px;
+            font-size: 0.98rem;
+        }
+
+        .hikmah-list {
+            margin: 16px 0 24px 20px;
+        }
+
+        .hikmah-list li {
+            margin-bottom: 10px;
+            padding-left: 6px;
+        }
+
+        .nav-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .btn-back {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-decoration: none;
+            padding: 11px 22px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-back:hover {
+            background-color: var(--dark-green);
+        }
+
+        .btn-outline {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary-green);
+            border: 1.5px solid var(--primary-green);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--light-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 20px 36px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 640px) {
+            .article-header h1 {
+                font-size: 1.45rem;
+            }
+            .article-box {
+                padding: 24px 20px;
+            }
+            .arabic-text {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="article-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a> &rsaquo; <a href="renungan.html">Renungan &amp; I'tibar</a> &rsaquo; Berkah Mahar &amp; Walimah
+            </div>
+            <span class="badge-header">Berkah Pernikahan</span>
+            <h1>10. Menjemput Berkah dari Mahar yang Mudah dan Walimah Tanpa Beban Utang</h1>
+            <div class="article-meta">Ditulis oleh Tim Kepenghuluan &amp; Penyuluh Agama KUA Kecamatan Semparuk &bull; 23 Desember 2026</div>
+        </div>
+    </header>
+
+    <main class="container article-wrapper">
+        <article class="article-box">
+            <p class="lead-paragraph">
+                Pernikahan adalah gerbang ibadah terpanjang dalam kehidupan seorang mukmin. Namun, tidak sedikit pasangan muda dan keluarga yang justru menunda kebaikan ini atau mengawalinya dengan lilitan utang demi mengejar standar pesta dan mahar yang memberatkan.
+            </p>
+
+            <h2>1. Mahar Sebagai Simbol Kemuliaan, Bukan Alat Transaksi</h2>
+            <p>
+                Dalam syariat Islam, mahar (shadaq) adalah pemberian wajib dari calon suami kepada calon istri sebagai tanda ketulusan, penghormatan, dan kesiapan memikul tanggung jawab. Allah Subhanahu wa Ta'ala memerintahkan agar mahar diberikan dengan penuh kerelaan hati tanpa menyulitkan pihak laki-laki.
+            </p>
+
+            <div class="dalil-box">
+                <div class="arabic-text">
+                    وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً ۚ فَإِنْ طِبْنَ لَكُمْ عَنْ شَيْءٍ مِنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَرِيئًا
+                </div>
+                <div class="dalil-translation">
+                    "Dan berikanlah maskawin (mahar) kepada perempuan (yang kamu nikahi) sebagai pemberian yang penuh kerelaan. Kemudian, jika mereka menyerahkan kepada kamu sebagian dari (maskawin) itu dengan senang hati, maka terimalah dan nikmatilah pemberian itu dengan senang hati."
+                </div>
+                <div class="dalil-source">&mdash; QS. An-Nisa' (4): 4</div>
+            </div>
+
+            <h2>2. Hadis Shahih: Keberkahan Ada pada Kemudahan Mahar</h2>
+            <p>
+                Ukuran kemuliaan seorang wanita tidak pernah diukur dari mahalnya angka mahar yang dipatok oleh keluarganya. Sebaliknya, Rasulullah Shallallahu 'alaihi wa sallam menegaskan bahwa tanda paling nyata dari keberkahan sebuah pernikahan adalah kemudahan dalam mahar dan prosesnya.
+            </p>
+
+            <div class="dalil-box">
+                <div class="arabic-text">
+                    إِنَّ أَعْظَمَ النِّكَاحِ بَرَكَةً أَيْسَرُهُ مَؤُونَةً
+                </div>
+                <div class="dalil-translation">
+                    "Sesungguhnya pernikahan yang paling besar keberkahannya adalah yang paling ringan (mudah) mahar dan biayanya."
+                </div>
+                <div class="dalil-source">&mdash; HR. Ahmad (no. 24529) dan Al-Baihaqi dalam Syu'abul Iman, dinilai hasan/shahih oleh para ulama hadis</div>
+            </div>
+
+            <p>
+                Dalam riwayat shahih lainnya dari Sahl bin Sa'd radhiyallahu 'anhu, Rasulullah Shallallahu 'alaihi wa sallam bahkan menikahkan seorang sahabat yang tidak memiliki harta benda hanya dengan mahar berupa cincin besi, dan ketika cincin besi pun tidak ada, beliau menikahkannya dengan hafalan ayat Al-Qur'an yang dimilikinya (HR. Bukhari no. 5121 dan Muslim no. 1425).
+            </p>
+            <h2>3. Atsar Sahabat: Peringatan Umar bin Khattab Radhiyallahu 'Anhu</h2>
+            <p>
+                Para sahabat Nabi sangat menjaga agar umat Islam tidak terjebak dalam budaya saling berbangga dengan tingginya mahar yang justru akan menyulitkan para pemuda untuk menikah secara halal dan membuka pintu kemaksiatan.
+            </p>
+
+            <div class="atsar-box">
+                <div class="atsar-title">Atsar Khalifah Umar bin Khattab radhiyallahu 'anhu:</div>
+                <div class="arabic-text">
+                    أَلَا لَا تُغَالُوا صَدُقَةَ النِّسَاءِ، فَإِنَّهَا لَوْ كَانَتْ مَكْرُمَةً فِي الدُّنْيَا أَوْ تَقْوَى عِنْدَ اللَّهِ لَكَانَ أَوْلَاكُمْ بِهَا نَبِيُّ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+                </div>
+                <p style="margin-bottom: 8px; text-align: left;">
+                    <em>"Ketahuilah, janganlah kalian berlebih-lebihan (memahalkan) dalam menetapkan mahar wanita! Sebab seandainya mahar yang mahal itu merupakan kemuliaan di dunia atau ketakwaan di sisi Allah, niscaya Nabi Allah Shallallahu 'alaihi wa sallam adalah orang yang paling utama melakukannya (namun beliau tidak pernah menikahi istri-istrinya maupun menikahkan putri-putrinya dengan mahar yang memberatkan)."</em>
+                </p>
+                <div class="dalil-source">&mdash; HR. Abu Dawud (no. 2106) dan At-Tirmidzi (no. 1114), dinilai hasan shahih</div>
+            </div>
+
+            <h2>4. Walimah Sederhana Sesuai Kemampuan (Tanpa Memaksakan Utang)</h2>
+            <p>
+                Syariat Islam menganjurkan <em>walimatul 'ursy</em> (resepsi pernikahan) sebagai bentuk rasa syukur sekaligus pengumuman resmi kepada masyarakat agar terhindar dari fitnah. Namun, walimah dilaksanakan sesuai kemampuan, bukan dengan berutang demi menjaga gengsi sosial.
+            </p>
+
+            <div class="dalil-box">
+                <div class="arabic-text">
+                    أَوْلِمْ وَلَوْ بِشَاةٍ
+                </div>
+                <div class="dalil-translation">
+                    "Selenggarakanlah walimah meskipun hanya dengan menyembelih seekor kambing."
+                </div>
+                <div class="dalil-source">&mdash; HR. Bukhari (no. 2048) dan Muslim (no. 1427)</div>
+            </div>
+
+            <p>
+                Bahkan ketika Rasulullah Shallallahu 'alaihi wa sallam menikahi Shafiyyah radhiyallahu 'anha dalam perjalanan, walimah beliau hanyalah berupa hidangan sederhana dari kurma, keju kering (<em>aqith</em>), dan minyak samin (HR. Bukhari no. 371). Hal ini mengajarkan bahwa esensi walimah adalah keberkahan doa tamu undangan, bukan kemewahan hidangan.
+            </p>
+
+            <h2>5. Nasihat Ulama Salafus Saleh untuk Calon Pengantin &amp; Orang Tua</h2>
+            <p>
+                Para ulama Salafus Saleh senantiasa mengingatkan umat agar mendahulukan keberkahan syariat daripada pujian manusia dalam urusan pernikahan.
+            </p>
+
+            <div class="atsar-box">
+                <div class="atsar-title">Pandangan Imam Ibnul Qayyim rahimahullah (Zadul Ma'ad, 5/187):</div>
+                <p style="margin-bottom: 0; text-align: left;">
+                    <em>"Tingginya mahar dan berlebih-lebihan dalam biaya pernikahan merupakan perkara yang dibenci dalam syariat dan mengurangi keberkahannya. Sebab semakin ringan biaya pernikahan, semakin besar keberkahan yang Allah turunkan di dalamnya, dan semakin mudah pintu-pintu kebaikan terbuka bagi pasangan tersebut."</em>
+                </p>
+            </div>
+            <p><strong>I'tibar dan Renungan bagi Keluarga di Kecamatan Semparuk:</strong></p>
+            <ul class="hikmah-list">
+                <li><strong>Bagi Orang Tua Wali:</strong> Mudahkanlah urusan pemuda yang baik agama dan akhlaknya saat meminang putri kita. Kebahagiaan anak tidak ditentukan oleh megahnya pelaminan sehari, melainkan ketenangan rumah tangga seumur hidup.</li>
+                <li><strong>Bagi Calon Pengantin:</strong> Jangan korbankan ketenangan awal rumah tangga dengan cicilan utang resepsi. Mulailah kehidupan berumah tangga dengan hati yang lapang, rezeki yang halal, dan doa restu kedua orang tua.</li>
+                <li><strong>Kesederhanaan adalah Kunci:</strong> Pesta yang sederhana namun penuh doa orang-orang saleh jauh lebih mulia di sisi Allah daripada pesta mewah yang diiringi riya, pemborosan (<em>israf</em>), dan beban utang setelahnya.</li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="renungan.html" class="btn-back">&larr; Kembali ke Daftar Renungan</a>
+                <a href="renungan-bakti-orang-tua-mertua.html" class="btn-outline">Renungan Berikutnya (No. 11) &rarr;</a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        &copy; 2026 KUA Kecamatan Semparuk &mdash; Kementerian Agama Kabupaten Sambas
+    </footer>
+
+</body>
+</html>
