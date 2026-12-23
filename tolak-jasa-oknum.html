@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imbauan Resmi: Tolak Jasa Oknum &amp; Calo - KUA Kecamatan Semparuk</title>
+    <link rel="icon" type="image/png" href="logo-kemenag.png?v=2">
+    <link rel="apple-touch-icon" href="logo-kemenag.png?v=2">
+    <style>
+        :root {
+            --primary-green: #0b3d24;
+            --hover-green: #14532d;
+            --light-green: #ecfdf5;
+            --accent-gold: #facc15;
+            --gold-dark: #ca8a04;
+            --danger-red: #b91c1c;
+            --danger-bg: #fef2f2;
+            --danger-border: #fecaca;
+            --text-dark: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f4f7f5;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.75;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Banner */
+        .page-header {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 45px 20px 60px;
+            text-align: center;
+            border-bottom: 4px solid var(--accent-gold);
+        }
+
+        .breadcrumb {
+            font-size: 0.85rem;
+            color: #d1fae5;
+            margin-bottom: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .zi-badge {
+            display: inline-block;
+            background-color: rgba(250, 204, 21, 0.15);
+            color: var(--accent-gold);
+            border: 1px solid var(--accent-gold);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 5px 16px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+        }
+
+        .page-header h1 {
+            font-size: 1.9rem;
+            line-height: 1.35;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .page-header p {
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: 1rem;
+            color: #e2e8f0;
+        }
+
+        /* Main Card Wrapper */
+        .main-wrapper {
+            margin-top: -32px;
+            margin-bottom: 50px;
+        }
+
+        .content-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 36px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        /* Warning Alert Box */
+        .warning-banner {
+            background-color: var(--danger-bg);
+            border: 2px solid var(--danger-border);
+            border-left: 6px solid var(--danger-red);
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 30px;
+        }
+
+        .warning-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--danger-red);
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .warning-banner p {
+            color: #7f1d1d;
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .gratis-pill {
+            display: inline-block;
+            background-color: var(--danger-red);
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 6px 14px;
+            border-radius: 6px;
+            margin-top: 4px;
+        }
+
+        /* Section Headings */
+        h2 {
+            color: var(--primary-green);
+            font-size: 1.3rem;
+            margin-top: 28px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        /* Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 20px 0 28px;
+        }
+
+        .info-item {
+            background-color: var(--light-green);
+            border: 1px solid #bbf7d0;
+            border-top: 4px solid var(--primary-green);
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .info-item h3 {
+            color: var(--primary-green);
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+        }
+
+        .info-item p {
+            font-size: 0.93rem;
+            color: var(--text-dark);
+        }
+
+        /* Legal Box */
+        .legal-box {
+            background-color: #fefce8;
+            border: 1px solid #fef08a;
+            border-left: 5px solid var(--gold-dark);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 22px 0;
+        }
+
+        .legal-box h3 {
+            color: #854d0e;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+        }
+
+        .legal-list {
+            margin-left: 20px;
+            color: #374151;
+            font-size: 0.95rem;
+        }
+
+        .legal-list li {
+            margin-bottom: 8px;
+        }
+
+        /* Pengaduan Box */
+        .report-box {
+            background-color: var(--primary-green);
+            color: var(--white);
+            border-radius: 10px;
+            padding: 26px;
+            margin-top: 30px;
+            text-align: center;
+            border: 2px solid var(--accent-gold);
+        }
+
+        .report-box h3 {
+            color: var(--accent-gold);
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .report-box p {
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            max-width: 640px;
+            margin: 0 auto 18px;
+        }
+
+        .btn-wa {
+            display: inline-block;
+            background-color: #16a34a;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.98rem;
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: 1.5px solid #86efac;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-wa:hover {
+            background-color: #15803d;
+        }
+
+        /* Bottom Navigation */
+        .nav-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 32px;
+            padding-top: 22px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .btn-back {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--accent-gold);
+            border: 1.5px solid var(--accent-gold);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-back:hover {
+            background-color: var(--hover-green);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary-green);
+            border: 1.5px solid var(--primary-green);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--light-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 20px 36px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 640px) {
+            .page-header h1 {
+                font-size: 1.5rem;
+            }
+            .content-card {
+                padding: 22px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a> &rsaquo; Persyaratan &rsaquo; Imbauan Tolak Jasa Oknum
+            </div>
+            <span class="zi-badge">Zona Integritas &bull; Bersih dari Pungli &amp; Calo</span>
+            <h1>Imbauan Resmi: Tolak Jasa Oknum &amp; Calo Percepatan Dokumen</h1>
+            <p>Komitmen KUA Kecamatan Semparuk dalam mewujudkan pelayanan pencatatan nikah dan rujuk yang jujur, transparan, dan bebas pungutan liar.</p>
+        </div>
+    </header>
+
+    <main class="container main-wrapper">
+        <div class="content-card">
+
+            <!-- Kotak Peringatan Merah -->
+            <div class="warning-banner">
+                <div class="warning-title">
+                    <span>&#9888;&#65039; PERINGATAN &amp; IMBAUAN RESMI KUA KECAMATAN SEMPARUK</span>
+                </div>
+                <p>
+                    Masyarakat dan calon pengantin diimbau untuk <strong>TIDAK MENGGUNAKAN JASA OKNUM / CALO</strong> yang menjanjikan percepatan penerbitan maupun perubahan data dokumen kependudukan (KTP-el, Kartu Keluarga, Akta Kelahiran) maupun berkas pendaftaran nikah dengan meminta sejumlah imbalan uang.
+                </p>
+                <span class="gratis-pill">Pendaftaran Nikah di Kantor KUA &amp; Pengurusan Adminduk: GRATIS (Rp 0,-)</span>
+            </div>
+            <h2>1. Mengapa Harus Menolak Jasa Oknum / Calo?</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <h3>&#10004; Biaya Resmi Jelas &amp; Transparan</h3>
+                    <p>Pengurusan dokumen kependudukan (KK, KTP-el, Akta) di Disdukcapil serta pendaftaran nikah di Kantor KUA pada jam kerja adalah <strong>GRATIS (Rp 0,-)</strong>. Biaya nikah di luar kantor (Rp 600.000) disetor langsung ke kas negara melalui kode billing resmi (SIMPONI), bukan tunai ke perorangan.</p>
+                </div>
+                <div class="info-item">
+                    <h3>&#10004; Keamanan Data &amp; Keaslian Dokumen</h3>
+                    <p>Menyerahkan berkas penting kepada pihak tidak resmi berisiko memicu pemalsuan data, kesalahan input nama/tanggal lahir, hingga penyalahgunaan identitas pribadi yang merugikan masa depan rumah tangga Anda.</p>
+                </div>
+                <div class="info-item">
+                    <h3>&#10004; Prosedur Mandiri Sudah Mudah</h3>
+                    <p>Seluruh perbaikan data kependudukan kini dapat diurus langsung melalui layanan resmi Disdukcapil Kabupaten Sambas maupun melalui loket pelayanan tatap muka di KUA Kecamatan Semparuk tanpa perantara.</p>
+                </div>
+            </div>
+
+            <h2>2. Dasar Hukum &amp; Ancaman Sanksi Pidana</h2>
+            <div class="legal-box">
+                <h3>Ketentuan Perundang-Undangan yang Berlaku:</h3>
+                <ul class="legal-list">
+                    <li><strong>UU No. 24 Tahun 2013 tentang Administrasi Kependudukan (Pasal 79A):</strong> Pengurusan dan penerbitan seluruh Dokumen Kependudukan tidak dipungut biaya (gratis).</li>
+                    <li><strong>Pasal 95B UU No. 24 Tahun 2013:</strong> Setiap orang atau pejabat yang memerintahkan, memfasilitasi, atau melakukan pungutan biaya dalam pengurusan dokumen kependudukan dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp 75.000.000,-.</li>
+                    <li><strong>Kitab Undang-Undang Hukum Pidana (KUHP) &amp; Perpres No. 87 Tahun 2016 (Satgas Saber Pungli):</strong> Segala bentuk pemalsuan dokumen negara, penyuapan, dan pungutan liar di luar ketentuan resmi merupakan tindak pidana hukum.</li>
+                </ul>
+            </div>
+
+            <!-- Kotak Pengaduan Masyarakat -->
+            <div class="report-box">
+                <h3>Temukan Indikasi Pungli atau Oknum Calo? Laporkan!</h3>
+                <p>
+                    Apabila Anda menemukan oknum yang mengatasnamakan pegawai KUA Kecamatan Semparuk atau meminta imbalan di luar ketentuan resmi, segera hubungi saluran pengaduan resmi kami. Identitas pelapor dijamin kerahasiaannya.
+                </p>
+                <a href="index.html#kontak" class="btn-wa">&#128222; Hubungi Layanan Pengaduan KUA Semparuk</a>
+            </div>
+
+            <!-- Navigasi Bawah -->
+            <div class="nav-actions">
+                <a href="index.html" class="btn-back">&larr; Kembali ke Beranda</a>
+                <a href="panduan-berkas.html" class="btn-secondary">Lihat Panduan Validasi Berkas &rarr;</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 KUA Kecamatan Semparuk &mdash; Kementerian Agama Kabupaten Sambas
+    </footer>
+
+</body>
+</html>
