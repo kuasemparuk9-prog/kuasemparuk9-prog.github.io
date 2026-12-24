@@ -299,13 +299,258 @@
         </ul>
       </div>
 
-      <!-- Persiapan 3 -->
+            <!-- Persiapan 3 -->
       <div style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px;">
         <h4 style="color: #0b6e4f; margin: 0 0 8px 0; font-size: 1.05rem;">C. Selesaikan Perbaikan Terlebih Dahulu (Jika Ada Perbedaan)</h4>
         <ul style="margin: 0 0 12px 0; padding-left: 20px; font-size: 0.95rem;">
           <li style="margin-bottom: 6px;"><strong>Acuan Utama KUA:</strong> Pencatatan nikah mengacu pada <strong>Akta Kelahiran</strong> dan <strong>Buku Nikah Orang Tua</strong> yang sudah sinkron dengan <strong>KK dan KTP-el</strong>.</li>
-          <li style="margin-bottom: 6px;"><strong>Perbaikan ke Disdukcapil:</strong> Ajukan pembetulan data KK, KTP-el, atau Akta Kelahiran ke <strong>Disdukcapil Kabupaten Sambas</strong> sebelum mengurus pengantar nikah (N1–N4) di desa.</li>
-          <li><strong>Surat Keterangan Beda Nama:</strong> Jika perbedaan hanya terdapat pada Ijazah, mintalah surat keterangan resmi dari sekolah/instansi penerbit ijazah atau sesuaikan data di Dukcapil.</li>
+          <li style="margin-bottom: 6px;"><strong>Perbaikan ke Disdukcapil:</strong> Ajukan pembetulan data KK, KTP-el, atau Akta Kelahiran ke <strong>Disdukcapil Kabupaten Sambas</strong> menggunakan surat pengantar resmi dari KUA Semparuk sebelum mengurus pengantar nikah (N1–N4) di desa.</li>
+          <li><strong>Isbat Nikah / Nikah Sirri:</strong> Bagi pasangan yang menikah secara agama (sirri) atau baru selesai sidang Isbat Nikah di Pengadilan Agama Sambas, gunakan draf surat keterangan/pengantar di bawah ini.</li>
+        </ul>
+
+        <!-- AREA UNDUH 5 DRAF SURAT WORD RESMI KUA SEMPARUK -->
+        <div style="background-color: #eef6f2; border: 1px dashed #0b6e4f; border-radius: 8px; padding: 12px; margin-bottom: 14px;">
+          <p style="margin: 0 0 8px 0; font-weight: 700; color: #0b6e4f; font-size: 0.9rem;">
+            📥 Unduh Draf Surat Pengantar / Keterangan Resmi (Format Word):
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <button type="button" onclick="unduhSuratWord('kk')" style="cursor: pointer; background-color: #0b6e4f; color: #ffffff; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;">
+              📄 1. Pengantar Perubahan KK
+            </button>
+            <button type="button" onclick="unduhSuratWord('akta')" style="cursor: pointer; background-color: #0b6e4f; color: #ffffff; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;">
+              📄 2. Pengantar Perubahan Akta Lahir
+            </button>
+            <button type="button" onclick="unduhSuratWord('bedanama')" style="cursor: pointer; background-color: #475569; color: #ffffff; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;">
+              📄 3. Ket. Beda Penulisan Nama
+            </button>
+            <button type="button" onclick="unduhSuratWord('tidak_tercatat')" style="cursor: pointer; background-color: #b45309; color: #ffffff; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;">
+              📄 4. Ket. Nikah Tidak Tercatat (Isbat PA)
+            </button>
+            <button type="button" onclick="unduhSuratWord('pasca_isbat')" style="cursor: pointer; background-color: #0369a1; color: #ffffff; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;">
+              📄 5. Pengantar Capil Pasca Isbat Nikah
+            </button>
+          </div>
+          <p style="margin: 8px 0 0 0; font-size: 0.8rem; color: #475569;">
+            *Silakan unduh, isi data pada bagian titik-titik, cetak, lalu bawa ke Kantor KUA Kecamatan Semparuk untuk penomoran surat, tanda tangan Kepala KUA, dan stempel basah.
+          </p>
+        </div>
+
+        <!-- TOMBOL KONSULTASI WHATSAPP -->
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #16a34a; color: #ffffff; text-decoration: none; padding: 9px 15px; border-radius: 6px; font-weight: 600; font-size: 0.88rem;">
+            💬 Konsultasi Perbaikan KK &amp; Akta (WA Disdukcapil Sambas)
+          </a>
+          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #0284c7; color: #ffffff; text-decoration: none; padding: 9px 15px; border-radius: 6px; font-weight: 600; font-size: 0.88rem;">
+            📞 Tanya Admin KUA Semparuk (WhatsApp)
+          </a>
+        </div>
+      </div>
+
+<script>
+function unduhSuratWord(jenis) {
+  const kopSurat = `
+    <div style="text-align: center; border-bottom: 3px double #000000; padding-bottom: 6px; margin-bottom: 14px;">
+      <p style="margin: 0; font-size: 13pt; font-weight: bold;">KEMENTERIAN AGAMA REPUBLIK INDONESIA</p>
+      <p style="margin: 0; font-size: 12pt; font-weight: bold;">KANTOR KEMENTERIAN AGAMA KABUPATEN SAMBAS</p>
+      <p style="margin: 0; font-size: 13pt; font-weight: bold;">KANTOR URUSAN AGAMA KECAMATAN SEMPARUK</p>
+      <p style="margin: 2px 0 0 0; font-size: 9.5pt;">Jalan Anugerah No. 09, Desa Semparuk, Kec. Semparuk, Kab. Sambas, Kalbar 79457</p>
+      <p style="margin: 1px 0 0 0; font-size: 9pt;">Email: kuasemparuk9@gmail.com | Website: https://github.io</p>
+    </div>
+  `;
+
+  const ttdKepala = `
+    <table style="width: 100%; margin-top: 28px; border: none; border-collapse: collapse;">
+      <tr>
+        <td style="width: 52%;"></td>
+        <td style="width: 48%; text-align: left; vertical-align: top;">
+          Semparuk, .............................. 2026<br>
+          Kepala KUA Kecamatan Semparuk,<br><br><br><br>
+          <strong><u>Nurdin, S. Ag</u></strong><br>
+          NIP. 197103071998031001
+        </td>
+      </tr>
+    </table>
+  `;
+
+  let judulFile = "Surat_KUA_Semparuk.doc";
+  let isiSurat = "";
+
+  if (jenis === 'kk') {
+    judulFile = "Pengantar_Perubahan_Data_KK_KUA_Semparuk.doc";
+    isiSurat = `
+      <table style="width: 100%; border: none; border-collapse: collapse; margin-bottom: 14px;">
+        <tr>
+          <td style="width: 14%; vertical-align: top;">Nomor</td>
+          <td style="width: 2%; vertical-align: top;">:</td>
+          <td style="width: 44%; vertical-align: top;">B- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/Kua.14.01.13/PW.01/12/2026</td>
+          <td style="width: 40%; vertical-align: top;" rowspan="4">
+            Yth. Kepala Dinas Kependudukan<br>
+            dan Pencatatan Sipil Kabupaten Sambas<br>
+            di &ndash; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sambas
+          </td>
+        </tr>
+        <tr><td style="vertical-align: top;">Sifat</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">Biasa</td></tr>
+        <tr><td style="vertical-align: top;">Lampiran</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">1 (Satu) Berkas</td></tr>
+        <tr><td style="vertical-align: top;">Hal</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;"><strong>Pengantar Permohonan Perubahan Data Kartu Keluarga (KK)</strong></td></tr>
+      </table>
+      <p><em>Assalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+      <p style="text-align: justify;">Dengan hormat, berdasarkan hasil verifikasi dokumen pencatatan pernikahan yang tercatat pada Kantor Urusan Agama Kecamatan Semparuk serta permohonan dari warga yang bersangkutan, bersama ini kami sampaikan surat pengantar untuk proses Perubahan/Penyesuaian Data pada Kartu Keluarga (KK) atas nama:</p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 12px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Suami</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK Suami</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Nama Istri</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK Istri</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Nomor Akta Nikah</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tanggal Akad Nikah</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="text-align: justify;">Adapun perubahan data yang diajukan meliputi pembaruan status perkawinan (Kawin Tercatat) dan/atau penyesuaian elemen biodata berdasarkan dokumen kutipan akta nikah resmi yang terlampir.</p>
+      <p style="text-align: justify;">Demikian surat pengantar ini dibuat untuk dapat dipergunakan sebagaimana mestinya. Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih.</p>
+      <p><em>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+    `;
+  } else if (jenis === 'akta') {
+    judulFile = "Pengantar_Perubahan_Data_Akta_Kelahiran_KUA_Semparuk.doc";
+    isiSurat = `
+      <table style="width: 100%; border: none; border-collapse: collapse; margin-bottom: 14px;">
+        <tr>
+          <td style="width: 14%; vertical-align: top;">Nomor</td>
+          <td style="width: 2%; vertical-align: top;">:</td>
+          <td style="width: 44%; vertical-align: top;">B- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/Kua.14.01.13/PW.01/12/2026</td>
+          <td style="width: 40%; vertical-align: top;" rowspan="4">
+            Yth. Kepala Dinas Kependudukan<br>
+            dan Pencatatan Sipil Kabupaten Sambas<br>
+            di &ndash; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sambas
+          </td>
+        </tr>
+        <tr><td style="vertical-align: top;">Sifat</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">Biasa</td></tr>
+        <tr><td style="vertical-align: top;">Lampiran</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">1 (Satu) Berkas</td></tr>
+        <tr><td style="vertical-align: top;">Hal</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;"><strong>Pengantar Permohonan Perubahan Data Akta Kelahiran</strong></td></tr>
+      </table>
+      <p><em>Assalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+      <p style="text-align: justify;">Dengan hormat, menerangkan bahwa berdasarkan register pencatatan pernikahan yang ada pada Kantor Urusan Agama Kecamatan Semparuk, bersama ini kami memberikan pengantar kepada warga kami untuk mengajukan Perubahan/Penyesuaian Data pada Kutipan Akta Kelahiran (penambahan/perbaikan nama orang tua atau pembetulan elemen identitas sesuai Buku Nikah) atas nama:</p>
+      <p style="margin: 8px 0 4px 0;"><strong>A. Data Orang Tua / Pemohon:</strong></p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 10px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Ayah</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>Nama Ibu</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Nomor Akta Nikah</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tanggal Pernikahan</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="margin: 8px 0 4px 0;"><strong>B. Data Anak / Pemilik Akta Kelahiran:</strong></p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 12px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Lengkap</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tempat, Tanggal Lahir</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Nomor Akta Kelahiran</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="text-align: justify;">Demikian surat pengantar ini disampaikan sebagai bahan pertimbangan dan kelengkapan administrasi pencatatan sipil pada Dinas Kependudukan dan Pencatatan Sipil Kabupaten Sambas. Atas perhatian dan bantuannya, kami ucapkan terima kasih.</p>
+      <p><em>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+    `;
+
+  } else if (jenis === 'bedanama') {
+    judulFile = "Surat_Keterangan_Beda_Penulisan_Nama_KUA_Semparuk.doc";
+    isiSurat = `
+      <div style="text-align: center; margin-bottom: 14px;">
+        <p style="margin: 0; font-size: 12pt; font-weight: bold; text-decoration: underline;">SURAT KETERANGAN BEDA PENULISAN NAMA</p>
+        <p style="margin: 2px 0 0 0; font-size: 11pt;">Nomor: B- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/Kua.14.01.13/PW.01/12/2026</p>
+      </div>
+      <p style="text-align: justify;">Yang bertanda tangan di bawah ini, Kepala Kantor Urusan Agama Kecamatan Semparuk Kabupaten Sambas, menerangkan dengan sesungguhnya bahwa berdasarkan dokumen pencatatan pernikahan yang ada pada kantor kami:</p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 10px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Tertulis di Buku Nikah</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>Nomor Akta Nikah</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tanggal Akad Nikah</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Nama Suami / Istri</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="text-align: justify;">Terdapat perbedaan penulisan nama dengan dokumen kependudukan yang dimiliki oleh yang bersangkutan, yaitu:</p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 12px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama di KTP-el / KK / Akta</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tempat, Tanggal Lahir</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="text-align: justify;">Berdasarkan penelitian berkas pemeriksaan nikah dan bukti identitas pendukung yang dilampirkan, kami menerangkan bahwa kedua penulisan nama tersebut di atas merujuk pada satu orang/subjek hukum yang sama.</p>
+      <p style="text-align: justify;">Surat keterangan ini ditujukan kepada Kepala Dinas Kependudukan dan Pencatatan Sipil Kabupaten Sambas sebagai bahan pertimbangan untuk penyelarasan/perbaikan dokumen kependudukan sesuai ketentuan yang berlaku. Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>
+    `;
+  } else if (jenis === 'tidak_tercatat') {
+    judulFile = "Surat_Keterangan_Pernikahan_Tidak_Tercatat_KUA_Semparuk.doc";
+    isiSurat = `
+      <div style="text-align: center; margin-bottom: 14px;">
+        <p style="margin: 0; font-size: 12pt; font-weight: bold; text-decoration: underline;">SURAT KETERANGAN PERNIKAHAN TIDAK TERCATAT</p>
+        <p style="margin: 2px 0 0 0; font-size: 11pt;">Nomor: B- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/Kua.14.01.13/PW.01/12/2026</p>
+      </div>
+      <p style="text-align: justify;">Yang bertanda tangan di bawah ini, Kepala Kantor Urusan Agama Kecamatan Semparuk Kabupaten Sambas, menerangkan dengan sesungguhnya bahwa berdasarkan pemeriksaan pada Buku Register Pencatatan Nikah di KUA Kecamatan Semparuk, pernikahan dari pasangan:</p>
+      <p style="margin: 6px 0 2px 0;"><strong>1. Pihak Suami:</strong></p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 8px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Lengkap</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tempat, Tanggal Lahir</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Pekerjaan</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="margin: 6px 0 2px 0;"><strong>2. Pihak Istri:</strong></p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 10px; border-collapse: collapse;">
+        <tr><td style="width: 34%;">Nama Lengkap</td><td style="width: 2%;">:</td><td>....................................................................................</td></tr>
+        <tr><td>NIK</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Tempat, Tanggal Lahir</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Pekerjaan</td><td>:</td><td>....................................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>....................................................................................</td></tr>
+      </table>
+      <p style="text-align: justify;">Berdasarkan pengakuan yang bersangkutan dan surat keterangan dari Kepala Desa .............................., pasangan tersebut telah melangsungkan pernikahan secara agama Islam (nikah sirri) pada tanggal .............................. di .............................., namun belum/tidak tercatat pada register pencatatan nikah di Kantor Urusan Agama Kecamatan Semparuk.</p>
+      <p style="text-align: justify;">Surat keterangan ini diberikan sebagai kelengkapan administrasi pengajuan Permohonan Isbat Nikah di Pengadilan Agama Sambas serta keperluan administrasi kependudukan pada Dinas Kependudukan dan Pencatatan Sipil Kabupaten Sambas. Demikian surat keterangan ini dibuat dengan sebenarnya untuk dapat dipergunakan sebagaimana mestinya.</p>
+    `;
+
+  } else if (jenis === 'pasca_isbat') {
+    judulFile = "Pengantar_Pencatatan_Sipil_Pasca_Isbat_Nikah_KUA_Semparuk.doc";
+    isiSurat = `
+      <table style="width: 100%; border: none; border-collapse: collapse; margin-bottom: 14px;">
+        <tr>
+          <td style="width: 14%; vertical-align: top;">Nomor</td>
+          <td style="width: 2%; vertical-align: top;">:</td>
+          <td style="width: 44%; vertical-align: top;">B- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/Kua.14.01.13/PW.01/12/2026</td>
+          <td style="width: 40%; vertical-align: top;" rowspan="4">
+            Yth. Kepala Dinas Kependudukan<br>
+            dan Pencatatan Sipil Kabupaten Sambas<br>
+            di &ndash; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sambas
+          </td>
+        </tr>
+        <tr><td style="vertical-align: top;">Sifat</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">Biasa</td></tr>
+        <tr><td style="vertical-align: top;">Lampiran</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;">1 (Satu) Berkas</td></tr>
+        <tr><td style="vertical-align: top;">Hal</td><td style="vertical-align: top;">:</td><td style="vertical-align: top;"><strong>Pengantar Pencatatan Sipil Pasca Isbat Nikah</strong></td></tr>
+      </table>
+      <p><em>Assalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+      <p style="text-align: justify;">Dengan hormat, menindaklanjuti Salinan Penetapan/Putusan Isbat Nikah dari Pengadilan Agama Sambas yang telah berkekuatan hukum tetap serta pencatatan pernikahan yang telah dilaksanakan pada Kantor Urusan Agama Kecamatan Semparuk, bersama ini kami sampaikan surat pengantar pembaruan data administrasi kependudukan atas nama:</p>
+      <table style="width: 100%; margin-left: 15px; margin-bottom: 8px; border-collapse: collapse;">
+        <tr><td style="width: 44%;">Nama Suami</td><td style="width: 2%;">:</td><td>..............................................................................</td></tr>
+        <tr><td>NIK Suami</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Nama Istri</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>NIK Istri</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Alamat</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Nomor Salinan Penetapan / Putusan PA*</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Tanggal Salinan Penetapan / Putusan PA*</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Nomor Akta Nikah KUA</td><td>:</td><td>..............................................................................</td></tr>
+        <tr><td>Tanggal Pencatatan Nikah</td><td>:</td><td>..............................................................................</td></tr>
+      </table>
+      <p style="font-size: 9.5pt; font-style: italic; margin-top: 0; margin-bottom: 12px;">*Coret yang tidak perlu sesuai Salinan Penetapan/Putusan Pengadilan Agama Sambas</p>
+      <p style="text-align: justify;">Pernikahan pasangan tersebut di atas kini telah sah secara hukum negara dan resmi tercatat pada register pencatatan nikah KUA Kecamatan Semparuk, sehingga dapat dipergunakan sebagai dasar perubahan status perkawinan menjadi Kawin Tercatat pada Kartu Keluarga (KK), KTP-el, serta penyesuaian Akta Kelahiran anak.</p>
+      <p style="text-align: justify;">Demikian surat pengantar ini dibuat untuk dapat dipergunakan sebagaimana mestinya. Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih.</p>
+      <p><em>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</em></p>
+    `;
+  }
+
+  const htmlLengkap = "<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://w3.org'><head><meta charset='utf-8'><style>@page { size: A4; margin: 1.8cm 2cm 1.8cm 2cm; } body { font-family: 'Times New Roman', Times, serif; font-size: 11.5pt; line-height: 1.4; color: #000000; } td { padding: 2px 0; }</style></head><body>" + kopSurat + isiSurat + ttdKepala + "</body></html>";
+
+  const blob = new Blob(['\ufeff', htmlLengkap], { type: 'application/msword' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = judulFile;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
+}
+</script>
+
         </ul>
         <div style="display: flex; flex-wrap: wrap; gap: 10px;">
           <a href="https://wa.me." target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #16a34a; color: #ffffff; text-decoration: none; padding: 9px 15px; border-radius: 6px; font-weight: 600; font-size: 0.88rem;">
