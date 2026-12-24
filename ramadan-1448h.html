@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Info & Jadwal Ramadan 1448 H - KUA Kecamatan Semparuk</title>
+  <link rel="icon" type="image/png" href="logo-kemenag.png?v=2">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .top-bar {
+      background: linear-gradient(90deg, #0a3622, #0f5132);
+      color: #ffffff;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #facc15;
+    }
+    .top-bar h1 {
+      font-size: 1.15rem;
+      color: #facc15;
+    }
+    .btn-back {
+      background-color: #facc15;
+      color: #0a3622;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+    .ramadan-container {
+      max-width: 1140px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+    .ramadan-header {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 35px auto;
+    }
+    .ramadan-badge {
+      display: inline-block;
+      background-color: #fef08a;
+      color: #0a3622;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .ramadan-header h2 {
+      color: #0a3622;
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+    .ramadan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 24px;
+    }
+    .ramadan-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 5px solid #0f5132;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .ramadan-card h3 {
+      color: #0a3622;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 10px;
+    }
+    .dalil-box {
+      background-color: #f0fdf4;
+      border-left: 4px solid #15803d;
+      padding: 12px 15px;
+      margin: 12px 0;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.92rem;
+      color: #1e293b;
+    }
+    .arabic-text {
+      font-family: "Traditional Arabic", "Amiri", serif;
+      font-size: 1.4rem;
+      text-align: right;
+      direction: rtl;
+      color: #0a3622;
+      margin-bottom: 6px;
+      line-height: 1.8;
+    }
+    .mazhab-list {
+      margin: 10px 0 0 18px;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+    .mazhab-list li {
+      margin-bottom: 10px;
+    }
+    .btn-unduh-ramadan {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: #0f5132;
+      color: #facc15 !important;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+    .btn-unduh-ramadan:hover {
+      background-color: #0a3622;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.92rem;
+    }
+    .info-table th, .info-table td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: left;
+    }
+    .info-table th {
+      background-color: #0a3622;
+      color: #ffffff;
+    }
+    .calc-box {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 15px;
+      margin-top: 18px;
+    }
+    .calc-box label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #0a3622;
+    }
+    .calc-box input {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+    .calc-result {
+      background-color: #fef9c3;
+      border: 1px solid #facc15;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0a3622;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      background-color: #0a3622;
+      color: #cbd5e1;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-bar">
+    <h1>KUA KECAMATAN SEMPARUK</h1>
+    <a href="index.html" class="btn-back">← Kembali ke Beranda</a>
+  </header>
+
+  <main class="ramadan-container">
+    <div class="ramadan-header">
+      <span class="ramadan-badge">Edisi Khusus 1448 H / 2027 M</span>
+      <h2>Menyambut Bulan Suci Ramadan 1448 H</h2>
+      <p style="color: #475569;">Panduan Ibadah, Jadwal Imsakiyah Wilayah Kabupaten Sambas &amp; Kecamatan Semparuk, serta Ketentuan Zakat Fitrah sesuai Tuntunan Syariat.</p>
+    </div>
+
+    <div class="ramadan-grid">
+      
+      <!-- KARTU 1: JADWAL IMSAKIYAH, KALKULATOR & TOMBOL UNDUH -->
+      <div class="ramadan-card">
+        <h3>📅 Jadwal Imsakiyah &amp; Zakat Fitrah</h3>
+        <p style="font-size: 0.93rem; color: #334155;">
+          Pedoman waktu Imsak, Subuh, dan Magrib (Buka Puasa) resmi Kementerian Agama untuk wilayah <strong>Kecamatan Semparuk &amp; Kabupaten Sambas</strong>.
+        </p>
+        
+        <table class="info-table">
+          <thead>
+            <tr>
+              <th>Keterangan</th>
+              <th>Informasi Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Perkiraan 1 Ramadan</strong></td>
+              <td>Menunggu Sidang Isbat Kemenag RI (Februari 2027)</td>
+            </tr>
+            <tr>
+              <td><strong>Zona Waktu</strong></td>
+              <td>WIB (Kalimantan Barat / Kab. Sambas)</td>
+            </tr>
+            <tr>
+              <td><strong>Kadar Zakat Fitrah</strong></td>
+              <td>2,5 kg atau 3,5 liter beras makanan pokok (atau sesuai SK Bupati/Kemenag Sambas)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- KALKULATOR HITUNG ZAKAT FITRAH KELUARGA -->
+        <div class="calc-box">
+          <label for="jumlahJiwa">🧮 Hitung Kebutuhan Beras Zakat Keluarga (Jiwa):</label>
+          <input type="number" id="jumlahJiwa" min="1" value="1" oninput="hitungZakat()">
+          <div class="calc-result" id="hasilZakat">
+            Total Zakat (1 Jiwa): <strong>2,5 kg</strong> atau <strong>3,5 liter</strong> beras.
+          </div>
+        </div>
+
+        <a href="imsakiyah-sambas-1448h.pdf" download="Jadwal-Imsakiyah-Sambas-1448H.pdf" target="_blank" class="btn-unduh-ramadan">
+          ⬇ Unduh Jadwal Imsakiyah 1448 H (PDF)
+        </a>
+      </div>
+      <!-- KARTU 2: DALIL AL-QUR'AN, HADIS & ATSAR SAHABAT -->
+      <div class="ramadan-card">
+        <h3>📖 Dalil Al-Qur'an, Hadis &amp; Atsar Sahabat</h3>
+        
+        <div class="dalil-box">
+          <strong>1. Dalil Al-Qur'an (QS. Al-A'la: 14–15):</strong>
+          <div class="arabic-text">قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ ﴿١٤﴾ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ﴿١٥﴾</div>
+          <em>"Sungguh beruntung orang yang menyucikan diri (dengan berzakat), dan mengingat nama Tuhannya, lalu dia salat."</em> (Para ulama salaf seperti Umar bin Abdul Aziz menafsirkan ayat ini berkenaan dengan Zakat Fitrah dan Salat Id).
+        </div>
+
+        <div class="dalil-box">
+          <strong>2. Hadis Sahih (HR. Bukhari &amp; Muslim):</strong><br>
+          Dari Ibnu Umar <em>radhiyallahu 'anhuma</em>: <em>"Rasulullah ﷺ mewajibkan zakat fitrah satu sha' kurma atau satu sha' gandum atas budak dan orang merdeka, laki-laki dan perempuan, anak kecil dan orang dewasa dari kaum muslimin. Beliau memerintahkan agar ditunaikan sebelum orang-orang keluar menuju salat (Id)."</em> (HR. Bukhari no. 1503 &amp; Muslim no. 984).
+        </div>
+
+        <div class="dalil-box">
+          <strong>3. Hadis Hikmah Zakat Fitrah (HR. Abu Dawud &amp; Ibnu Majah):</strong><br>
+          Dari Ibnu Abbas <em>radhiyallahu 'anhuma</em>: <em>"Rasulullah ﷺ mewajibkan zakat fitrah sebagai penyuci bagi orang yang berpuasa dari perbuatan sia-sia dan kata-kata kotor, serta sebagai pemberian makan bagi orang-orang miskin."</em> (HR. Abu Dawud no. 1609 &amp; Ibnu Majah no. 1827).
+        </div>
+
+        <div class="dalil-box">
+          <strong>4. Atsar Para Sahabat <em>Radhiyallahu 'Anhum Ajma'in</em>:</strong><br>
+          • <strong>Abu Sa'id Al-Khudri:</strong> <em>"Kami dahulu mengeluarkan zakat fitrah pada masa Nabi ﷺ sebanyak satu sha' makanan..."</em> (HR. Bukhari no. 1506).<br>
+          • <strong>Abdullah bin Umar:</strong> Nafi' meriwayatkan bahwa Ibnu Umar biasa menunaikan zakat fitrah kepada amil satu atau dua hari sebelum Hari Raya Idulfitri. (HR. Bukhari no. 1511).
+        </div>
+      </div>
+
+      <!-- KARTU 3: PENDAPAT IMAM 4 MAZHAB & ULAMA SALAF -->
+      <div class="ramadan-card">
+        <h3>⚖️ Pandangan Imam 4 Mazhab &amp; Ulama Salaf</h3>
+        <p style="font-size: 0.92rem; color: #334155;">
+          Para ulama salaf dan Imam Mazhab yang empat sepakat (<em>ijma'</em>) bahwa hukum Zakat Fitrah adalah <strong>wajib (fardu)</strong> bagi setiap muslim yang memiliki kelebihan makanan pokok pada malam dan hari raya:
+        </p>
+        
+        <ul class="mazhab-list">
+          <li>
+            <strong>1. Mazhab Hanafi (Imam Abu Hanifah):</strong><br>
+            Wajib dikeluarkan sebesar ½ <em>sha'</em> gandum atau 1 <em>sha'</em> kurma/beras. Diperbolehkan membayar dengan nilai uang (<em>qimah</em>) yang setara apabila hal itu lebih bermanfaat dan maslahat bagi fakir miskin.
+          </li>
+          <li>
+            <strong>2. Mazhab Maliki (Imam Malik bin Anas):</strong><br>
+            Wajib dikeluarkan sebesar 1 <em>sha'</em> nabawi dari makanan pokok mayoritas penduduk negeri setempat (seperti beras di Indonesia), dan tidak sah diganti dengan uang.
+          </li>
+          <li>
+            <strong>3. Mazhab Syafi'i (Imam Asy-Syafi'i):</strong><br>
+            Wajib dikeluarkan sebesar 1 <em>sha'</em> (sekitar 2,5 kg hingga 2,7 kg / 3,5 liter beras) dari bahan makanan pokok yang mengenyangkan, dan wajib/diutamakan dalam bentuk beras/makanan pokok.
+          </li>
+          <li>
+            <strong>4. Mazhab Hanbali (Imam Ahmad bin Hanbal):</strong><br>
+            Wajib sebesar 1 <em>sha'</em> makanan pokok (kurma, gandum, kismis, keju, atau makanan pokok negeri setempat seperti beras) dan haram mengakhirkannya hingga lewat Salat Id tanpa uzur.
+          </li>
+          <li>
+            <strong>5. Pandangan Ulama Salaf (Waktu Pembayaran):</strong><br>
+            Waktu paling utama (<em>afdal</em>) adalah sejak terbit fajar hari Idulfitri hingga sebelum pelaksanaan Salat Id. Boleh dibayarkan lebih awal sejak awal Ramadan (menurut Mazhab Syafi'i &amp; Hanafi) atau 1–2 hari sebelum Id (menurut Mazhab Maliki &amp; Hanbali, mengikuti praktik Ibnu Umar).
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2027 Kantor Urusan Agama (KUA) Kecamatan Semparuk - Kabupaten Sambas
+  </footer>
+
+  <script>
+    function hitungZakat() {
+      let jiwa = document.getElementById('jumlahJiwa').value;
+      if (jiwa < 1 || jiwa === "") jiwa = 1;
+      let totalKg = (jiwa * 2.5).toLocaleString('id-ID');
+      let totalLiter = (jiwa * 3.5).toLocaleString('id-ID');
+      document.getElementById('hasilZakat').innerHTML = 
+        `Total Zakat (${jiwa} Jiwa): <strong>${totalKg} kg</strong> atau <strong>${totalLiter} liter</strong> beras.`;
+    }
+  </script>
+
+</body>
+</html>
