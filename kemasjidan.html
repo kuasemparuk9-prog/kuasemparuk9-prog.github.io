@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Bimbingan Kemasjidan &amp; Ibadah - KUA Kecamatan Semparuk</title>
+  <meta name="description" content="Kumpulan panduan bimbingan kemasjidan, adab pengumuman duka, tata cara ibadah, dan pedoman takmir masjid/musala oleh KUA Kecamatan Semparuk.">
+  <link rel="icon" type="image/png" href="logo-kemenag.png?v=2">
+  <link rel="apple-touch-icon" href="logo-kemenag.png?v=2">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f7f5;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    /* Header Hijau Khas KUA Semparuk */
+    .page-header {
+      background: linear-gradient(135deg, #094d23 0%, #116b34 100%);
+      color: #ffffff;
+      padding: 36px 20px 32px 20px;
+      border-bottom: 4px solid #d4af37;
+    }
+    .header-container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .breadcrumb {
+      font-size: 0.85rem;
+      color: #a7f3d0;
+      margin-bottom: 10px;
+    }
+    .breadcrumb a {
+      color: #a7f3d0;
+      text-decoration: none;
+    }
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+    .page-header h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+    .page-header p {
+      font-size: 0.96rem;
+      color: #e2e8f0;
+    }
+
+    /* Container Grid Kartu */
+    .main-container {
+      max-width: 1140px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    /* Desain Kartu Artikel (Serasi dengan renungan.html) */
+    .kua-card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      border: 1px solid #dcebe2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .kua-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(11, 94, 43, 0.12);
+    }
+
+    /* Bagian Atas Kartu (Badge Kategori & Ikon) */
+    .card-top {
+      background-color: #ebf7f0;
+      padding: 16px 18px 14px 18px;
+      border-bottom: 1px solid #d1e7dd;
+    }
+    .card-badge {
+      display: inline-block;
+      background-color: #0b5e2b;
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.4px;
+      margin-bottom: 12px;
+    }
+    .card-icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 48px;
+      color: #0b5e2b;
+    }
+
+    /* Isi Teks Kartu */
+    .card-body {
+      padding: 18px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .card-excerpt {
+      font-size: 0.88rem;
+      color: #475569;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+    .card-meta {
+      font-size: 0.78rem;
+      color: #64748b;
+      margin-bottom: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #e2e8f0;
+    }
+    .btn-read-more {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: #0b5e2b;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+    .btn-read-more:hover {
+      background-color: #147a3d;
+    }
+
+    /* Tombol Kembali ke Beranda */
+    .back-home-wrapper {
+      text-align: center;
+      margin: 40px 0 20px 0;
+    }
+    .btn-back-home {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #0b5e2b;
+      border: 2px solid #0b5e2b;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+    }
+    .btn-back-home:hover {
+      background-color: #0b5e2b;
+      color: #ffffff;
+    }
+
+    /* Footer */
+    .kua-footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Halaman -->
+  <header class="page-header">
+    <div class="header-container">
+      <div class="breadcrumb">
+        <a href="index.html">Beranda</a> • Wawasan Syariat • Bimbingan Kemasjidan &amp; Ibadah
+      </div>
+      <h1>5. Bimbingan Kemasjidan &amp; Ibadah</h1>
+      <p>Kumpulan Panduan Takmir Masjid, Adab Kemasjidan, dan Tuntunan Ibadah Masyarakat KUA Kecamatan Semparuk</p>
+    </div>
+  </header>
+
+  <!-- Daftar Kartu Panduan -->
+  <main class="main-container">
+    <div class="cards-grid">
+
+      <!-- KARTU 1: PANDUAN PENGUMUMAN BERITA DUKA -->
+      <article class="kua-card">
+        <div class="card-top">
+          <span class="card-badge">ADAB KEMASJIDAN</span>
+          <div class="card-icon">
+            <!-- Ikon Masjid / Pengeras Suara (SVG) -->
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L8 6v3h8V6l-4-4z"/>
+              <path d="M4 11h16v10H4z"/>
+              <path d="M10 21v-5a2 2 0 0 1 4 0v5"/>
+              <path d="M2 11h20"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">1. Panduan Adab, Tata Bahasa Arab, dan Teks Resmi Pengumuman Berita Duka</h2>
+          <p class="card-excerpt">
+            Kajian lengkap penggunaan lafaz Rahimahullah, Rahimahallah, dan Rahimakumullah menurut kaidah Nahwu, dalil hadis sahih, koreksi istilah duka menurut fatwa ulama salaf, serta teks pengumuman siap baca.
+          </p>
+          <div class="card-meta">KUA Semparuk • 24 Des 2026</div>
+          <a href="panduan-duka.html" class="btn-read-more">Baca Selengkapnya →</a>
+        </div>
+      </article>
+
+      <!-- ===================================================================== -->
+      <!-- TEMPAT MENAMBAH KARTU ARTIKEL BARU (KARTU 2, 3, DST.) DI MASA DEPAN   -->
+      <!-- Cukup salin blok <article class="kua-card">...</article> di atas,     -->
+      <!-- lalu tempelkan tepat di bawah baris komentar ini.                     -->
+      <!-- ===================================================================== -->
+
+    </div>
+
+    <!-- Tombol Kembali ke Beranda -->
+    <div class="back-home-wrapper">
+      <a href="index.html" class="btn-back-home">← Kembali ke Beranda KUA Semparuk</a>
+    </div>
+  </main>
+
+  <footer class="kua-footer">
+    © 2026 Kantor Urusan Agama (KUA) Kecamatan Semparuk • Kabupaten Sambas
+  </footer>
+
+</body>
+</html>
