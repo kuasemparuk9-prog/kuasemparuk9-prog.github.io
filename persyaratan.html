@@ -76,7 +76,7 @@
             font-style: italic;
         }
 
-  /* Kartu Putih Ceklis 19 Berkas */
+ /* Kartu Putih Ceklis 19 Berkas + Masjid Bawah */
 .kua-syarat-box {
   position: relative;
   overflow: hidden;
@@ -84,19 +84,24 @@
   margin: 0 auto;
   padding: 25px;
   background-color: #ffffff;
+  background-image: url('masjid-bawah.png'); /* Mengembalikan gambar masjid bawah */
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 320px auto; /* Sesuaikan ukuran masjid bawah jika perlu */
   border-radius: 18px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
   border-top: 6px solid #059669;
   color: #1e293b;
 }
 
+/* Masjid Kanan Atas digeser sedikit ke kiri agar tidak tertutup tombol 0 dari 19 */
 .ornamen-masjid-kanan-atas {
   position: absolute;
   top: 0;
-  right: 0;
-  width: 240px;
+  right: 170px; /* Digeser ke kiri dari kapsul status */
+  width: 220px;
   height: auto;
-  opacity: 0.9;
+  opacity: 0.85;
   pointer-events: none;
   z-index: 1;
 }
@@ -110,8 +115,9 @@
 
 @media (max-width: 768px) {
   .ornamen-masjid-kanan-atas {
-    width: 150px;
-    opacity: 0.35;
+    right: 10px;
+    width: 140px;
+    opacity: 0.25;
   }
 }
 
