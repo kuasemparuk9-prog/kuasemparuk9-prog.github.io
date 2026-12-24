@@ -83,6 +83,32 @@
 .nav-dropdown.active .dropdown-content {
   display: block;
 }
+     /* ... kode CSS lama milik website KUA ada di atas sini ... */
+
+    /* === KODE CSS TAMBAHAN ORNAMEN MASJID === */
+    .card-berkas-nikah {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ornamen-masjid-kanan-atas {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 240px;
+      height: auto;
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .ornamen-masjid-kanan-atas {
+        width: 150px;
+        opacity: 0.35;
+      }
+    }
+ 
 </style>
 
 </head>
