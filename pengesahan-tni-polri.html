@@ -3,282 +3,230 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Navigasi KUA Kecamatan Semparuk</title>
+  <title>Pengesahan Surat Pernyataan Belum Pernah Menikah (Daftar TNI/Polri) - KUA Kecamatan Semparuk</title>
   <style>
     :root {
-      --kua-green: #0b3d24;
-      --kua-green-hover: #125836;
-      --kua-gold: #facc15;
-      --kua-white: #ffffff;
-      --kua-text-dark: #1f2937;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+      --primary-color: #0b3d24;
+      --secondary-color: #147a4f;
+      --bg-light: #f4f8f6;
+      --bg-warning: #fff9e6;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      --border-color: #dce7e1;
+      --accent-gold: #facc15;
+      --gold-dark: #c59b27;
     }
 
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      margin: 0;
+      padding: 0;
     }
 
-    /* Sticky Navbar */
-    .kua-navbar {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background-color: var(--kua-green);
-      border-bottom: 3px solid var(--kua-gold);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    .page-header {
+      background-color: var(--primary-color);
+      color: #ffffff;
+      padding: 28px 16px;
+      border-bottom: 4px solid var(--accent-gold);
     }
 
-    .nav-container {
-      max-width: 1100px;
+    .header-inner {
+      max-width: 900px;
       margin: 0 auto;
-      padding: 0 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      min-height: 60px;
     }
 
-    .nav-brand {
-      color: var(--kua-white);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1.1rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    .page-header h1 {
+      color: var(--accent-gold);
+      font-size: 1.7rem;
+      margin: 0 0 10px 0;
     }
 
-    .nav-brand span {
-      color: var(--kua-gold);
-    }
-
-    /* Menu Utama */
-    .nav-menu {
-      list-style: none;
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .nav-item {
-      position: relative;
-    }
-
-    .nav-link {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--kua-white);
-      text-decoration: none;
-      padding: 18px 14px;
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: background-color 0.2s, color 0.2s;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      font-family: inherit;
-    }
-
-    .nav-link:hover,
-    .nav-item:hover > .nav-link {
-      background-color: var(--kua-green-hover);
-      color: var(--kua-gold);
-    }
-
-    /* Panah Dropdown */
-    .arrow {
-      font-size: 0.7rem;
-      transition: transform 0.2s;
-    }
-
-    .nav-item:hover .arrow,
-    .nav-item.active .arrow {
-      transform: rotate(180deg);
-    }
-
-    /* Submenu Dropdown */
-    .dropdown-menu {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      min-width: 280px;
-      background-color: var(--kua-white);
-      border-top: 3px solid var(--kua-gold);
-      border-radius: 0 0 6px 6px;
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
-      list-style: none;
-      padding: 6px 0;
-      z-index: 1001;
-    }
-
-    .nav-item:hover .dropdown-menu,
-    .nav-item.active .dropdown-menu {
-      display: block;
-    }
-
-    .dropdown-link {
-      display: block;
-      padding: 10px 16px;
-      color: var(--kua-text-dark);
-      text-decoration: none;
-      font-size: 0.9rem;
-      border-bottom: 1px solid #f0f0f0;
-      transition: background-color 0.2s, padding-left 0.2s;
-    }
-
-    .dropdown-menu li:last-child .dropdown-link {
-      border-bottom: none;
-    }
-
-    .dropdown-link:hover {
-      background-color: #f4f8f6;
-      color: var(--kua-green);
-      font-weight: 600;
-      padding-left: 20px;
-    }
-
-    /* Tombol Hamburger Mobile */
-    .nav-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--kua-gold);
-      color: var(--kua-gold);
-      font-size: 1.3rem;
-      padding: 4px 10px;
+    .badge-free {
+      display: inline-block;
+      background-color: var(--secondary-color);
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.85rem;
+      padding: 4px 12px;
       border-radius: 4px;
-      cursor: pointer;
     }
 
-    /* Tampilan Responsif (HP / Tablet) */
-    @media (max-width: 820px) {
-      .nav-toggle {
-        display: block;
-      }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px 40px 16px;
+    }
 
-      .nav-menu {
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        width: 100%;
-        background-color: var(--kua-green);
-        position: absolute;
-        top: 60px;
-        left: 0;
-        border-top: 1px solid rgba(250, 204, 21, 0.3);
-        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
-      }
+    h2 {
+      color: var(--primary-color);
+      font-size: 1.25rem;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      border-left: 4px solid var(--gold-dark);
+      padding-left: 10px;
+    }
 
-      .nav-menu.show {
-        display: flex;
-      }
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
 
-      .nav-link {
-        padding: 14px 20px;
-        justify-content: space-between;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      }
+    li {
+      margin-bottom: 8px;
+    }
 
-      .dropdown-menu {
-        position: static;
-        box-shadow: none;
-        border-top: none;
-        border-radius: 0;
-        background-color: #082e1b;
-        padding: 0;
-      }
+    .info-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--secondary-color);
+      padding: 16px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
 
-      .dropdown-link {
-        color: #e5e7eb;
-        padding: 12px 28px;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-      }
+    .info-box h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      color: var(--primary-color);
+      font-size: 1.05rem;
+    }
 
-      .dropdown-link:hover {
-        background-color: var(--kua-green-hover);
-        color: var(--kua-gold);
+    .warning-box {
+      background-color: var(--bg-warning);
+      border: 1px solid #f0dfb4;
+      border-left: 4px solid var(--gold-dark);
+      padding: 16px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+
+    .warning-box h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      color: #8a6608;
+      font-size: 1.05rem;
+    }
+
+    .legal-list {
+      background-color: #fafafa;
+      border: 1px solid #e0e0e0;
+      padding: 16px 20px;
+      border-radius: 6px;
+    }
+
+    .legal-list li {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .legal-list strong {
+      color: var(--text-dark);
+    }
+
+    .btn-back-home {
+      display: inline-block;
+      background-color: #0b5e3b;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 20px;
+      border-radius: 6px;
+      margin-top: 28px;
+      transition: background-color 0.2s;
+    }
+
+    .btn-back-home:hover {
+      background-color: #08462c;
+    }
+
+    @media (max-width: 600px) {
+      .page-header h1 {
+        font-size: 1.4rem;
       }
     }
   </style>
 </head>
 <body>
 
-  <nav class="kua-navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-brand">
-        KUA <span>SEMPARUK</span>
-      </a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">&#9776;</button>
-
-      <ul class="nav-menu" id="navMenu">
-        <li class="nav-item">
-          <a href="index.html" class="nav-link">Beranda</a>
-        </li>
-
-        <li class="nav-item">
-          <a href="struktur.html" class="nav-link">Struktur Organisasi</a>
-        </li>
-
-        <li class="nav-item">
-          <a href="persyaratan.html" class="nav-link">Persyaratan Nikah</a>
-        </li>
-
-        <!-- Dropdown Layanan Legalisir & Pengesahan -->
-        <li class="nav-item dropdown">
-          <button type="button" class="nav-link dropdown-btn">
-            Layanan Legalisir <span class="arrow">&#9660;</span>
-          </button>
-          <ul class="dropdown-menu">
-            <li>
-              <a href="legalisir-pns.html" class="dropdown-link">Legalisir Buku Nikah (Pensiun PNS)</a>
-            </li>
-            <li>
-              <a href="legalisir-apostille.html" class="dropdown-link">Legalisir Luar Negeri (Apostille)</a>
-            </li>
-            <li>
-              <a href="pengesahan-tni-polri.html" class="dropdown-link">Pengesahan Belum Menikah (TNI/Polri)</a>
-            </li>
-          </ul>
-        </li>
-
-        <li class="nav-item">
-          <a href="index.html#agenda" class="nav-link">Agenda</a>
-        </li>
-
-        <li class="nav-item">
-          <a href="index.html#kontak" class="nav-link">Kontak</a>
-        </li>
-      </ul>
+  <header class="page-header">
+    <div class="header-inner">
+      <h1>Pengesahan Surat Pernyataan Belum Pernah Menikah (Daftar TNI/Polri)</h1>
+      <span class="badge-free">Biaya Layanan: GRATIS (Rp0)</span>
     </div>
-  </nav>
+  </header>
 
-  <script>
-    // Buka/tutup menu utama di layar HP
-    const navToggle = document.getElementById('navToggle');
-    const navMenu = document.getElementById('navMenu');
+  <main class="container">
+    <p>
+      Kantor Urusan Agama (KUA) Kecamatan Semparuk melayani pengesahan (tanda tangan "Mengetahui" dan stempel dinas Kepala KUA) pada <strong>Surat Pernyataan Belum Pernah Menikah</strong> sebagai salah satu syarat administrasi pendaftaran seleksi penerimaan calon prajurit TNI (AD, AL, AU) maupun anggota Polri bagi pendaftar yang beragama Islam dan berdomisili di wilayah Kecamatan Semparuk.
+    </p>
 
-    navToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('show');
-    });
+    <section>
+      <h2>1. Persyaratan Dokumen</h2>
+      <ul>
+        <li><strong>Blanko Surat Pernyataan Belum Pernah Menikah (Asli):</strong> Menggunakan format resmi panitia penerimaan TNI/Polri yang sudah diisi lengkap, ditempel meterai Rp10.000, serta telah ditandatangani oleh calon pendaftar, orang tua/wali, dan <strong>sudah ditandatangani serta distempel oleh Kepala Desa</strong> setempat.</li>
+        <li><strong>Fotokopi Surat Keterangan Belum Menikah dari Desa</strong> (jika diterbitkan terpisah oleh pemerintah desa).</li>
+        <li><strong>Fotokopi KTP Elektronik:</strong> KTP calon pendaftar dan KTP orang tua/wali (membawa KTP asli untuk verifikasi).</li>
+        <li><strong>Fotokopi Kartu Keluarga (KK):</strong> Memastikan status perkawinan pada kolom KK tercantum <em>"Belum Kawin"</em>.</li>
+        <li><strong>Fotokopi Akta Kelahiran atau Ijazah Terakhir:</strong> Digunakan untuk pencocokan ejaan nama lengkap, tempat, dan tanggal lahir.</li>
+      </ul>
+    </section>
 
-    // Buka/tutup submenu dropdown saat diklik di layar HP
-    const dropdownBtns = document.querySelectorAll('.dropdown-btn');
-    dropdownBtns.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        if (window.innerWidth <= 820) {
-          e.preventDefault();
-          btn.parentElement.classList.toggle('active');
-        }
-      });
-    });
-  </script>
+    <section>
+      <h2>2. Urutan Penandatanganan Berjenjang</h2>
+      <p>Sebelum berkas dibawa ke meja layanan KUA Kecamatan Semparuk, pastikan urutan tanda tangan pada kolom pengesahan surat sudah lengkap sesuai tahapan berikut:</p>
+      <ol>
+        <li><strong>Calon Pendaftar (Yang Menyatakan):</strong> Tanda tangan di atas meterai Rp10.000.</li>
+        <li><strong>Orang Tua / Wali:</strong> Tanda tangan pada kolom mengetahui orang tua/wali.</li>
+        <li><strong>Kepala Desa:</strong> Tanda tangan dan stempel basah pemerintah desa (Desa Semparuk, Seburing, Singaraya, Sepadu, atau Sepinggan).</li>
+        <li><strong>Kepala KUA Kecamatan Semparuk:</strong> Pengesahan tahap akhir oleh Kepala KUA setelah berkas diperiksa dan dicocokkan dengan database SIMKAH.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>3. Alur &amp; Waktu Pelayanan di KUA</h2>
+      <ol>
+        <li><strong>Penyerahan Berkas:</strong> Pemohon (calon pendaftar atau orang tua) menyerahkan berkas persyaratan ke loket layanan KUA Kecamatan Semparuk pada jam kerja.</li>
+        <li><strong>Verifikasi Data:</strong> Petugas memeriksa kelengkapan tanda tangan Kepala Desa, kesesuaian identitas KTP/KK, serta memastikan NIK pemohon belum pernah tercatat menikah pada sistem SIMKAH.</li>
+        <li><strong>Pencatatan Register &amp; Pengesahan:</strong> Petugas mencatat surat dalam buku agenda surat keluar/pengesahan dan memintakan tanda tangan serta stempel Kepala KUA.</li>
+        <li><strong>Penyerahan Dokumen:</strong> Berkas asli yang telah ditandatangani Kepala KUA diserahkan kembali kepada pemohon.</li>
+      </ol>
+
+      <div class="info-box">
+        <h3>Estimasi Waktu Penyelesaian</h3>
+        <ul>
+          <li><strong>Waktu pelayanan:</strong> 10 – 20 menit (apabila berkas lengkap dan Kepala KUA berada di tempat).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="warning-box">
+        <h3>Catatan Penting bagi Calon Pendaftar</h3>
+        <ul>
+          <li><strong>Wajib dari Desa Terlebih Dahulu:</strong> Kepala KUA tidak dapat menandatangani surat pernyataan apabila kolom tanda tangan dan stempel Kepala Desa masih kosong.</li>
+          <li><strong>Perbedaan Data Identitas:</strong> Apabila terdapat perbedaan penulisan nama atau tanggal lahir antara KTP, KK, dan Akta Kelahiran/Ijazah, harap segera dilakukan perbaikan data terlebih dahulu di Dinas Dukcapil sebelum pengesahan.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Dasar Hukum &amp; Peraturan Perundang-undangan</h2>
+      <ul class="legal-list">
+        <li><strong>Undang-Undang Nomor 1 Tahun 1974</strong> tentang Perkawinan sebagaimana telah diubah dengan <strong>Undang-Undang Nomor 16 Tahun 2019</strong>.</li>
+        <li><strong>Undang-Undang Nomor 34 Tahun 2004</strong> tentang Tentara Nasional Indonesia.</li>
+        <li><strong>Undang-Undang Nomor 2 Tahun 2002</strong> tentang Kepolisian Negara Republik Indonesia.</li>
+        <li><strong>Peraturan Pemerintah Nomor 39 Tahun 2010</strong> tentang Administrasi Prajurit Tentara Nasional Indonesia.</li>
+        <li><strong>Peraturan Menteri Agama (PMA) Nomor 24 Tahun 2024</strong> tentang Organisasi dan Tata Kerja Kantor Urusan Agama.</li>
+        <li><strong>Peraturan Menteri Agama (PMA) Nomor 30 Tahun 2024</strong> tentang Pencatatan Pernikahan.</li>
+      </ul>
+    </section>
+
+    <a href="index.html" class="btn-back-home">&larr; Kembali ke Beranda KUA Semparuk</a>
+  </main>
 
 </body>
 </html>
