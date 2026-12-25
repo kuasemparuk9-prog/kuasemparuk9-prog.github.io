@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigasi KUA Kecamatan Semparuk</title>
+  <style>
+    :root {
+      --kua-green: #0b3d24;
+      --kua-green-hover: #125836;
+      --kua-gold: #facc15;
+      --kua-white: #ffffff;
+      --kua-text-dark: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Sticky Navbar */
+    .kua-navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--kua-green);
+      border-bottom: 3px solid var(--kua-gold);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 60px;
+    }
+
+    .nav-brand {
+      color: var(--kua-white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-brand span {
+      color: var(--kua-gold);
+    }
+
+    /* Menu Utama */
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--kua-white);
+      text-decoration: none;
+      padding: 18px 14px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background-color 0.2s, color 0.2s;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+    }
+
+    .nav-link:hover,
+    .nav-item:hover > .nav-link {
+      background-color: var(--kua-green-hover);
+      color: var(--kua-gold);
+    }
+
+    /* Panah Dropdown */
+    .arrow {
+      font-size: 0.7rem;
+      transition: transform 0.2s;
+    }
+
+    .nav-item:hover .arrow,
+    .nav-item.active .arrow {
+      transform: rotate(180deg);
+    }
+
+    /* Submenu Dropdown */
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 280px;
+      background-color: var(--kua-white);
+      border-top: 3px solid var(--kua-gold);
+      border-radius: 0 0 6px 6px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+      list-style: none;
+      padding: 6px 0;
+      z-index: 1001;
+    }
+
+    .nav-item:hover .dropdown-menu,
+    .nav-item.active .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-link {
+      display: block;
+      padding: 10px 16px;
+      color: var(--kua-text-dark);
+      text-decoration: none;
+      font-size: 0.9rem;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background-color 0.2s, padding-left 0.2s;
+    }
+
+    .dropdown-menu li:last-child .dropdown-link {
+      border-bottom: none;
+    }
+
+    .dropdown-link:hover {
+      background-color: #f4f8f6;
+      color: var(--kua-green);
+      font-weight: 600;
+      padding-left: 20px;
+    }
+
+    /* Tombol Hamburger Mobile */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--kua-gold);
+      color: var(--kua-gold);
+      font-size: 1.3rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* Tampilan Responsif (HP / Tablet) */
+    @media (max-width: 820px) {
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        background-color: var(--kua-green);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        border-top: 1px solid rgba(250, 204, 21, 0.3);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+      }
+
+      .nav-menu.show {
+        display: flex;
+      }
+
+      .nav-link {
+        padding: 14px 20px;
+        justify-content: space-between;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border-top: none;
+        border-radius: 0;
+        background-color: #082e1b;
+        padding: 0;
+      }
+
+      .dropdown-link {
+        color: #e5e7eb;
+        padding: 12px 28px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .dropdown-link:hover {
+        background-color: var(--kua-green-hover);
+        color: var(--kua-gold);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="kua-navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        KUA <span>SEMPARUK</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">&#9776;</button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Beranda</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="struktur.html" class="nav-link">Struktur Organisasi</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="persyaratan.html" class="nav-link">Persyaratan Nikah</a>
+        </li>
+
+        <!-- Dropdown Layanan Legalisir & Pengesahan -->
+        <li class="nav-item dropdown">
+          <button type="button" class="nav-link dropdown-btn">
+            Layanan Legalisir <span class="arrow">&#9660;</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="legalisir-pns.html" class="dropdown-link">Legalisir Buku Nikah (Pensiun PNS)</a>
+            </li>
+            <li>
+              <a href="legalisir-apostille.html" class="dropdown-link">Legalisir Luar Negeri (Apostille)</a>
+            </li>
+            <li>
+              <a href="pengesahan-tni-polri.html" class="dropdown-link">Pengesahan Belum Menikah (TNI/Polri)</a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a href="index.html#agenda" class="nav-link">Agenda</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="index.html#kontak" class="nav-link">Kontak</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <script>
+    // Buka/tutup menu utama di layar HP
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('show');
+    });
+
+    // Buka/tutup submenu dropdown saat diklik di layar HP
+    const dropdownBtns = document.querySelectorAll('.dropdown-btn');
+    dropdownBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        if (window.innerWidth <= 820) {
+          e.preventDefault();
+          btn.parentElement.classList.toggle('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
