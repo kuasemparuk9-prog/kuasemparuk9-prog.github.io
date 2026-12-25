@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan Legalisir Buku Nikah - KUA Kecamatan Semparuk</title>
+  <style>
+    :root {
+      --primary-color: #0b3d24;
+      --secondary-color: #147a4f;
+      --bg-light: #f4f8f6;
+      --bg-warning: #fff9e6;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      --border-color: #dce7e1;
+      --accent-gold: #facc15;
+      --gold-dark: #c59b27;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: #f8faf9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-header {
+      background-color: var(--primary-color);
+      color: #ffffff;
+      padding: 28px 16px;
+      border-bottom: 4px solid var(--accent-gold);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background-color: var(--accent-gold);
+      color: var(--primary-color);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      transition: opacity 0.2s;
+    }
+
+    .back-btn:hover {
+      opacity: 0.9;
+    }
+
+    .page-header h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.75rem;
+      color: var(--accent-gold);
+    }
+
+    .page-header p {
+      margin: 0;
+      color: #e5e7eb;
+      font-size: 0.98rem;
+    }
+
+    .quick-nav {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      padding: 14px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .quick-nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .quick-nav span {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary-color);
+    }
+
+    .quick-nav a {
+      text-decoration: none;
+      background-color: var(--bg-light);
+      color: var(--primary-color);
+      border: 1px solid var(--border-color);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .quick-nav a:hover {
+      background-color: var(--primary-color);
+      color: var(--accent-gold);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px 40px 16px;
+    }
+
+    .service-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-color);
+      border-top: 5px solid var(--primary-color);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      scroll-margin-top: 75px;
+    }
+
+    .service-card h2 {
+      color: var(--primary-color);
+      font-size: 1.4rem;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .badge-free {
+      display: inline-block;
+      background-color: var(--primary-color);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 4px;
+    }
+
+    .badge-pnbp {
+      display: inline-block;
+      background-color: var(--gold-dark);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 4px;
+    }
+
+    h3 {
+      color: var(--primary-color);
+      font-size: 1.1rem;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      border-left: 4px solid var(--gold-dark);
+      padding-left: 10px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .info-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--secondary-color);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+
+    .warning-box {
+      background-color: var(--bg-warning);
+      border: 1px solid #f0dfb4;
+      border-left: 4px solid var(--gold-dark);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+
+    .step-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--secondary-color);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+
+    .step-box h4 {
+      margin: 0 0 8px 0;
+      color: var(--primary-color);
+      font-size: 1.02rem;
+    }
+
+    .legal-list {
+      background-color: #fafafa;
+      border: 1px solid #e0e0e0;
+      padding: 14px 20px;
+      border-radius: 6px;
+    }
+
+    .legal-list li {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .legal-list strong {
+      color: var(--text-dark);
+    }
+
+    a {
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .page-header h1 {
+        font-size: 1.4rem;
+      }
+      .service-card {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <div class="header-inner">
+      <a href="index.html" class="back-btn">&larr; Kembali ke Beranda</a>
+      <h1>Panduan Legalisir Buku Nikah</h1>
+      <p>Informasi resmi persyaratan, alur pelayanan, dan dasar hukum legalisir Buku Nikah di KUA Kecamatan Semparuk.</p>
+    </div>
+  </header>
+
+  <nav class="quick-nav">
+    <div class="quick-nav-inner">
+      <span>Pilih Layanan:</span>
+      <a href="#legalisir-pns">A. Legalisir Pensiun PNS &amp; Umum</a>
+      <a href="#legalisir-apostille">B. Legalisir Luar Negeri (Apostille)</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- BAGIAN A: LEGALISIR BUKU NIKAH PENSIUN PNS & UMUM -->
+    <article id="legalisir-pns" class="service-card">
+      <h2>A. Legalisir Buku Nikah (Syarat Pensiun PNS &amp; Keperluan Dalam Negeri)</h2>
+      <div class="badge-group">
+        <span class="badge-free">Biaya Layanan: GRATIS (Rp0)</span>
+      </div>
+      <p>
+        Kantor Urusan Agama (KUA) Kecamatan Semparuk melayani legalisasi fotokopi Buku Nikah sebagai syarat administrasi pengusulan pensiun Pegawai Negeri Sipil (PNS), kenaikan pangkat, pengurusan KARIS/KARSU, perbankan, maupun keperluan administrasi lainnya di dalam negeri.
+      </p>
+
+      <h3>1. Persyaratan Dokumen</h3>
+      <ul>
+        <li><strong>Buku Nikah Asli:</strong> Wajib dibawa untuk dicocokkan langsung oleh petugas dengan arsip register atau database SIMKAH.</li>
+        <li><strong>Fotokopi Buku Nikah:</strong> Siapkan sesuai jumlah rangkap yang diminta BKPSDM/instansi kepegawaian (umumnya 2–3 rangkap), ditambah 1 lembar ekstra untuk arsip KUA. Fotokopi seluruh halaman yang memuat identitas dan tanda tangan pejabat.</li>
+        <li><strong>KTP Asli dan Fotokopi Pemohon:</strong> Untuk verifikasi identitas suami atau istri yang mengajukan permohonan.</li>
+        <li><strong>Surat Kuasa Bermeterai Rp10.000:</strong> Wajib dilampirkan beserta fotokopi KTP pemberi kuasa dan penerima kuasa apabila pengurusan diwakilkan kepada pihak lain.</li>
+      </ul>
+
+      <h3>2. Ketentuan Lokasi &amp; Alur Pelayanan</h3>
+      <ol>
+        <li><strong>Layanan Lintas Wilayah:</strong> Sesuai Pasal 50 ayat (1) PMA Nomor 30 Tahun 2024, legalisasi dapat dilakukan di KUA tempat pencatatan nikah maupun di KUA domisili pemohon yang telah terhubung dengan sistem SIMKAH.</li>
+        <li><strong>Pernikahan Tahun Lama (Belum Masuk SIMKAH):</strong> Bagi PNS yang menikah sebelum era digitalisasi SIMKAH, legalisasi tetap dilayani. Petugas KUA Semparuk akan berkoordinasi langsung dengan KUA penerbit Buku Nikah untuk memvalidasi nomor register akta nikah dan menginput data ke dalam sistem.</li>
+        <li><strong>Verifikasi &amp; Pengesahan:</strong> Petugas memeriksa keaslian dokumen, membubuhkan stempel legalisir, mencatat nomor register legalisasi, dan memintakan tanda tangan Kepala KUA.</li>
+      </ol>
+
+      <div class="info-box">
+        <strong>Estimasi Waktu &amp; Catatan Pensiun PNS:</strong>
+        <ul>
+          <li><strong>Waktu Penyelesaian:</strong> 10 – 30 menit (data sudah di SIMKAH/arsip lokal), atau maksimal 3 hari kerja apabila memerlukan konfirmasi lintas KUA untuk data pernikahan lama.</li>
+          <li><strong>Sinkronisasi Data:</strong> Pastikan penulisan nama dan tempat/tanggal lahir pada Buku Nikah sesuai dengan SK CPNS, KK, dan KARIS/KARSU. Jika pemohon pernah bercerai atau pasangan terdahulu meninggal dunia, wajib melampirkan fotokopi legalisir Akta Cerai atau Akta Kematian sesuai ketentuan BKN dan PT Taspen.</li>
+        </ul>
+      </div>
+
+      <h3>3. Dasar Hukum</h3>
+      <ul class="legal-list">
+        <li><strong>Undang-Undang Nomor 1 Tahun 1974</strong> tentang Perkawinan sebagaimana telah diubah dengan <strong>Undang-Undang Nomor 16 Tahun 2019</strong>.</li>
+        <li><strong>Undang-Undang Nomor 20 Tahun 2023</strong> tentang Aparatur Sipil Negara (ASN).</li>
+        <li><strong>Peraturan Pemerintah Nomor 11 Tahun 2017</strong> tentang Manajemen Pegawai Negeri Sipil sebagaimana telah diubah dengan <strong>Peraturan Pemerintah Nomor 17 Tahun 2020</strong>.</li>
+        <li><strong>Peraturan Pemerintah Nomor 45 Tahun 2015</strong> tentang Penyelenggaraan Program Jaminan Pensiun.</li>
+        <li><strong>Peraturan Menteri Agama (PMA) Nomor 30 Tahun 2024</strong> tentang Pencatatan Pernikahan, khususnya <strong>BAB XII Pasal 50</strong> mengenai ketentuan, kewenangan pejabat, dan tata cara legalisasi Buku Nikah.</li>
+        <li><strong>Peraturan Badan Kepegawaian Negara (BKN) Nomor 2 Tahun 2018</strong> tentang Pedoman Pemberian Pertimbangan Teknis Pensiun PNS dan Pensiun Janda/Duda PNS.</li>
+      </ul>
+    </article>
+    <!-- BAGIAN B: LEGALISIR BUKU NIKAH LUAR NEGERI (APOSTILLE) -->
+    <article id="legalisir-apostille" class="service-card">
+      <h2>B. Legalisir Buku Nikah untuk Keperluan Luar Negeri (Apostille)</h2>
+      <div class="badge-group">
+        <span class="badge-free">Legalisir KUA &amp; Kemenag: GRATIS (Rp0)</span>
+        <span class="badge-pnbp">PNBP Apostille Kemenkum: Rp150.000 / Dokumen</span>
+      </div>
+      <p>
+        Penggunaan Buku Nikah di luar negeri—seperti untuk pengurusan visa pasangan, izin tinggal (<em>resident permit</em>), pencatatan perkawinan di luar negeri, maupun administrasi pendidikan/pekerjaan—memerlukan proses legalisasi berjenjang sesuai <strong>Pasal 50 ayat (5) PMA Nomor 30 Tahun 2024</strong> sebelum diajukan ke layanan <strong>Apostille Kementerian Hukum (Ditjen AHU)</strong>.
+      </p>
+
+      <h3>1. Alur Tahapan Legalisasi Berjenjang</h3>
+
+      <div class="step-box">
+        <h4>Tahap 1: Legalisasi Awal di KUA Kecamatan (Rp0 / Gratis)</h4>
+        <ul>
+          <li>Pemohon datang ke KUA Kecamatan penerbit Buku Nikah atau KUA domisili yang terhubung dengan SIMKAH.</li>
+          <li>Membawa <strong>Buku Nikah asli suami dan istri</strong>, fotokopi Buku Nikah (minimal 3 rangkap + arsip), KTP, dan Paspor.</li>
+          <li>Petugas KUA memverifikasi data pada SIMKAH dan membubuhkan stempel serta tanda tangan legalisir Kepala KUA.</li>
+        </ul>
+      </div>
+
+      <div class="step-box">
+        <h4>Tahap 2: Legalisasi Lanjutan di Kementerian Agama (Rp0 / Gratis)</h4>
+        <ul>
+          <li>Berkas yang telah dilegalisir KUA dibawa ke <strong>Kantor Wilayah (Kanwil) Kementerian Agama Provinsi Kalimantan Barat (di Pontianak)</strong> atau ke <strong>Direktorat Bina KUA dan Keluarga Sakinah Ditjen Bimas Islam Kemenag RI (di Jakarta)</strong>.</li>
+          <li>Pejabat berwenang memverifikasi spesimen tanda tangan Kepala KUA dan membubuhkan pengesahan tingkat Kementerian Agama.</li>
+        </ul>
+      </div>
+
+      <div class="step-box">
+        <h4>Tahap 3: Pengajuan Sertifikat Apostille Online (PNBP Rp150.000)</h4>
+        <ul>
+          <li>Daftar dan login pada portal resmi <a href="https://ahu.go.id" target="_blank" rel="noopener">apostille.ahu.go.id</a> milik Ditjen AHU Kementerian Hukum.</li>
+          <li>Pilih jenis dokumen, isi data pejabat penanda tangan dari Kementerian Agama, pilih negara tujuan, dan unggah pindaian (<em>scan</em>) dokumen berwarna minimal 300 DPI.</li>
+          <li>Setelah lolos verifikasi (maksimal 3 hari kerja), bayar kode billing PNBP sebesar <strong>Rp150.000 per dokumen</strong>, lalu cetak Sertifikat Apostille di Kanwil Kementerian Hukum Provinsi atau gerai layanan AHU terdekat.</li>
+        </ul>
+      </div>
+
+      <h3>2. Persyaratan Dokumen Lengkap</h3>
+      <ul>
+        <li><strong>Buku Nikah Asli Suami dan Istri</strong> serta <strong>Fotokopi yang telah dilegalisir KUA</strong> (3 eksemplar).</li>
+        <li><strong>Fotokopi KTP / Surat Keterangan Domisili</strong> suami dan istri.</li>
+        <li><strong>Fotokopi Paspor</strong> (wajib bagi WNA, dan sangat disarankan bagi WNI untuk pencocokan ejaan nama).</li>
+        <li><strong>Dokumen Tambahan (Jika Berlaku):</strong> Fotokopi CNI kedutaan yang diterjemahkan (perkawinan campuran), Akta Cerai/Kematian pasangan terdahulu (status duda/janda), Sertifikat Muallaf, atau Surat Kuasa bermeterai Rp10.000 jika diwakilkan.</li>
+      </ul>
+
+      <div class="warning-box">
+        <strong>Catatan Penting Sebelum Mengajukan Apostille:</strong>
+        <ul>
+          <li><strong>Cek Ejaan Nama dengan Paspor:</strong> Pastikan penulisan nama pada Buku Nikah sama persis dengan Paspor agar tidak ditolak saat verifikasi Ditjen AHU.</li>
+          <li><strong>Penerjemah Tersumpah:</strong> Beberapa negara tujuan mewajibkan Buku Nikah diterjemahkan terlebih dahulu oleh <em>Penerjemah Tersumpah (Sworn Translator)</em> resmi.</li>
+          <li><strong>Negara Non-Anggota Konvensi Apostille:</strong> Jika negara tujuan bukan peserta Konvensi Apostille 1961, setelah legalisasi Kementerian Agama, dokumen dilegalisasi secara konvensional ke <strong>Kementerian Hukum</strong>, <strong>Kementerian Luar Negeri (Kemlu)</strong>, dan <strong>Kedutaan Besar negara tujuan</strong> di Jakarta.</li>
+        </ul>
+      </div>
+
+      <h3>3. Dasar Hukum</h3>
+      <ul class="legal-list">
+        <li><strong>Undang-Undang Nomor 1 Tahun 1974</strong> tentang Perkawinan sebagaimana telah diubah dengan <strong>Undang-Undang Nomor 16 Tahun 2019</strong>.</li>
+        <li><strong>Peraturan Presiden Nomor 2 Tahun 2021</strong> tentang Pengesahan <em>Convention Abolishing the Requirement of Legalisation for Foreign Public Documents</em> (Konvensi Apostille).</li>
+        <li><strong>Peraturan Menteri Agama (PMA) Nomor 30 Tahun 2024</strong> tentang Pencatatan Pernikahan, khususnya <strong>Pasal 50 ayat (5)</strong> mengenai kewenangan legalisasi Buku Nikah untuk keperluan ke luar negeri.</li>
+        <li><strong>Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 6 Tahun 2022</strong> tentang Layanan Legalisasi Apostille pada Dokumen Publik.</li>
+        <li><strong>Peraturan Pemerintah Nomor 45 Tahun 2024</strong> tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak (PNBP) yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia.</li>
+      </ul>
+    </article>
+
+  </main>
+
+</body>
+</html>
