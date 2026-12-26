@@ -3014,30 +3014,59 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
-<!-- IDENTITAS & ALAMAT KUA RATA TENGAH -->
-<div style="text-align: center; margin-bottom: 16px;">
-  <strong style="color: #064e3b; font-size: 1.05rem; display: block;">
-    Kantor Urusan Agama (KUA) Kecamatan Semparuk
-  </strong>
-  <div style="color: #064e3b !important; margin: 6px 0; font-size: 0.9rem;">
-    Jalan Anugerah No. 09, Desa Semparuk, Kec. Semparuk, Kab. Sambas 79457
+<!-- FOOTER -->
+<div style="background-color: #0b3b24; color: #ffffff; padding: 30px 20px; border-radius: 16px; margin: 24px auto; max-width: 900px; text-align: center; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
+
+  <!-- IDENTITAS & ALAMAT KUA RATA TENGAH -->
+  <div style="text-align: center; margin-bottom: 16px;">
+    <strong style="color: #ffffff; font-size: 1.1rem; display: block; letter-spacing: 0.3px;">
+      Kantor Urusan Agama (KUA) Kecamatan Semparuk
+    </strong>
+    <div style="color: #e2e8f0 !important; margin: 8px 0 4px 0; font-size: 0.92rem;">
+      Jalan Anugerah No. 09, Desa Semparuk, Kec. Semparuk, Kab. Sambas 79457
+    </div>
+    <div style="color: #cbd5e1 !important; font-size: 0.8rem; margin-top: 6px;">
+      © 2026 Layanan Informasi Masyarakat KUA Kec. Semparuk
+    </div>
   </div>
-  <div style="color: #064e3b !important; font-size: 0.8rem; margin-top: 6px; opacity: 0.85;">
-    © 2026 Layanan Informasi Masyarakat KUA Kec. Semparuk
+
+  <!-- GARIS PEMBATAS PUTIH -->
+  <hr style="border: 0; border-top: 2px solid rgba(255, 255, 255, 0.85); max-width: 600px; margin: 0 auto 24px auto;">
+
+  <!-- KARTU QR CODE PORTAL KUA SEMPARUK -->
+  <div style="margin: 16px auto; max-width: 240px; background: #ffffff; padding: 14px; border-radius: 14px; border: 2px solid #d4af37; text-align: center; box-shadow: 0 6px 18px rgba(0,0,0,0.2);">
+    <img 
+      id="qr-portal-kua"
+      alt="QR Code Portal KUA Semparuk" 
+      style="width: 150px; height: 150px; display: block; margin: 0 auto 8px auto; object-fit: contain;"
+    />
+    <div style="font-size: 0.78rem; font-weight: 800; color: #064e3b; line-height: 1.3;">SCAN QR CODE</div>
+    <div style="font-size: 0.7rem; color: #475569; margin-top: 2px;">Akses Cepat Portal KUA Semparuk</div>
   </div>
+
+  <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
+  <div style="text-align: center; margin: 20px 0 0 0;">
+    <a id="link-hits-kua" href="#" target="_blank" rel="noopener" style="text-decoration: none !important; display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.12); border: 1.5px solid #d4af37; padding: 8px 18px; border-radius: 999px;">
+      <span style="color: #ffffff !important; font-size: 14px; font-weight: 600;">
+        👁️ Total Pengunjung:
+      </span>
+      <img id="img-hits-kua" alt="Memuat..." style="height: 22px; border-radius: 4px; display: inline-block; vertical-align: middle;" />
+    </a>
+  </div>
+
 </div>
 
-<!-- KARTU QR CODE PORTAL KUA SEMPARUK -->
-<div style="margin: 16px auto; max-width: 240px; background: #ffffff; padding: 14px; border-radius: 14px; border: 2px solid #d4af37; text-align: center; box-shadow: 0 6px 18px rgba(0,0,0,0.2);">
-  <img 
-    src="qr-kua.png" 
-    alt="QR Code Portal KUA Semparuk" 
-    style="width: 150px; height: 150px; display: block; margin: 0 auto 8px auto; object-fit: contain;"
-  />
-  <div style="font-size: 0.78rem; font-weight: 800; color: #064e3b; line-height: 1.3;">SCAN QR CODE</div>
-  <div style="font-size: 0.7rem; color: #475569; margin-top: 2px;">Akses Cepat Portal KUA Semparuk</div>
-</div>
+<script>
+  (function() {
+    var imgEl = document.getElementById("qr-portal-kua");
+    if (imgEl) {
+      var host = ["api", "qrserver", "com"].join(".");
+      var path = ["v1", "create-qr-code", ""].join("/");
+      var targetUrl = window.location.origin + window.location.pathname;
+      imgEl.src = "https://" + host + "/" + path + "?size=200x200&color=064e3b&data=" + encodeURIComponent(targetUrl);
+    }
+  })();
+</script>
 
 
  <!-- WIDGET PENGHITUNG PENGUNJUNG KUA SEMPARUK -->
