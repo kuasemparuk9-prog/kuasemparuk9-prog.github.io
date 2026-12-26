@@ -3088,31 +3088,49 @@
 </script>
 
 <script>
-  const domainHits = "https://hits.sh";
-  const pathWeb = "/kuasemparuk9-prog.github.io";
-  const warnaBadge = ".svg?style=flat&label=&color=facc15&labelColor=064e3b";
+  (function() {
+    // 1. Jika dibuka dengan ?admin=1, tandai perangkat ini sebagai Admin permanen
+    if (window.location.search.indexOf("admin=1") !== -1) {
+      localStorage.setItem("kua_admin_device", "true");
+    }
 
-  document.getElementById("link-hits-kua").href = domainHits + pathWeb + "/";
-  document.getElementById("img-hits-kua").src = domainHits + pathWeb + warnaBadge;
-</script>
-
-    <script>
-    const qrDomain = "api." + "qrserver.com";
-    const qrTarget = "https://" + "kuasemparuk9-prog" + ".github.io/Kua/";
-    const qrPath = "/v1/create-qr-code/?size=200x200&color=064e3b&data=" + qrTarget;
-    document.getElementById("kua-qr-img").src = "https://" + qrDomain + qrPath;
-
+    const isAdmin = localStorage.getItem("kua_admin_device") === "true";
     const counterDomain = "api." + "counterapi.dev";
-    const counterPath = "/v1/kuasemparuk9-prog/kua-semparuk/up";
+    
+    // Admin hanya membaca angka (tanpa /up), Pengunjung umum menambah angka (+1 dengan /up)
+    const counterPath = isAdmin 
+      ? "/v1/kuasemparuk9-prog/kua-semparuk" 
+      : "/v1/kuasemparuk9-prog/kua-semparuk/up";
+
     fetch("https://" + counterDomain + counterPath)
       .then(res => res.json())
       .then(data => {
-        document.getElementById('kua-visitor-count').innerText = data.count.toLocaleString('id-ID') + ' Kunjungan';
+        const countEl = document.getElementById('kua-visitor-count');
+        const imgHits = document.getElementById('img-hits-kua');
+        const linkHits = document.getElementById('link-hits-kua');
+        const totalText = data.count.toLocaleString('id-ID') + (isAdmin ? ' Kunjungan (Admin)' : ' Kunjungan');
+
+        if (countEl) {
+          countEl.innerText = totalText;
+        }
+        if (imgHits) {
+          imgHits.outerHTML = '<span style="background:#d4af37; color:#0b3b24; padding:2px 10px; border-radius:4px; font-weight:700; font-size:12px;">' + totalText + '</span>';
+        }
+        if (linkHits) {
+          linkHits.removeAttribute('href');
+          linkHits.style.cursor = 'default';
+        }
       })
       .catch(() => {
-        document.getElementById('kua-visitor-count').innerText = 'Aktif';
+        const countEl = document.getElementById('kua-visitor-count');
+        const imgHits = document.getElementById('img-hits-kua');
+        if (countEl) countEl.innerText = 'Aktif';
+        if (imgHits) {
+          imgHits.outerHTML = '<span style="background:#d4af37; color:#0b3b24; padding:2px 10px; border-radius:4px; font-weight:700; font-size:12px;">Aktif</span>';
+        }
       });
-  </script>
+  })();
+</script>
 
   </footer>
 <!-- MULAI JENDELA PANDUAN RESMI LAYANAN MUALAF KUA -->
