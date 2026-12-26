@@ -3090,30 +3090,36 @@
 </script>
 
 <script>
-  (function() {
+  document.addEventListener("DOMContentLoaded", function() {
     if (window.location.search.indexOf("admin=1") !== -1) {
       localStorage.setItem("kua_admin_device", "true");
     }
 
-    const isAdmin = localStorage.getItem("kua_admin_device") === "true";
-    const apiHost = ["api", "counterapi", "dev"].join(".");
-    const apiPath = isAdmin 
+    var isAdmin = localStorage.getItem("kua_admin_device") === "true";
+    var el = document.getElementById("kua-visitor-count");
+    if (!el) return;
+
+    var apiHost = ["api", "counterapi", "dev"].join(".");
+    var apiPath = isAdmin 
       ? "/v1/kuasemparuk9-prog/kua-semparuk" 
       : "/v1/kuasemparuk9-prog/kua-semparuk/up";
 
-    fetch("https://" + apiHost + apiPath)
-      .then(function(res) { return res.json(); })
+    fetch("https://" + apiHost + apiPath, { cache: "no-store" })
+      .then(function(res) {
+        if (!res.ok) throw new Error("Network error");
+        return res.json();
+      })
       .then(function(data) {
-        var el = document.getElementById("kua-visitor-count");
-        if (el && data && typeof data.count === "number") {
+        if (data && typeof data.count === "number") {
           el.innerText = data.count.toLocaleString("id-ID") + (isAdmin ? " Kunjungan (Admin)" : " Kunjungan");
+        } else {
+          el.innerText = "Aktif";
         }
       })
       .catch(function() {
-        var el = document.getElementById("kua-visitor-count");
-        if (el) el.innerText = "Aktif";
+        el.innerText = "Aktif";
       });
-  })();
+  });
 </script>
 
   </footer>
