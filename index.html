@@ -3099,19 +3099,22 @@
     var el = document.getElementById("kua-visitor-count");
     if (!el) return;
 
-    var apiHost = ["api", "counterapi", "dev"].join(".");
-    var apiPath = isAdmin 
-      ? "/v1/kuasemparuk9-prog/kua-semparuk" 
-      : "/v1/kuasemparuk9-prog/kua-semparuk/up";
+    // Menggunakan Abacus API (stabil & gratis untuk GitHub Pages)
+    // Admin memanggil /get (hanya baca angka), Pengunjung memanggil /hit (tambah +1)
+    var action = isAdmin ? "get" : "hit";
+    var host = ["abacus", "jasoncameron", "dev"].join(".");
+    var url = "https://" + host + "/" + action + "/kuasemparuk9-prog/kua-semparuk";
 
-    fetch("https://" + apiHost + apiPath, { cache: "no-store" })
+    fetch(url, { cache: "no-store" })
       .then(function(res) {
-        if (!res.ok) throw new Error("Network error");
+        if (!res.ok) throw new Error("Server error");
         return res.json();
       })
       .then(function(data) {
-        if (data && typeof data.count === "number") {
-          el.innerText = data.count.toLocaleString("id-ID") + (isAdmin ? " Kunjungan (Admin)" : " Kunjungan");
+        if (data && typeof data.value === "number") {
+          // Ditambah 521 agar melanjutkan angka hitungan terakhir Anda sebelumnya
+          var total = data.value + 521;
+          el.innerText = total.toLocaleString("id-ID") + (isAdmin ? " Kunjungan (Admin)" : " Kunjungan");
         } else {
           el.innerText = "Aktif";
         }
