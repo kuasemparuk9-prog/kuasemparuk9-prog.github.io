@@ -1799,82 +1799,88 @@
   </header>
 <!-- WIDGET JADWAL SALAT MINIMALIS & STICKY (KAB. SAMBAS) -->
 <style>
-  .sticky-salat-bar {
-    position: relative;
-    z-index: 10;
-    width: 100%;
-    padding: 0;
-    margin-top: 14px;
-    margin-bottom: -10px;
-    box-sizing: border-box;
-  }
+ .sticky-salat-bar {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  padding: 0;
+  margin-top: 8px;
+  margin-bottom: 0px;
+  box-sizing: border-box;
+}
 
-  .sticky-salat-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: nowrap;
-    gap: 12px;
-    width: 100%;
-    padding: 8px 14px;
-    background: rgba(0, 0, 0, 0.25);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 10px;
-    box-sizing: border-box;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
+.sticky-salat-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
 
-  .sticky-salat-inner::-webkit-scrollbar {
-    display: none;
-  }
+.sticky-salat-inner::-webkit-scrollbar {
+  display: none;
+}
 
-  .salat-info-kiri {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    white-space: nowrap;
-    padding-right: 14px;
-    border-right: 1px solid rgba(255, 255, 255, 0.22);
-    font-size: 13px;
-    flex-shrink: 0;
-  }
+.salat-info-kiri {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  padding-right: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 12.5px;
+  flex-shrink: 0;
+}
 
-  .tgl-badge,
-  #tanggal-hari-ini {
-    background: rgba(255, 255, 255, 0.16) !important;
-    color: #ffffff !important;
-    padding: 3px 9px;
-    border-radius: 6px;
-    font-size: 12px !important;
-    font-weight: 500 !important;
-  }
+.tgl-badge,
+#tanggal-hari-ini {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+}
 
-  .salat-list-minimal {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    flex: 1;
-  }
+.salat-list-minimal {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Membuat pil waktu rapat dan tidak melar */
+  gap: 5px;
+  flex: 1;
+}
 
-  .waktu-chip {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 6px;
-    padding: 5px 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 4px;
-    white-space: nowrap;
-    flex: 1 0 auto;
-  }
+.waktu-chip {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 5px;
+  padding: 3px 7px; /* Lebih ramping atas-bawah & kanan-kiri */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  flex: 0 1 auto; /* Diubah dari 1 0 auto agar kotak tidak melar lebar */
+}
 
-  .waktu-chip span {
-    color: #e2f3e8 !important;
-    font-size: 12px !important;
-  }
+.waktu-chip span {
+  color: #e2f3e8 !important;
+  font-size: 11.5px !important;
+}
+
+.waktu-chip strong {
+  color: #ffd54f !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
 
   .waktu-chip strong {
     color: #ffd54f !important;
