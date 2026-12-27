@@ -222,30 +222,45 @@
       </div>
     </div>
 
-      <!-- Kotak Publikasi Nilai IKM -->
+          <!-- Kotak Publikasi Nilai IKM Otomatis -->
     <div class="ikm-box" style="text-align: center; padding: 24px 20px;">
       <h3 style="margin-top: 0; margin-bottom: 6px; color: #0b3d24; font-size: 1.25rem;">Hasil Indeks Kepuasan Masyarakat (IKM)</h3>
-      <p style="margin: 0 0 18px 0; font-size: 0.92rem; color: #4b5563;">Periode Survei: Tahun 2026 — KUA Kecamatan Semparuk</p>
+      <p style="margin: 0 0 18px 0; font-size: 0.92rem; color: #4b5563;">Periode Survei: Tahun 2026 — KUA Kecamatan Semparuk (Update Otomatis)</p>
       
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 16px;">
         <div style="background: #ffffff; border: 2px solid #0b3d24; border-radius: 10px; padding: 14px 24px; min-width: 150px;">
           <span style="display: block; font-size: 0.85rem; color: #4b5563; font-weight: 600;">NILAI IKM</span>
-          <strong style="font-size: 2rem; color: #0b3d24; line-height: 1.2;">92,50</strong>
+          <strong id="nilai-ikm" style="font-size: 2rem; color: #0b3d24; line-height: 1.2;">-</strong>
         </div>
         <div style="background: #0b3d24; border: 2px solid #facc15; border-radius: 10px; padding: 14px 24px; min-width: 170px; color: #ffffff;">
           <span style="display: block; font-size: 0.85rem; color: #facc15; font-weight: 600;">MUTU PELAYANAN</span>
-          <strong style="font-size: 1.45rem; color: #ffffff; line-height: 1.4;">A (Sangat Baik)</strong>
+          <strong id="mutu-ikm" style="font-size: 1.45rem; color: #ffffff; line-height: 1.4;">Memuat...</strong>
         </div>
         <div style="background: #ffffff; border: 2px solid #0b3d24; border-radius: 10px; padding: 14px 24px; min-width: 150px;">
           <span style="display: block; font-size: 0.85rem; color: #4b5563; font-weight: 600;">RESPONDEN</span>
-          <strong style="font-size: 2rem; color: #0b3d24; line-height: 1.2;">50 Orang</strong>
+          <strong id="jumlah-responden" style="font-size: 2rem; color: #0b3d24; line-height: 1.2;">0 Orang</strong>
         </div>
       </div>
 
       <p style="margin: 0; font-size: 0.88rem; color: #374151;">
-        <em>*Skala penilaian berdasarkan PermenPAN-RB Nomor 14 Tahun 2017 (88,31 – 100,00 = Sangat Baik).</em>
+        <em>*Data diperbarui secara otomatis dari hasil pengisian kuesioner SKM. Skala PermenPAN-RB No. 14 Tahun 2017.</em>
       </p>
     </div>
+
+    <script>
+      const URL_API_SKM = "https://script.google.com/macros/s/AKfycbyebr1lgu0lcyjx0J0PpQynNkYUVFgLlQObBcsjSPRty5LAmxZNUUL9KICZ7lnJTMw/exec";
+
+      fetch(URL_API_SKM)
+        .then(response => response.json())
+        .then(data => {
+          document.getElementById("nilai-ikm").textContent = data.ikm;
+          document.getElementById("mutu-ikm").textContent = data.mutu;
+          document.getElementById("jumlah-responden").textContent = data.responden;
+        })
+        .catch(error => {
+          document.getElementById("mutu-ikm").textContent = "Dalam Proses";
+        });
+    </script>
 
     <div class="footer-note">
       &copy; KUA Kecamatan Semparuk — Kementerian Agama Kabupaten Sambas
