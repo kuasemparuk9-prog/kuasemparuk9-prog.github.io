@@ -3,158 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <title>Poster Meja SKM - KUA Kecamatan Semparuk (Siap Cetak A4)</title>
-  <script src="https://cloudflare.com"></script>
   <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-    * {
-      box-sizing: border-box;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #e5e7eb;
-      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-    }
-    .a4-sheet {
-      width: 210mm;
-      height: 297mm;
-      background: linear-gradient(165deg, #0b3d24 0%, #14532d 55%, #072918 100%);
-      color: #ffffff;
-      padding: 16mm 18mm;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      text-align: center;
-      border: 6px solid #facc15;
-      position: relative;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-    }
-    .kop-instansi {
-      border-bottom: 2px solid #facc15;
-      padding-bottom: 14px;
-    }
-    .kop-instansi h3 {
-      margin: 0;
-      font-size: 13pt;
-      letter-spacing: 1px;
-      color: #facc15;
-      font-weight: 700;
-    }
-    .kop-instansi h2 {
-      margin: 4px 0;
-      font-size: 17pt;
-      color: #ffffff;
-      font-weight: 800;
-    }
-    .kop-instansi p {
-      margin: 0;
-      font-size: 11pt;
-      color: #e5e7eb;
-    }
-    .judul-utama {
-      margin: 10px 0;
-    }
-    .judul-utama h1 {
-      margin: 0 0 8px 0;
-      font-size: 27pt;
-      line-height: 1.2;
-      color: #facc15;
-      text-transform: uppercase;
-      font-weight: 900;
-    }
-    .judul-utama p {
-      margin: 0 auto;
-      max-width: 155mm;
-      font-size: 12.5pt;
-      color: #f3f4f6;
-      line-height: 1.45;
-    }
-    .qr-card {
-      background-color: #ffffff;
-      border: 4px solid #facc15;
-      border-radius: 18px;
-      padding: 20px 24px 24px 24px;
-      margin: 0 auto;
-      width: 125mm;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-    }
-    .qr-card .scan-label {
-      color: #0b3d24;
-      font-size: 15pt;
-      font-weight: 800;
-      margin: 0 0 14px 0;
-      letter-spacing: 0.5px;
-    }
-    #tempat-qrcode {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 0 auto;
-    }
-    #tempat-qrcode img, #tempat-qrcode canvas {
-      width: 78mm !important;
-      height: 78mm !important;
-    }
-    .badge-cta {
-      background-color: #facc15;
-      color: #0b3d24;
-      font-weight: 800;
-      font-size: 12pt;
-      padding: 10px 18px;
-      border-radius: 8px;
-      margin-top: 16px;
-      display: inline-block;
-    }
-    .steps {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      margin-top: 10px;
-    }
-    .step-box {
-      flex: 1;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1.5px solid #facc15;
-      border-radius: 10px;
-      padding: 12px 10px;
-      font-size: 10.5pt;
-      color: #ffffff;
-    }
-    .step-box strong {
-      display: block;
-      color: #facc15;
-      font-size: 12pt;
-      margin-bottom: 4px;
-    }
-    .footer-poster {
-      border-top: 2px solid #facc15;
-      padding-top: 12px;
-      font-size: 10.5pt;
-    }
-    .footer-poster .url-text {
-      font-size: 13pt;
-      font-weight: 700;
-      color: #facc15;
-      margin: 4px 0;
-    }
-    @media print {
-      body {
-        background: none;
-      }
-      .a4-sheet {
-        box-shadow: none;
-        margin: 0;
-      }
-    }
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { margin: 0; padding: 0; background-color: #e5e7eb; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+    .a4-sheet { width: 210mm; height: 297mm; background: linear-gradient(165deg, #0b3d24 0%, #14532d 55%, #072918 100%); color: #ffffff; padding: 16mm 18mm; display: flex; flex-direction: column; justify-content: space-between; text-align: center; border: 6px solid #facc15; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+    .kop-instansi { border-bottom: 2px solid #facc15; padding-bottom: 14px; }
+    .kop-instansi h3 { margin: 0; font-size: 13pt; letter-spacing: 1px; color: #facc15; font-weight: 700; }
+    .kop-instansi h2 { margin: 4px 0; font-size: 17pt; color: #ffffff; font-weight: 800; }
+    .kop-instansi p { margin: 0; font-size: 11pt; color: #e5e7eb; }
+    .judul-utama { margin: 10px 0; }
+    .judul-utama h1 { margin: 0 0 8px 0; font-size: 27pt; line-height: 1.2; color: #facc15; text-transform: uppercase; font-weight: 900; }
+    .judul-utama p { margin: 0 auto; max-width: 155mm; font-size: 12.5pt; color: #f3f4f6; line-height: 1.45; }
+    .qr-card { background-color: #ffffff; border: 4px solid #facc15; border-radius: 18px; padding: 20px 24px 24px 24px; margin: 0 auto; width: 125mm; box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
+    .qr-card .scan-label { color: #0b3d24; font-size: 15pt; font-weight: 800; margin: 0 0 14px 0; letter-spacing: 0.5px; }
+    #tempat-qrcode { display: flex; justify-content: center; align-items: center; margin: 0 auto; }
+    #tempat-qrcode img, #tempat-qrcode canvas { width: 78mm !important; height: 78mm !important; }
+    .badge-cta { background-color: #facc15; color: #0b3d24; font-weight: 800; font-size: 12pt; padding: 10px 18px; border-radius: 8px; margin-top: 16px; display: inline-block; }
+    .steps { display: flex; justify-content: space-between; gap: 10px; margin-top: 10px; }
+    .step-box { flex: 1; background: rgba(255, 255, 255, 0.1); border: 1.5px solid #facc15; border-radius: 10px; padding: 12px 10px; font-size: 10.5pt; color: #ffffff; }
+    .step-box strong { display: block; color: #facc15; font-size: 12pt; margin-bottom: 4px; }
+    .footer-poster { border-top: 2px solid #facc15; padding-top: 12px; font-size: 10.5pt; }
+    .footer-poster .url-text { font-size: 13pt; font-weight: 700; color: #facc15; margin: 4px 0; }
+    @media print { body { background: none; } .a4-sheet { box-shadow: none; margin: 0; } }
   </style>
 </head>
 <body>
@@ -180,18 +51,9 @@
     <div>
       <p style="margin: 0 0 8px 0; font-weight: 700; color: #facc15; font-size: 11.5pt;">3 LANGKAH MUDAH:</p>
       <div class="steps">
-        <div class="step-box">
-          <strong>Langkah 1</strong>
-          Buka Kamera HP atau Aplikasi Scan QR
-        </div>
-        <div class="step-box">
-          <strong>Langkah 2</strong>
-          Arahkan kamera ke kotak QR Code di atas
-        </div>
-        <div class="step-box">
-          <strong>Langkah 3</strong>
-          Klik tautan yang muncul &amp; isi survei (2 menit)
-        </div>
+        <div class="step-box"><strong>Langkah 1</strong>Buka Kamera HP atau Aplikasi Scan QR</div>
+        <div class="step-box"><strong>Langkah 2</strong>Arahkan kamera ke kotak QR Code di atas</div>
+        <div class="step-box"><strong>Langkah 3</strong>Klik tautan yang muncul &amp; isi survei (2 menit)</div>
       </div>
     </div>
 
@@ -202,19 +64,23 @@
     </div>
   </div>
 
+  <!-- Pustaka QR Code dari CDN unpkg agar tidak terpotong -->
+  <script src="https://unpkg.com"></script>
   <script>
-    var tujuanUrl = window.location.origin + "/skm.html";
-    if (window.location.protocol === "file:") {
-      tujuanUrl = "https://github.io";
-    }
-    new QRCode(document.getElementById("tempat-qrcode"), {
-      text: tujuanUrl,
-      width: 300,
-      height: 300,
-      colorDark : "#000000",
-      colorLight : "#ffffff",
-      correctLevel : QRCode.CorrectLevel.H
-    });
+    window.onload = function() {
+      var target = window.location.origin + "/skm.html";
+      if (window.location.protocol === "file:") {
+        target = "https://" + "kuasemparuk9-prog.github.io" + "/skm.html";
+      }
+      new QRCode(document.getElementById("tempat-qrcode"), {
+        text: target,
+        width: 300,
+        height: 300,
+        colorDark : "#000000",
+        colorLight : "#ffffff",
+        correctLevel : QRCode.CorrectLevel.H
+      });
+    };
   </script>
 
 </body>
