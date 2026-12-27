@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Poster Meja SKM - KUA Kecamatan Semparuk (Siap Cetak A4)</title>
+  <script src="https://cloudflare.com"></script>
   <style>
     @page {
       size: A4 portrait;
@@ -90,14 +91,18 @@
       color: #0b3d24;
       font-size: 15pt;
       font-weight: 800;
-      margin: 0 0 12px 0;
+      margin: 0 0 14px 0;
       letter-spacing: 0.5px;
     }
-    .qr-card img {
-      width: 82mm;
-      height: 82mm;
-      display: block;
+    #tempat-qrcode {
+      display: flex;
+      justify-content: center;
+      align-items: center;
       margin: 0 auto;
+    }
+    #tempat-qrcode img, #tempat-qrcode canvas {
+      width: 78mm !important;
+      height: 78mm !important;
     }
     .badge-cta {
       background-color: #facc15;
@@ -106,7 +111,7 @@
       font-size: 12pt;
       padding: 10px 18px;
       border-radius: 8px;
-      margin-top: 14px;
+      margin-top: 16px;
       display: inline-block;
     }
     .steps {
@@ -168,7 +173,7 @@
 
     <div class="qr-card">
       <p class="scan-label">PINDAI / SCAN QR CODE</p>
-      <img src="https://qrserver.com" alt="QR Code SKM KUA Semparuk">
+      <div id="tempat-qrcode"></div>
       <div class="badge-cta">SCAN DI SINI UNTUK MENGISI SURVEI</div>
     </div>
 
@@ -196,6 +201,21 @@
       <div style="font-size: 9pt; color: #d1d5db;">Berdasarkan PermenPAN-RB Nomor 14 Tahun 2017</div>
     </div>
   </div>
+
+  <script>
+    var tujuanUrl = window.location.origin + "/skm.html";
+    if (window.location.protocol === "file:") {
+      tujuanUrl = "https://github.io";
+    }
+    new QRCode(document.getElementById("tempat-qrcode"), {
+      text: tujuanUrl,
+      width: 300,
+      height: 300,
+      colorDark : "#000000",
+      colorLight : "#ffffff",
+      correctLevel : QRCode.CorrectLevel.H
+    });
+  </script>
 
 </body>
 </html>
