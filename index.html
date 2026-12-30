@@ -1912,6 +1912,86 @@
     gap: 6px;
   }
 }
+/* Mega Menu Khusus Wawasan Syariat */
+.dropdown-content.mega-syariat {
+    min-width: 600px !important;
+    padding: 18px !important;
+    border-top: 3px solid #facc15;
+}
+
+.mega-wrapper {
+    display: flex;
+    gap: 18px;
+    align-items: stretch;
+}
+
+.mega-left {
+    width: 170px;
+    flex-shrink: 0;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #0d261a;
+}
+
+.mega-left img {
+    width: 100%;
+    height: 100%;
+    min-height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.mega-caption {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.mega-right {
+    flex: 1;
+}
+
+.mega-title {
+    color: #facc15;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.mega-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 12px;
+}
+
+.mega-grid a {
+    padding: 6px 8px !important;
+    font-size: 13.5px !important;
+    border-radius: 4px;
+}
+
+/* Penyesuaian agar tetap rapi di layar HP */
+@media (max-width: 768px) {
+    .dropdown-content.mega-syariat {
+        min-width: 100% !important;
+    }
+    .mega-left {
+        display: none; /* Sembunyikan gambar di HP agar tidak sempit */
+    }
+    .mega-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 </style>
 
