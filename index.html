@@ -3510,8 +3510,17 @@
 </style>
 
 <script>
-  // DATA 5 SLIDE BERITA & KEGIATAN UTAMA (BISA DIKLIK KE ISI BERITA)
+// DATA SLIDE BERITA & KEGIATAN UTAMA
   const daftarSliderBerita = [
+    {
+      foto: "banner-hab81.png",
+      kategori: "",
+      judul: "",
+      tanggal: "",
+      ringkasan: "",
+      idBerita: null,
+      isFullBanner: true
+    },
     {
       foto: "gedung-kua.jpg",
       kategori: "✨ Layanan Utama KUA",
@@ -3520,14 +3529,14 @@
       ringkasan: "Melayani masyarakat Kecamatan Semparuk dengan sepenuh hati, transparan, dan berbasis layanan digital.",
       idBerita: null
     },
-                 {
-            foto: "sosial-zakat.jpeg",
-            kategori: "🏡 Sosial & Pemberdayaan",
-            judul: "Peresmian Program Bedah Rumah Dhuafa & Sinergi Zakat KUA Semparuk",
-            tanggal: "02 Des 2026 • Bimas Islam & UPZ Kecamatan Semparuk",
-            ringkasan: "KUA Kecamatan Semparuk bersama UPZ/BAZNAS meresmikan rumah layak huni bagi warga dhuafa sebagai wujud kepedulian sosial...",
-            idBerita: "berita7"
-          },
+    {
+      foto: "sosial-zakat.jpeg",
+      kategori: "🏡 Sosial & Pemberdayaan",
+      judul: "Peresmian Program Bedah Rumah Dhuafa & Sinergi Zakat KUA Semparuk",
+      tanggal: "02 Des 2026 • Bimas Islam & UPZ Kecamatan Semparuk",
+      ringkasan: "KUA Kecamatan Semparuk bersama UPZ/BAZNAS meresmikan rumah layak huni bagi warga dhuafa sebagai wujud kepedulian sosial...",
+      idBerita: "berita7"
+    },
     {
       foto: "gambar/berita1.jpg",
       kategori: "📰 Bimbingan Perkawinan",
@@ -3573,22 +3582,42 @@
     const item = daftarSliderBerita[slideAktif];
     
     const tester = new Image();
-    tester.onload = () => { sliderBox.style.backgroundImage = `url('${item.foto}')`; };
+    tester.onload = () => {
+      sliderBox.style.backgroundImage = `url('${item.foto}')`;
+      if (item.isFullBanner) {
+        sliderBox.style.backgroundSize = "contain";
+        sliderBox.style.backgroundRepeat = "no-repeat";
+        sliderBox.style.backgroundPosition = "center";
+        sliderBox.style.backgroundColor = "#ffffff";
+      } else {
+        sliderBox.style.backgroundSize = "cover";
+        sliderBox.style.backgroundPosition = "center";
+        sliderBox.style.backgroundColor = "#064e3b";
+      }
+    };
     tester.onerror = () => { sliderBox.style.backgroundImage = `url('gedung-kua.jpg')`; };
     tester.src = item.foto;
 
-    document.getElementById("slide-kategori").innerText = item.kategori;
-    document.getElementById("slide-tanggal").innerText = item.tanggal;
-    document.getElementById("slide-ringkasan").innerText = item.ringkasan;
-
+    const katEl = document.getElementById("slide-kategori");
+    const tglEl = document.getElementById("slide-tanggal");
+    const rksEl = document.getElementById("slide-ringkasan");
     const judulLink = document.getElementById("slide-judul-link");
-    judulLink.innerText = item.judul;
-    if (item.idBerita) {
-      judulLink.style.cursor = "pointer";
-      judulLink.setAttribute("onclick", `bukaBerita('${item.idBerita}'); return false;`);
-    } else {
-      judulLink.style.cursor = "default";
-      judulLink.removeAttribute("onclick");
+
+    // Sembunyikan teks overlay saat Banner HAB 81 tampil agar gambar tidak tertutup
+    const displayMode = item.isFullBanner ? "none" : "";
+    if (katEl) { katEl.innerText = item.kategori; katEl.style.display = displayMode; }
+    if (tglEl) { tglEl.innerText = item.tanggal; tglEl.style.display = displayMode; }
+    if (rksEl) { rksEl.innerText = item.ringkasan; rksEl.style.display = displayMode; }
+    if (judulLink) {
+      judulLink.innerText = item.judul;
+      judulLink.style.display = displayMode;
+      if (item.idBerita) {
+        judulLink.style.cursor = "pointer";
+        judulLink.setAttribute("onclick", `bukaBerita('${item.idBerita}'); return false;`);
+      } else {
+        judulLink.style.cursor = "default";
+        judulLink.removeAttribute("onclick");
+      }
     }
 
     const semuaDot = document.querySelectorAll(".kua-dot");
@@ -3614,39 +3643,35 @@
       tampilkanSlide(0);
       setInterval(() => geserSlide(1), 6000);
     }
-           // DAFTAR FOTO OTOMATIS (SLIDESHOW) KOTAK DOKUMENTASI KIRI
-        const daftarDokumentasi = [
-          {
-            foto: "gedung-kua.jpg",
-            kategori: "Balai Nikah & Manasik Haji",
-            judul: "Kantor Urusan Agama Kecamatan Semparuk"
-          },
-          {
-            foto: "sosial-zakat.jpeg",
-            kategori: "Sosial & Zakat • 2 Desember 2026",
-            judul: "Peresmian Program Bedah Rumah Dhuafa & Sinergi Zakat KUA Semparuk"
-          },
-          {
-            foto: "kartu_nikah_digital.jpg",
-            kategori: "Kategori Dokumen Pencatatan Nikah Elektronik",
-            judul: "KUA menerbitkan Kartu Nikah dalam bentuk file digital (PDF) secara GRATIS melalui sistem Simkah"
-          },
-          {
-            oto: "kartu_nikah_digital.jpg",
-            kategori: "Kategori Dokumen Pencatatan Nikah Elektronik",
-            judul: "KUA menerbitkan Kartu Nikah dalam bentuk file digital (PDF) secara GRATIS melalui sistem Simkah"
-          },
-          {
-            foto: "bedah-rumah-4.jpeg",
-            kategori: "Sosial & Zakat • 2 Desember 2026",
-            judul: "Foto Bersama Kepala KUA, Penyuluh, & Pemerintah Desa Semparuk"
-          },
-          {
-            foto: "bedah-rumah-5.jpeg",
-            kategori: "Dokumentasi Kegiatan • 2 Desember 2026",
-            judul: "Tinjauan Lokasi Rumah Layak Huni Program Sinergi Zakat"
-          }
-        ];
+
+    // DAFTAR FOTO OTOMATIS (SLIDESHOW) KOTAK DOKUMENTASI KIRI
+    const daftarDokumentasi = [
+      {
+        foto: "gedung-kua.jpg",
+        kategori: "Balai Nikah & Manasik Haji",
+        judul: "Kantor Urusan Agama Kecamatan Semparuk"
+      },
+      {
+        foto: "sosial-zakat.jpeg",
+        kategori: "Sosial & Zakat • 2 Desember 2026",
+        judul: "Peresmian Program Bedah Rumah Dhuafa & Sinergi Zakat KUA Semparuk"
+      },
+      {
+        foto: "kartu_nikah_digital.jpg",
+        kategori: "Kategori Dokumen Pencatatan Nikah Elektronik",
+        judul: "KUA menerbitkan Kartu Nikah dalam bentuk file digital (PDF) secara GRATIS melalui sistem Simkah"
+      },
+      {
+        foto: "bedah-rumah-4.jpeg",
+        kategori: "Sosial & Zakat • 2 Desember 2026",
+        judul: "Foto Bersama Kepala KUA, Penyuluh, & Pemerintah Desa Semparuk"
+      },
+      {
+        foto: "bedah-rumah-5.jpeg",
+        kategori: "Dokumentasi Kegiatan • 2 Desember 2026",
+        judul: "Tinjauan Lokasi Rumah Layak Huni Program Sinergi Zakat"
+      }
+    ];
 
     let indeksFoto = 0;
     const imgEl = document.getElementById("kua-auto-foto");
