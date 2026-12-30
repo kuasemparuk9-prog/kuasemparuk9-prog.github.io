@@ -3605,6 +3605,8 @@
 
     // Sembunyikan teks overlay saat Banner HAB 81 tampil agar gambar tidak tertutup
     const displayMode = item.isFullBanner ? "none" : "";
+    const overlayEl = sliderBox.querySelector("div");
+    if (overlayEl) overlayEl.style.background = item.isFullBanner ? "none" : "";
     if (katEl) { katEl.innerText = item.kategori; katEl.style.display = displayMode; }
     if (tglEl) { tglEl.innerText = item.tanggal; tglEl.style.display = displayMode; }
     if (rksEl) { rksEl.innerText = item.ringkasan; rksEl.style.display = displayMode; }
