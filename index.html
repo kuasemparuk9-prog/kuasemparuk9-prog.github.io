@@ -1859,20 +1859,38 @@
     0%   { transform: translateX(0); }
     100% { transform: translateX(-100%); }
   }
-/* Merapikan jarak agar seluruh menu muat dalam 1 baris */
+/* Melebarkan wadah menu dan merapatkan jarak agar 1 baris penuh */
+header nav,
+nav {
+    max-width: 100% !important;
+    width: auto !important;
+    flex-shrink: 0 !important;
+}
+
 header nav ul,
 nav ul {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
-    gap: 8px !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+header nav ul li,
+header .nav-dropdown,
+nav ul li,
+.nav-dropdown {
+    margin: 0 !important;
+    flex-shrink: 0 !important;
 }
 
 header nav ul li a,
 header .nav-dropdown > a,
 nav ul li a,
 .nav-dropdown > a {
-    padding: 8px 7px !important;
+    padding: 8px 6px !important;
     font-size: 13.5px !important;
     white-space: nowrap !important;
 }
