@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kajian Fiqih: Hukum Imam Lupa Rakaat & Panduan Jamaah Mengingatkan - KUA Kecamatan Semparuk</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #006837;
+            --dark-green: #004d28;
+            --light-green: #eef7f2;
+            --accent-gold: #c59b27;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --border-color: #cbd5e1;
+            --bg-body: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.75;
+            font-size: 16px;
+        }
+
+        /* Header / Navbar */
+        .site-header {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: #ffffff;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 4px solid var(--accent-gold);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .brand-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .brand-subtitle {
+            font-size: 0.85rem;
+            color: #d1fae5;
+            display: block;
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.2s ease;
+        }
+
+        .btn-back:hover {
+            background-color: var(--accent-gold);
+            border-color: var(--accent-gold);
+            color: #ffffff;
+        }
+
+        /* Main Article Container */
+        .main-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .article-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        .category-badge {
+            display: inline-block;
+            background-color: var(--light-green);
+            color: var(--primary-green);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
+            border: 1px solid #bbf7d0;
+        }
+
+        h1.article-title {
+            font-size: 1.85rem;
+            color: var(--dark-green);
+            line-height: 1.35;
+            margin-bottom: 1.25rem;
+            font-weight: 700;
+        }
+
+        .question-box {
+            background-color: #f1f5f9;
+            border-left: 4px solid #64748b;
+            padding: 1.25rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 1.75rem;
+        }
+
+        .question-box h4 {
+            font-size: 0.95rem;
+            color: #334155;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .lead-summary {
+            background-color: var(--light-green);
+            border-left: 5px solid var(--primary-green);
+            padding: 1.25rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+            color: #064e3b;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: var(--primary-green);
+            margin-top: 2.25rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            color: var(--dark-green);
+            margin-top: 2rem;
+            margin-bottom: 0.85rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+        }
+
+        /* Arabic & Quote Styling */
+        .dalil-box {
+            background-color: #fafafa;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin: 1rem 0 1.5rem 0;
+        }
+
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            font-size: 1.65rem;
+            line-height: 2.1;
+            text-align: right;
+            direction: rtl;
+            color: #0f172a;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .translation-text {
+            font-style: italic;
+            color: #334155;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .dalil-note {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-top: 0.5rem;
+        }
+
+        /* Table Styling */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        thead {
+            background-color: var(--primary-green);
+            color: #ffffff;
+        }
+
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background-color: var(--light-green);
+        }
+
+        .kitab-list {
+            margin: 0;
+            padding-left: 1.1rem;
+        }
+
+        .kitab-list li {
+            margin-bottom: 0.35rem;
+        }
+
+        /* Warning / Important Note Box */
+        .important-note {
+            background-color: #fffbeb;
+            border: 1px solid #fde68a;
+            border-left: 5px solid #d97706;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .important-note h3 {
+            color: #92400e;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+        }
+
+        hr.divider {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 2rem 0;
+        }
+
+        /* Footer */
+        .site-footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 3rem;
+            background-color: #ffffff;
+        }
+
+        @media (max-width: 640px) {
+            .article-card {
+                padding: 1.5rem 1.25rem;
+            }
+            h1.article-title {
+                font-size: 1.45rem;
+            }
+            .arabic-text {
+                font-size: 1.45rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div>
+                <span class="brand-title">KUA KECAMATAN SEMPARUK</span>
+                <span class="brand-subtitle">Layanan Bimbingan Masyarakat Islam &amp; Kajian Keagamaan</span>
+            </div>
+            <a href="index.html" class="btn-back">&larr; Kembali ke Beranda</a>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <article class="article-card">
+            <span class="category-badge">Kajian Fiqih Ibadah</span>
+            <h1 class="article-title">Hukum Imam Lupa Rakaat pada Shalat Dzuhur dan Panduan Jamaah Mengingatkan Imam</h1>
+
+            <div class="question-box">
+                <h4>Pertanyaan Jamaah:</h4>
+                <p>Ketika imam shalat Dzuhur lupa pada rakaat ke-3 lalu imam langsung duduk tawaruk, tiba-tiba 1 atau 2 jamaah mengingatkan dengan mengucapkan <em>"Subhanallah - Subhanallah"</em>, lalu imam seketika bangkit ke rakaat ke-4 sampai salam.</p>
+                <ol style="margin-bottom: 0;">
+                    <li>Apakah tindakan imam dan jamaah tersebut benar dalam ilmu fiqih?</li>
+                    <li>Bagaimana panduan jamaah mengingatkan imam?</li>
+                </ol>
+            </div>
+
+            <div class="lead-summary">
+                <strong>Tindakan imam dan jamaah tersebut sudah benar dan sah menurut ilmu fiqih.</strong><br>
+                Ketika imam kelebihan atau kekurangan rakaat dan langsung kembali ke posisi yang benar setelah diingatkan, shalat berjamaah tetap sah, namun imam disunnahkan melakukan sujud sahwi sebelum salam.
+            </div>
+            <p>Berikut adalah penjelasan rinci untuk kedua pertanyaan Anda:</p>
+
+            <h2>Bagian I: Jawaban Praktis Fiqih</h2>
+
+            <h3>1. Hukum Tindakan Imam dan Jamaah</h3>
+            <ul>
+                <li><strong>Status Shalat Sah:</strong> Imam yang lupa jumlah rakaat (duduk tawaruk pada rakaat ke-3 di shalat Dzuhur karena mengira sudah rakaat terakhir) wajib segera bangkit menyempurnakan rakaat ke-4 begitu menyadari kekeliruannya.</li>
+                <li><strong>Kewajiban Makmum:</strong> Makmum yang yakin imamnya keliru tidak boleh mengikuti gerakan yang salah (duduk tahiyat akhir di rakaat ke-3), melainkan harus segera mengingatkan imam.</li>
+                <li><strong>Sujud Sahwi:</strong> Setelah menyelesaikan bacaan tasyahud akhir pada rakaat ke-4, imam sangat dianjurkan (sunnah muakkad) melakukan <strong>sujud sahwi dua kali sebelum salam</strong> karena adanya penambahan duduk yang bukan pada tempatnya.</li>
+            </ul>
+
+            <hr class="divider">
+
+            <h3>2. Panduan Jamaah Mengingatkan Imam</h3>
+            <p>Dalam syariat Islam, tata cara mengingatkan imam yang lupa (baik lupa gerakan maupun bacaan) telah diatur agar tidak merusak kekhusyukan shalat:</p>
+            <ul>
+                <li><strong>Cara Mengingatkan bagi Laki-laki:</strong> Mengucapkan tasbih (<strong>"Subhanallah"</strong>) dengan suara yang cukup terdengar oleh imam, tanpa berteriak atau menggunakan nada marah. Cukup diucapkan oleh satu atau dua orang di shaf terdepan agar tidak menimbulkan kegaduhan.</li>
+                <li><strong>Cara Mengingatkan bagi Perempuan:</strong> Menepukkan bagian dalam telapak tangan kanan ke punggung telapak tangan kiri (<em>tashfiq</em>), bukan dengan bersuara.</li>
+                <li><strong>Jika Imam Lupa Bacaan Ayat:</strong> Makmum laki-laki boleh membacakan penggalan ayat yang benar untuk menyambung hafalan imam yang terhenti atau salah baca.</li>
+                <li><strong>Sikap Jika Imam Tetap pada Pendiriannya:</strong> Apabila makmum sudah mengucapkan <em>Subhanallah</em> namun imam yakin dirinya sudah benar dan tetap melanjutkan duduk tawaruk hingga salam, makmum harus tetap mengikuti imam hingga salam. Setelah imam salam, makmum yang yakin shalatnya masih kurang 1 rakaat wajib berdiri sendiri untuk menambah 1 rakaat tersebut, lalu menutupnya dengan sujud sahwi dan salam.</li>
+            </ul>
+
+            <h3>Dasar Dalil</h3>
+            <p>Tata cara mengingatkan imam ini merujuk pada sabda Rasulullah ﷺ:</p>
+            <div class="dalil-box">
+                <span class="translation-text">"Tasbih (mengucapkan Subhanallah) adalah untuk laki-laki dan tepuk tangan adalah untuk perempuan." <strong>(HR. Bukhari dan Muslim)</strong></span>
+            </div>
+            <hr class="divider">
+
+            <h2>Bagian II: Landasan Dalil, Atsar Sahabat, dan Pendapat Ulama 4 Mazhab</h2>
+            <p>Kajian ini didasarkan pada dalil Al-Qur'an, hadits shahih, atsar sahabat, dan ijma' ulama empat mazhab yang menegaskan bahwa tindakan imam dan makmum tersebut sah, disertai rincian kitab rujukan utamanya.</p>
+
+            <h3>1. Hujjah Al-Qur'an</h3>
+            <p>Al-Qur'an menetapkan kaidah umum tentang menyempurnakan ibadah shalat, tidak menghukum seseorang karena lupa, serta kewajiban taat yang terikat aturan syariat:</p>
+
+            <ul>
+                <li>
+                    <strong>Keringanan atas Kelupaan (QS. Al-Baqarah: 286)</strong>
+                    <div class="dalil-box">
+                        <span class="arabic-text">رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا</span>
+                        <span class="translation-text">"Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami tersalah."</span>
+                        <p class="dalil-note">Ayat ini menjadi landasan syariat sujud sahwi sebagai penambal kekurangan akibat lupa dalam shalat.</p>
+                    </div>
+                </li>
+                <li>
+                    <strong>Perintah Menjaga Kesempurnaan Shalat (QS. Al-Baqarah: 238)</strong>
+                    <div class="dalil-box">
+                        <span class="arabic-text">حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ وَقُومُوا لِلَّهِ قَانِتِينَ</span>
+                        <span class="translation-text">"Peliharalah semua shalat(mu), dan (peliharalah) shalat wustha. Berdirilah untuk Allah (dalam shalatmu) dengan khusyuk."</span>
+                        <p class="dalil-note">Menjaga shalat mencakup menyempurnakan jumlah rakaat yang kurang ketika diingatkan.</p>
+                    </div>
+                </li>
+            </ul>
+
+            <h3>2. Hadits Shahih</h3>
+            <p>Beberapa hadits shahih secara langsung mengatur hukum imam yang lupa rakaat, kewajiban menyempurnakannya, serta cara makmum menegur:</p>
+
+            <ul>
+                <li>
+                    <strong>Perintah Nabi ﷺ untuk Mengingatkan Beliau Saat Lupa</strong><br>
+                    Dari Abdullah bin Mas'ud <em>radhiyallahu 'anhu</em>, Rasulullah ﷺ bersabda:
+                    <div class="dalil-box">
+                        <span class="arabic-text">إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ، أَنْسَى كَمَا تَنْسَوْنَ، فَإِذَا نَسِيتُ فَذَكِّرُونِي</span>
+                        <span class="translation-text">"Sesungguhnya aku hanyalah manusia biasa seperti kalian. Aku bisa lupa sebagaimana kalian lupa. Maka apabila aku lupa, ingatkanlah aku." <strong>(HR. Bukhari no. 401 dan Muslim no. 572)</strong></span>
+                    </div>
+                </li>
+                <li>
+                    <strong>Cara Mengingatkan dengan Tasbih dan Tepukan</strong><br>
+                    Dari Sahl bin Sa'd <em>radhiyallahu 'anhu</em>, Rasulullah ﷺ bersabda:
+                    <div class="dalil-box">
+                        <span class="arabic-text">مَنْ نَابَهُ شَيْءٌ فِي صَلَاتِهِ فَلْيُسَبِّحْ، فَإِنَّهُ إِذَا سَبَّحَ الْتُفِتَ إِلَيْهِ، وَإِنَّمَا التَّصْفِيقُ لِلنِّسَاءِ</span>
+                        <span class="translation-text">"Barangsiapa mendapati sesuatu (kekeliruan) dalam shalatnya, hendaklah ia bertasbih (mengucapkan Subhanallah). Karena apabila ia bertasbih, imam akan memperhatikannya. Sedangkan tepuk tangan hanyalah untuk wanita." <strong>(HR. Bukhari no. 1218 dan Muslim no. 421)</strong></span>
+                    </div>
+                </li>
+                <li>
+                    <strong>Kewajiban Menyempurnakan Rakaat yang Kurang dan Sujud Sahwi</strong><br>
+                    Dalam <strong>Hadits Dzul Yadain</strong> riwayat Abu Hurairah <em>radhiyallahu 'anhu</em>, Nabi ﷺ shalat Dzuhur atau Ashar hanya dua rakaat lalu salam. Setelah diingatkan oleh sahabat Dzul Yadain dan dibenarkan oleh jamaah lainnya, Nabi ﷺ langsung bangkit menyempurnakan dua rakaat yang tersisa, salam, lalu melakukan sujud sahwi dua kali <strong>(HR. Bukhari no. 482 dan Muslim no. 573)</strong>.
+                </li>
+            </ul>
+
+            <h3>3. Atsar Para Sahabat</h3>
+            <p>Praktik menegur imam dengan ucapan tasbih saat imam duduk di tempat berdiri (atau sebaliknya) telah dipraktikkan langsung oleh para sahabat di masa <em>Khulafaur Rasyidin</em>:</p>
+
+            <ul>
+                <li>
+                    <strong>Atsar Utsman bin Affan <em>radhiyallahu 'anhu</em></strong><br>
+                    Diriwayatkan oleh Imam Malik dalam <em>Al-Muwaththa'</em> dan Al-Baihaqi dalam <em>As-Sunan Al-Kubra</em>, bahwa suatu ketika Khalifah Utsman bin Affan mengimami shalat dan lupa rakaat. Para makmum dari kalangan sahabat di belakang beliau langsung mengucapkan <em>"Subhanallah"</em> hingga Utsman menyadari kekeliruannya, lalu menyempurnakan rakaatnya dan melakukan sujud sahwi.
+                </li>
+                <li>
+                    <strong>Atsar Abdullah bin Umar <em>radhiyallahu 'anhuma</em></strong><br>
+                    Imam Al-Bukhari meriwayatkan secara <em>mu'allaq</em> dalam <em>Shahih</em>-nya dan disambungkan sanadnya oleh Ibnu Abi Syaibah dalam <em>Al-Mushannaf</em>:
+                    <div class="dalil-box">
+                        <span class="arabic-text">كَانَ ابْنُ عُمَرَ إِذَا سُبِّحَ بِهِ فِي الصَّلَاةِ رَجَعَ</span>
+                        <span class="translation-text">"Apabila Ibnu Umar diingatkan dengan ucapan tasbih (Subhanallah) saat shalat, beliau langsung kembali (ke gerakan yang benar)."</span>
+                    </div>
+                </li>
+            </ul>
+
+            <h3>4. Pendapat Ulama 4 Mazhab dan Kitab Rujukannya</h3>
+            <p>Seluruh ulama empat mazhab sepakat bahwa tindakan imam yang duduk pada rakaat ke-3 lalu bangkit ke rakaat ke-4 setelah diingatkan jamaah adalah <strong>sah</strong>, dan makmum <strong>tidak boleh mengikuti</strong> duduk salah tersebut. Perbedaan hanya terletak pada rincian teknis niat tasbih dan posisi sujud sahwi:</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 15%;">Mazhab</th>
+                            <th style="width: 50%;">Hukum &amp; Keterangan Ulama</th>
+                            <th style="width: 35%;">Kitab Rujukan Utama</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hanafi</strong></td>
+                            <td>Makmum wajib mengingatkan dengan <em>Subhanallah</em> (niat menjawab/dzikir). Jika imam duduk di rakaat ke-3 dan langsung bangkit sebelum berlama-lama, shalat sah dan imam wajib sujud sahwi setelah salam.</td>
+                            <td>
+                                <ul class="kitab-list">
+                                    <li><em>Al-Mabsuth</em> (Imam As-Sarakhsi)</li>
+                                    <li><em>Bada'i ash-Shana'i</em> (Imam Al-Kasani)</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maliki</strong></td>
+                            <td>Imam wajib segera berdiri kembali ketika mendengar tasbih makmum jika yakin makmum benar. Imam melakukan sujud sahwi <strong>setelah salam</strong> (<em>ba'di</em>) karena adanya penambahan duduk yang bukan pada tempatnya.</td>
+                            <td>
+                                <ul class="kitab-list">
+                                    <li><em>Al-Mudawwanah Al-Kubra</em> (Imam Malik / Sahnun)</li>
+                                    <li><em>Mawahib Al-Jalil</em> (Imam Al-Hatthab)</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Syafi'i</strong></td>
+                            <td>Makmum dilarang mengikuti imam yang duduk di tempat berdiri; makmum bertasbih dengan niat dzikir semata (atau dzikir + pemberitahuan) agar shalat tidak batal. Imam bangkit ke rakaat ke-4 dan disunnahkan sujud sahwi <strong>sebelum salam</strong> (<em>qabli</em>).</td>
+                            <td>
+                                <ul class="kitab-list">
+                                    <li><em>Al-Umm</em> (Imam Asy-Syafi'i)</li>
+                                    <li><em>Al-Majmu' Syarh Al-Muhadzdzab</em> (Imam An-Nawawi)</li>
+                                    <li><em>Fathul Qarib</em> (Ibnu Qasim Al-Ghazi)</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hambali</strong></td>
+                            <td>Haram bagi makmum mengikuti imam dalam tambahan duduk yang keliru; wajib mengingatkan dengan tasbih. Imam segera bangkit dan melakukan sujud sahwi <strong>sebelum salam</strong> (dan boleh setelah salam).</td>
+                            <td>
+                                <ul class="kitab-list">
+                                    <li><em>Al-Mughni</em> (Imam Ibnu Qudamah)</li>
+                                    <li><em>Kasyaf Al-Qina'</em> (Imam Al-Buhuti)</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>5. Pandangan Kibar Ulama dan Pakar Fiqih Kontemporer</h3>
+            <ul>
+                <li>
+                    <strong>Syaikh Abdul Aziz bin Baz <em>rahimahullah</em></strong> (Mantan Mufti Agung Arab Saudi)<br>
+                    Dalam kitab <strong><em>Majmu' Fatawa wa Maqalat Mutanawwi'ah</em> (Jilid 11)</strong>, beliau menjelaskan bahwa apabila imam lupa duduk tasyahud akhir pada rakaat ke-3 lalu jamaah mengucapkan <em>Subhanallah</em>, imam wajib langsung bangkit tanpa berlama-lama duduk. Jika sudah tasyahud akhir di rakaat ke-4, imam melakukan sujud sahwi sebelum salam. Jika imam lupa tidak sujud sahwi, shalatnya tetap sah karena sujud sahwi dalam kondisi ini hukumnya sunnah muakkad menurut jumhur.
+                </li>
+                <li>
+                    <strong>Syaikh Muhammad bin Shalih Al-Utsaimin <em>rahimahullah</em></strong><br>
+                    Dalam kitab <strong><em>Asy-Syarh Al-Mumti' 'ala Zad Al-Mustaqni'</em> (Jilid 3)</strong>, beliau menegaskan bahwa makmum yang mengucapkan <em>Subhanallah</em> hendaknya meniatkan dzikir sekaligus mengingatkan imam. Jika dua orang makmum yang adil/terpercaya telah bertasbih, imam wajib merujuk pada peringatan mereka meskipun imam awalnya ragu, lalu menyempurnakan rakaat ke-4 dan menutupnya dengan sujud sahwi.
+                </li>
+                <li>
+                    <strong>Prof. Dr. Wahbah Az-Zuhaili <em>rahimahullah</em></strong><br>
+                    Dalam ensiklopedia <strong><em>Al-Fiqh Al-Islami wa Adillatuhu</em> (Jilid 2)</strong>, beliau merangkum bahwa perbedaan pendapat antara <em>qabli</em> (sebelum salam) dan <em>ba'di</em> (setelah salam) bersifat keluasan (<em>tanawwu'</em>). Keduanya sah dilakukan, meskipun dalam Mazhab Syafi'i (yang umum diamalkan di Indonesia) sujud sahwi diletakkan <strong>sebelum salam</strong>.
+                </li>
+            </ul>
+            <div class="important-note">
+                <h3>Catatan Tambahan Penting (Niat Tasbih dalam Mazhab Syafi'i)</h3>
+                <p style="margin-bottom: 0;">Menurut kitab <em>Fathul Qarib</em> dan <em>I'anatuth Thalibin</em>, ketika makmum laki-laki mengucapkan <em>"Subhanallah"</em>, ia harus <strong>meniatkan dzikir</strong> atau <strong>dzikir disertai niat memberi tahu</strong>. Jika makmum mengucapkan <em>"Subhanallah"</em> murni hanya berniat memberi tahu manusia tanpa ada niat dzikir kepada Allah sama sekali, maka shalat makmum tersebut bisa batal menurut Mazhab Syafi'i karena dianggap berbicara kepada manusia di dalam shalat.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 KUA Kecamatan Semparuk - Kementerian Agama Kabupaten Sambas.<br>Disusun sebagai bahan edukasi dan bimbingan keagamaan masyarakat.</p>
+    </footer>
+
+</body>
+</html>
