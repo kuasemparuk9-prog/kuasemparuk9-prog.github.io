@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hukum Merayakan Tahun Baru Menurut Dalil dan Ulama Salaf - KUA Kecamatan Semparuk</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #0b5d3b;
+            --dark-green: #074229;
+            --light-green: #e8f5ee;
+            --accent-gold: #c59b27;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --bg-body: #f8fafc;
+            --white: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.75;
+            font-size: 16px;
+        }
+
+        /* Header Hijau */
+        .top-header {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: var(--white);
+            padding: 16px 24px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .brand-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: 0.3px;
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .btn-back:hover {
+            background-color: rgba(255, 255, 255, 0.28);
+        }
+
+        /* Container Utama */
+        .article-wrapper {
+            max-width: 900px;
+            margin: 32px auto 60px;
+            background-color: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            padding: 40px 48px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Judul Besar di Tengah */
+        .article-hero {
+            text-align: center;
+            padding-bottom: 32px;
+            margin-bottom: 36px;
+            border-bottom: 2px solid var(--light-green);
+        }
+
+        .category-badge {
+            display: inline-block;
+            background-color: var(--light-green);
+            color: var(--primary-green);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .article-title {
+            font-size: 2.1rem;
+            font-weight: 800;
+            color: var(--primary-green);
+            line-height: 1.3;
+            margin-bottom: 14px;
+        }
+
+        .article-meta {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        /* Tipografi Konten */
+        .section-heading {
+            background-color: var(--light-green);
+            color: var(--primary-green);
+            padding: 12px 20px;
+            border-left: 5px solid var(--primary-green);
+            border-radius: 0 8px 8px 0;
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin: 40px 0 24px;
+        }
+
+        .sub-item {
+            margin-bottom: 28px;
+        }
+
+        .sub-title {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        /* Kotak Dalil Arab */
+        .dalil-box {
+            background-color: #fbfdfc;
+            border: 1px solid #d1e7dd;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 14px 0 18px;
+        }
+
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            font-size: 1.65rem;
+            line-height: 2.2;
+            text-align: right;
+            direction: rtl;
+            color: #0f172a;
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+
+        .translation-text {
+            font-style: italic;
+            color: #334155;
+            font-size: 0.98rem;
+            border-top: 1px dashed #cbd5e1;
+            padding-top: 12px;
+            margin-bottom: 0;
+            text-align: left;
+        }
+
+        .source-tag {
+            display: block;
+            font-style: normal;
+            font-weight: 600;
+            color: var(--primary-green);
+            margin-top: 6px;
+            font-size: 0.9rem;
+        }
+
+        .note-box {
+            background-color: #fffbeb;
+            border-left: 4px solid var(--accent-gold);
+            padding: 12px 16px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            color: #78350f;
+            margin-top: 10px;
+        }
+
+        /* Kotak Quote Ulama */
+        .quote-card {
+            background-color: #f8fafc;
+            border-left: 4px solid var(--primary-green);
+            padding: 16px 20px;
+            border-radius: 0 10px 10px 0;
+            margin: 12px 0 16px;
+        }
+
+        .quote-card p {
+            margin-bottom: 6px;
+        }
+
+        /* Penutup */
+        .khatimah-box {
+            background: linear-gradient(to bottom right, var(--light-green), #f0fdf4);
+            border: 1px solid #bbf7d0;
+            border-radius: 12px;
+            padding: 24px 28px;
+            margin-top: 40px;
+        }
+
+        .khatimah-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        .article-footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 40px;
+        }
+
+        /* Responsif Mobile */
+        @media (max-width: 768px) {
+            .article-wrapper {
+                margin: 16px 12px 40px;
+                padding: 24px 20px;
+            }
+
+            .article-title {
+                font-size: 1.6rem;
+            }
+
+            .section-heading {
+                font-size: 1.2rem;
+            }
+
+            .arabic-text {
+                font-size: 1.45rem;
+                line-height: 2.1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Hijau -->
+    <header class="top-header">
+        <div class="header-container">
+            <div class="brand-info">
+                <span>🕌 KUA Kecamatan Semparuk</span>
+            </div>
+            <a href="https://github.io" class="btn-back">
+                ← Kembali ke Beranda
+            </a>
+        </div>
+    </header>
+
+    <!-- Konten Artikel -->
+    <main class="article-wrapper">
+        
+        <!-- Judul Besar di Tengah -->
+        <div class="article-hero">
+            <span class="category-badge">Kajian Tematik Manhaj Salaf</span>
+            <h1 class="article-title">Hukum Merayakan Tahun Baru dalam Timbangan Dalil dan Pemahaman Salafush Shalih</h1>
+            <div class="article-meta">
+                Diterbitkan oleh Bidang Bimbingan Masyarakat Islam • KUA Kecamatan Semparuk
+            </div>
+        </div>
+
+        <!-- BAGIAN 1 -->
+        <section>
+            <h2 class="section-heading">Bagian 1: Landasan Dalil Al-Qur'an</h2>
+
+            <div class="sub-item">
+                <h3 class="sub-title">1. Kesempurnaan Islam dan Kecukupan Syariat</h3>
+                <p>Allah Ta'ala menegaskan bahwa syariat Islam telah sempurna sehingga tidak memerlukan tambahan perayaan atau syiar dari luar Islam:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًا
+                    </div>
+                    <p class="translation-text">
+                        "Pada hari ini telah Kusempurnakan untuk kamu agamamu, dan telah Ku-cukupkan kepadamu nikmat-Ku, dan telah Ku-ridhai Islam itu jadi agama bagimu."
+                        <span class="source-tag">(QS. Al-Ma'idah: 3)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">2. Larangan Mengikuti Langkah dan Tradisi di Luar Islam</h3>
+                <p>Allah memperingatkan orang-orang beriman agar menjaga jati diri dan tidak mengekor pada tradisi ahli kitab maupun kaum musyrikin:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        وَلَن تَرْضَىٰ عَنكَ ٱلْيَهُودُ وَلَا ٱلنَّصَٰرَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ ۗ وَلَئِنِ ٱتَّبَعْتَ أَهْوَآءَهُم بَعْدَ ٱلَّذِى جَآءَكَ مِنَ ٱلْعِلْمِ ۙ مَا لَكَ مِنَ ٱللَّهِ مِن وَلِىٍّ وَلَا نَصِيرٍ
+                    </div>
+                    <p class="translation-text">
+                        "Orang-orang Yahudi dan Nasrani tidak akan senang kepada kamu hingga kamu mengikuti agama (tradisi) mereka. Katakanlah: 'Sesungguhnya petunjuk Allah itulah petunjuk (yang benar).' Dan sesungguhnya jika kamu mengikuti kemauan mereka setelah pengetahuan datang kepadamu, maka Allah tidak lagi menjadi pelindung dan penolong bagimu."
+                        <span class="source-tag">(QS. Al-Baqarah: 120)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">3. Sifat Hamba Allah (‘Ibadurrahman) yang Menjauhi Perayaan Batil (Az-Zur)</h3>
+                <p>Allah memuji hamba-hamba-Nya yang tidak menghadiri majelis kebatilan:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًا
+                    </div>
+                    <p class="translation-text">
+                        "Dan orang-orang yang tidak menyaksikan perbuatan zur (dusta/kebatilan), dan apabila mereka bertemu dengan (orang-orang) yang mengerjakan perbuatan-perbuatan yang tidak berfaedah, mereka lalui (saja) dengan menjaga kehormatan dirinya."
+                        <span class="source-tag">(QS. Al-Furqan: 72)</span>
+                    </p>
+                </div>
+                <div class="note-box">
+                    <strong>Catatan:</strong> Sebagaimana akan dijelaskan dalam atsar salaf di bawah, kata <em>"Az-Zur"</em> dalam ayat ini ditafsirkan sebagai hari-hari raya kaum musyrikin.
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">4. Larangan Pemborosan Harta (Tabdzir) dalam Pesta dan Kembang Api</h3>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        وَلَا تُبَذِّرْ تَبْذِيرًا ﴿٢٦﴾ إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَٰطِينِ ۖ وَكَانَ ٱلشَّيْطَٰنُ لِرَبِّهِۦ كَفُورًا
+                    </div>
+                    <p class="translation-text">
+                        "Dan janganlah kamu menghambur-hamburkan (hartamu) secara boros. Sesungguhnya pemboros-pemboros itu adalah saudara-saudara setan dan setan itu adalah sangat ingkar kepada Tuhannya."
+                        <span class="source-tag">(QS. Al-Isra: 26–27)</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- BAGIAN 2 -->
+        <section>
+            <h2 class="section-heading">Bagian 2: Dalil dari Hadits-Hadits Shahih</h2>
+
+            <div class="sub-item">
+                <h3 class="sub-title">1. Pembatasan Hari Raya Umat Islam</h3>
+                <p>Dari Anas bin Malik <em>radhiyallahu ‘anhu</em>, ia berkata: Ketika Rasulullah <em>shallallahu ‘alaihi wa sallam</em> datang ke Madinah, penduduknya memiliki dua hari di mana mereka bermain-main di dalamnya pada masa jahiliyah. Maka beliau bersabda:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        قَدِمْتُ عَلَيْكُمْ وَلَكُمْ يَوْمَانِ تَلْعَبُونَ فِيهِمَا فِي الْجَاهِلِيَّةِ، وَقَدْ أَبْدَلَكُمُ اللَّهُ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ النَّحْرِ، وَيَوْمَ الْفِطْرِ
+                    </div>
+                    <p class="translation-text">
+                        "Aku datang kepada kalian, sedangkan kalian memiliki dua hari yang kalian gunakan untuk bermain-main pada masa jahiliyah. Sungguh Allah telah menggantikan kedua hari tersebut untuk kalian dengan dua hari yang lebih baik darinya, yaitu hari raya Idul Adha dan hari raya Idul Fitri."
+                        <span class="source-tag">(HR. Abu Dawud no. 1134, An-Nasa'i no. 1556, Ahmad no. 12006. Dishahihkan oleh Syaikh Al-Albani)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">2. Ancaman Keras Bagi Pelaku Tasyabbuh (Menyerupai Kaum Kafir)</h3>
+                <p>Dari Ibnu Umar <em>radhiyallahu ‘anhuma</em>, Rasulullah <em>shallallahu ‘alaihi wa sallam</em> bersabda:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        مَنْ تَشَبَّهَ بِقَوْمٍ فَهُوَ مِنْهُمْ
+                    </div>
+                    <p class="translation-text">
+                        "Barang siapa yang menyerupai suatu kaum, maka ia termasuk bagian dari mereka."
+                        <span class="source-tag">(HR. Abu Dawud no. 4031, Ahmad no. 5114. Dihasankan oleh Ibnu Hajar dan dishahihkan oleh Syaikh Al-Albani)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">3. Nubuat Nabi Tentang Umat yang Mengekor Tradisi Sebelumnya</h3>
+                <p>Dari Abu Sa'id Al-Khudri <em>radhiyallahu ‘anhu</em>, Nabi <em>shallallahu ‘alaihi wa sallam</em> bersabda:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        لَتَتَّبِعُنَّ سَنَنَ مَنْ قَبْلَكُمْ شِبْرًا بِشِبْرٍ، وَذِرَاعًا بِذِرَاعٍ، حَتَّى لَوْ سَلَكُوا جُحْرَ ضَبٍّ لَسَلَكْتُمُوهُ. قُلْنَا: يَا رَسُولَ اللَّهِ، الْيَهُودَ وَالنَّصَارَى؟ قَالَ: فَمَنْ؟
+                    </div>
+                    <p class="translation-text">
+                        "Sungguh kalian benar-benar akan mengikuti jalan hidup orang-orang sebelum kalian, sejengkal demi sejengkal dan sehasta demi sehasta, sampai-sampai apabila mereka masuk ke dalam lubang biawak pun niscaya kalian akan mengikuti mereka." Kami bertanya, "Wahai Rasulullah, apakah mereka itu Yahudi dan Nasrani?" Beliau menjawab, "Siapa lagi (kalau bukan mereka)?"
+                        <span class="source-tag">(HR. Bukhari no. 3456 dan Muslim no. 2669)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">4. Larangan Meniup Terompet dan Membunyikan Lonceng (Syiar Non-Muslim)</h3>
+                <p>Ketika para sahabat bermusyawarah mencari cara memanggil kaum muslimin untuk shalat, diusulkan penggunaan terompet (<em>Al-Buq</em>) dan lonceng (<em>An-Naqus</em>), namun Nabi <em>shallallahu ‘alaihi wa sallam</em> menolaknya karena terompet adalah syiar kaum Yahudi dan lonceng adalah syiar kaum Nasrani, hingga disyariatkannya adzan <span class="source-tag" style="display:inline;">(HR. Bukhari no. 604 dan Muslim no. 377)</span>.</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">5. Larangan Mengada-adakan Perkara Baru dalam Agama (Seperti Ibadah Khusus Malam Tahun Baru)</h3>
+                <p>Dari Aisyah <em>radhiyallahu ‘anha</em>, Rasulullah <em>shallallahu ‘alaihi wa sallam</em> bersabda:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ فِيهِ فَهُوَ رَدٌّ
+                    </div>
+                    <p class="translation-text">
+                        "Barang siapa mengada-adakan dalam urusan (agama) kami ini sesuatu yang bukan bagian darinya, maka perkara itu tertolak."
+                        <span class="source-tag">(HR. Bukhari no. 2697 dan Muslim no. 1718)</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- BAGIAN 3 -->
+        <section>
+            <h2 class="section-heading">Bagian 3: Atsar Para Sahabat dan Tabi'in (Salafush Shalih)</h2>
+
+            <div class="sub-item">
+                <h3 class="sub-title">1. Atsar Umar bin Khattab radhiyallahu ‘anhu</h3>
+                <p>Beliau memberikan peringatan tegas agar kaum muslimin menjauhi perayaan orang-orang non-muslim karena kemurkaan Allah turun pada perayaan tersebut:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        اجْتَنِبُوا أَعْدَاءَ اللَّهِ فِي عِيدِهِمْ
+                    </div>
+                    <p class="translation-text">
+                        "Jauhilah musuh-musuh Allah pada hari raya mereka."
+                        <span class="source-tag">(Diriwayatkan oleh Al-Baihaqi dalam As-Sunan Al-Kubra no. 18862 dengan sanad yang shahih)</span>
+                    </p>
+                </div>
+                <div class="quote-card">
+                    <p>Dalam riwayat lain, Umar juga berpesan: <em>"Janganlah kalian mempelajari bahasa orang-orang Ajam (non-Arab yang identik dengan ritual mereka) dan janganlah kalian masuk menemui kaum musyrikin di gereja-gereja mereka pada hari raya mereka, karena sesungguhnya kemurkaan Allah turun kepada mereka."</em> <span class="source-tag" style="display:inline;">(HR. Al-Baihaqi no. 18861)</span></p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">2. Atsar Abdullah bin Amr bin Al-Ash radhiyallahu ‘anhuma</h3>
+                <p>Beliau menegaskan konsekuensi hukum bagi muslim yang ikut merayakan hari besar agama lain:</p>
+                <div class="dalil-box">
+                    <div class="arabic-text">
+                        مَنْ بَنَى بِبِلَادِ الْأَعَاجِمِ فَصَنَعَ نَيْرُوزَهُمْ وَمِهْرَجَانَهُمْ وَتَشَبَّهَ بِهِمْ حَتَّى يَمُوتَ وَهُوَ كَذَلِكَ، حُشِرَ مَعَهُمْ يَوْمَ الْقِيَامَةِ
+                    </div>
+                    <p class="translation-text">
+                        "Barang siapa yang tinggal di negeri orang-orang non-Arab lalu ia ikut merayakan Nairuz (tahun baru Persia) dan Mahrajan mereka, serta menyerupai mereka hingga ia mati dalam keadaan demikian, maka ia akan dikumpulkan bersama mereka pada hari kiamat."
+                        <span class="source-tag">(HR. Al-Baihaqi dalam As-Sunan Al-Kubra no. 18863, sanadnya shahih)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">3. Tafsir Sahabat dan Tabi'in Tentang Ayat Az-Zur (QS. Al-Furqan: 72)</h3>
+                <p>Dalam kitab <em>Tafsir Ibnu Katsir</em>, diriwayatkan dari Ibnu Abbas <em>radhiyallahu ‘anhuma</em>, Mujahid, Adh-Dhahhak, serta Ar-Rabi' bin Anas bahwa makna firman Allah <em>"Dan orang-orang yang tidak menyaksikan Az-Zur"</em> adalah: <strong>tidak menghadiri hari-hari raya kaum musyrikin</strong>.</p>
+            </div>
+        </section>
+
+        <!-- BAGIAN 4 -->
+        <section>
+            <h2 class="section-heading">Bagian 4: Pandangan Imam Madzhab yang Empat</h2>
+            <p>Para imam madzhab yang empat sepakat bahwa perayaan hari besar di luar Islam tidak boleh diikuti atau dibantu pelaksanaannya oleh umat Islam:</p>
+
+            <div class="sub-item">
+                <h3 class="sub-title">1. Madzhab Hanafi</h3>
+                <p>Imam Abu Hafsh Al-Kabir Al-Hanafi menyatakan bahwa apabila seseorang beribadah kepada Allah selama 50 tahun, kemudian tiba hari Nairuz (perayaan tahun baru bangsa Persia) lalu ia menghadiahkan sebutir telur kepada sebagian musyrikin dalam rangka mengagungkan hari tersebut, maka sungguh telah gugur amalannya dan ia terjerumus dalam kekufuran jika meyakini pengagungan tersebut. <span class="source-tag" style="display:inline;">(Dinukil dalam Al-Bahr Ar-Ra'iq karya Ibnu Nujaim, 8/555)</span>.</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">2. Madzhab Maliki</h3>
+                <p>Imam Ibnu Al-Hajj Al-Maliki dalam kitabnya <em>Al-Madkhal</em> (2/46–48) menjelaskan panjang lebar mengenai haramnya kaum muslimin menyerupai ahli kitab dan kaum musyrikin dalam perayaan-perayaan mereka, termasuk memberikan hadiah khusus, meliburkan pekerjaan, atau menyediakan hidangan khusus dalam rangka mengagungkan hari raya dan pergantian tahun mereka.</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">3. Madzhab Syafi'i</h3>
+                <p>Imam Al-Baihaqi Asy-Syafi'i secara khusus membuat bab dalam kitabnya <em>As-Sunan Al-Kubra</em> berjudul <em>"Bab Kemakruhan (Pengharaman) Masuk Menemui Ahli Dzimmah di Gereja Mereka dan Menyerupai Mereka pada Hari Nairuz dan Mahrajan Mereka"</em>. Imam Adz-Dzahabi Asy-Syafi'i dalam risalahnya <em>Tasyabbuh Al-Khasis bi Ahl Al-Khamis</em> juga menegaskan bahwa ikut merayakan perayaan tahun baru maupun hari besar agama lain adalah bentuk tasyabbuh yang tercela dan diharamkan.</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">4. Madzhab Hanbali</h3>
+                <p>Imam Ahmad bin Hanbal <em>rahimahullah</em> mengharamkan kaum muslimin menghadiri hari raya kaum Yahudi dan Nasrani dengan berdalil pada QS. Al-Furqan ayat 72 dan atsar Umar bin Khattab. Murid beliau, Imam Ibnu Qudamah dalam <em>Al-Mughni</em> (9/245), menegaskan keharaman menyaksikan dan berpartisipasi dalam perayaan-perayaan non-muslim.</p>
+            </div>
+        </section>
+        <!-- BAGIAN 5 -->
+        <section>
+            <h2 class="section-heading">Bagian 5: Penjelasan Kibar Ulama (Ulama Besar Ahlussunnah)</h2>
+
+            <div class="sub-item">
+                <h3 class="sub-title">1. Syaikhul Islam Ibnu Taimiyah rahimahullah</h3>
+                <p>Dalam kitab fenomenalnya, <em>Iqtidha' Ash-Shirath Al-Mustaqim li Mukhalafati Ashhab Al-Jahim</em> (1/470), beliau merumuskan kaidah besar:</p>
+                <div class="quote-card">
+                    <p>"Hari raya (perayaan) adalah bagian dari syariat, manhaj, dan manasik yang telah Allah firmankan: 'Bagi tiap-tiap umat telah Kami tetapkan syariat tertentu yang mereka lakukan' (QS. Al-Hajj: 67). Maka tidak ada perbedaan antara ikut serta dalam perayaan mereka dengan ikut serta dalam seluruh cabang syariat mereka. Karena menyetujui seluruh perayaan berarti menyetujui kekufuran, dan menyetujui sebagian cabangnya berarti menyetujui sebagian cabang kekufuran."</p>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">2. Imam Ibnul Qayyim Al-Jauziyah rahimahullah</h3>
+                <p>Dalam kitab <em>Ahkam Ahl Adz-Dzimmah</em> (1/441), beliau menegaskan haramnya memberikan ucapan selamat (tahniah) atas syiar-syiar dan perayaan khusus non-muslim, dan menyatakan bahwa hal tersebut disepakati keharamannya oleh para ulama (<em>ittifaq</em>).</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">3. Syaikh Abdul Aziz bin Baz rahimahullah</h3>
+                <p>Ketika ditanya mengenai hukum merayakan tahun baru Masehi (dan juga perayaan tahun baru Hijriah yang diada-adakan), beliau menjawab:</p>
+                <div class="quote-card">
+                    <p>"Tidak boleh bagi seorang muslim maupun muslimah untuk ikut serta bersama orang-orang Nasrani, Yahudi, atau orang-orang kafir lainnya dalam perayaan-perayaan mereka. Wajib bagi setiap muslim untuk meninggalkannya, karena barang siapa menyerupai suatu kaum maka ia termasuk bagian dari mereka. Rasulullah shallallahu ‘alaihi wa sallam telah memperingatkan kita dari menyerupai mereka dan berakhlak dengan akhlak mereka."</p>
+                    <span class="source-tag">(Majmu' Fatawa Ibn Baz, 6/405)</span>
+                </div>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">4. Syaikh Muhammad bin Shalih Al-Utsaimin rahimahullah</h3>
+                <p>Dalam <em>Majmu' Fatawa wa Rasa'il</em> (3/44), beliau menjelaskan bahwa memberikan ucapan selamat tahun baru Masehi atau ikut merayakannya adalah terlarang, karena mengandung unsur pengakuan terhadap syiar di luar Islam. Beliau juga mengingatkan bahwa apabila seseorang mengucapkan selamat kepada kita, kita tidak perlu membalasnya karena itu bukan hari raya umat Islam; dan kalaupun terpaksa menjawab secara umum, cukup dengan doa yang bersifat umum tanpa mengaitkannya dengan perayaan tahun baru.</p>
+            </div>
+
+            <div class="sub-item">
+                <h3 class="sub-title">5. Fatwa Al-Lajnah Ad-Da'imah (Komite Tetap Riset Ilmiah dan Fatwa Arab Saudi)</h3>
+                <p>Dalam fatwa no. 20795 ditegaskan:</p>
+                <div class="quote-card">
+                    <p>"Tidak boleh bagi seorang muslim untuk turut serta bersama orang-orang kafir dalam perayaan-perayaan mereka, tidak boleh menampakkan kegembiraan dan suka cita pada hari tersebut, serta tidak boleh meliburkan aktivitas bekerja baik dalam urusan agama maupun dunia. Karena hal tersebut merupakan bentuk penyerupaan (tasyabbuh) terhadap musuh-musuh Allah yang terlarang, serta bentuk tolong-menolong dalam dosa dan permusuhan."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KHATIMAH -->
+        <section class="khatimah-box">
+            <h2 class="khatimah-title">Khatimah (Penutup)</h2>
+            <p>Demikianlah rangkaian dalil dari Al-Qur'an, hadits-hadits yang shahih, atsar para sahabat, hingga ijma' serta penjelasan para imam madzhab dan kibar ulama mengenai sikap tegas seorang muslim dalam menghadapi perayaan tahun baru.</p>
+            <p style="margin-bottom: 0;">Tugas seorang mukmin bukanlah mengikuti arus keramaian manusia, melainkan berpegang teguh pada kebenaran meskipun terasa asing di tengah masyarakat. Semoga Allah Ta'ala menganugerahkan keistiqamahan kepada kita dan keluarga di atas sunnah Rasulullah <em>shallallahu ‘alaihi wa sallam</em>. <em>Wallahu a'lam bish-shawab.</em></p>
+        </section>
+
+        <footer class="article-footer">
+            &copy; 2026 Kantor Urusan Agama (KUA) Kecamatan Semparuk • Kabupaten Sambas
+        </footer>
+
+    </main>
+
+</body>
+</html>
