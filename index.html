@@ -1868,43 +1868,59 @@ nav {
     flex-shrink: 0 !important;
 }
 
-/* Memaksa pembungkus menu utama & seluruh item sejajar 1 baris penuh */
+/* 1. Paksa semua wadah di dalam header & nav memakai Flexbox rata tengah */
 header nav,
-nav {
+nav,
+header nav ul,
+nav ul,
+.nav-links,
+.navbar-nav,
+.menu-utama {
     display: flex !important;
+    flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
-    justify-content: flex-end !important;
-    gap: 8px !important;
-    width: auto !important;
-    max-width: none !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
 }
 
+/* 2. Paksa semua pembungkus item (li atau div dropdown) sejajar vertikal */
+header nav li,
+nav li,
 header .nav-dropdown,
 .nav-dropdown {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
+    height: 40px !important;
     margin: 0 !important;
     padding: 0 !important;
-    height: 36px !important;
-    flex-shrink: 0 !important;
+    position: relative !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    transform: none !important;
 }
 
-header nav > a,
-nav > a,
+/* 3. Samakan tinggi, garis tengah, dan posisi semua teks menu (termasuk dropdown) */
+header nav a,
+nav a,
 header .nav-dropdown > a,
 .nav-dropdown > a {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    height: 36px !important;
+    height: 40px !important;
     line-height: 1 !important;
     margin: 0 !important;
-    padding: 0 6px !important;
+    padding: 0 8px !important;
     font-size: 13px !important;
     white-space: nowrap !important;
-    flex-shrink: 0 !important;
+    vertical-align: middle !important;
+    position: static !important;
+    top: 0 !important;
+    transform: none !important;
     box-sizing: border-box !important;
 }
  
