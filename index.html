@@ -1867,32 +1867,35 @@ nav {
     flex-shrink: 0 !important;
 }
 
-header nav ul,
-nav ul {
+/* Memaksa pembungkus menu utama & seluruh item sejajar 1 baris penuh */
+header nav,
+nav {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
     justify-content: flex-end !important;
-    gap: 6px !important;
-    margin: 0 !important;
-    padding: 0 !important;
+    gap: 8px !important;
+    width: auto !important;
+    max-width: none !important;
 }
 
-header nav ul li,
 header .nav-dropdown,
-nav ul li,
 .nav-dropdown {
+    display: inline-flex !important;
+    align-items: center !important;
     margin: 0 !important;
     flex-shrink: 0 !important;
 }
 
-header nav ul li a,
+header nav > a,
+nav > a,
 header .nav-dropdown > a,
-nav ul li a,
 .nav-dropdown > a {
+    display: inline-block !important;
     padding: 8px 6px !important;
-    font-size: 13.5px !important;
+    font-size: 13px !important;
     white-space: nowrap !important;
+    flex-shrink: 0 !important;
 }
  
 </style>
