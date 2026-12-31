@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8. Kajian Kebangsaan - Wawasan Syariat KUA Kecamatan Semparuk</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --green-dark: #064e3b;
+      --green-primary: #0f5132;
+      --green-badge: #14532d;
+      --gold-accent: #fbbf24;
+      --bg-light: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .category-header {
+      background: linear-gradient(135deg, #064e3b 0%, #0f5132 100%);
+      color: #ffffff;
+      padding: 40px 20px 48px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      font-size: 0.85rem;
+      color: #a7f3d0;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .breadcrumb a {
+      color: var(--gold-accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .category-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .category-subtitle {
+      font-size: 0.95rem;
+      color: #d1fae5;
+      max-width: 750px;
+    }
+
+    .cards-section {
+      padding: 40px 20px 60px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 24px;
+    }
+
+    .article-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .article-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(6, 78, 59, 0.08);
+    }
+
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: var(--green-badge);
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .card-icon-box {
+      background-color: #f8fafc;
+      border: 1px solid #f1f5f9;
+      border-radius: 10px;
+      height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      color: var(--green-primary);
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .card-excerpt {
+      font-size: 0.875rem;
+      color: #475569;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+      margin-bottom: 14px;
+    }
+
+    .btn-read {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: var(--green-primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-read:hover {
+      background-color: var(--green-dark);
+    }
+
+    .back-wrapper {
+      text-align: center;
+      margin-top: 44px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #ffffff;
+      color: var(--green-primary);
+      border: 1.5px solid #cbd5e1;
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-back:hover {
+      border-color: var(--green-primary);
+      background-color: #f0fdf4;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="category-header">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>›</span>
+        <span>Wawasan Syariat</span>
+        <span>›</span>
+        <span>Kajian Kebangsaan</span>
+      </nav>
+      <h1 class="category-title">8. Kajian Kebangsaan & Moderasi Beragama</h1>
+      <p class="category-subtitle">
+        Kumpulan Kajian Keislaman, Persatuan Umat, dan Wawasan Kebangsaan KUA Kecamatan Semparuk
+      </p>
+    </div>
+  </header>
+
+  <main class="cards-section">
+    <div class="container">
+      <div class="cards-grid">
+
+        <!-- Kartu 1 -->
+        <article class="article-card">
+          <div>
+            <span class="card-badge">MUHASABAH & KEBANGSAAN</span>
+            <div class="card-icon-box">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h2 class="card-title">1. Kajian Pergantian Tahun Baru: Muhasabah Diri dan Komitmen Merawat Negeri</h2>
+            <p class="card-excerpt">
+              Refleksi syariat dalam memaknai pergantian waktu, mengevaluasi amal ibadah, serta memperkuat kontribusi positif bagi masyarakat dan bangsa.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">KUA Semparuk • 31 Des 2026</div>
+            <a href="kajian-tahun-baru.html" class="btn-read">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+        <!-- Kartu 2 -->
+        <article class="article-card">
+          <div>
+            <span class="card-badge">UKHUWAH & PERSATUAN</span>
+            <div class="card-icon-box">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h2 class="card-title">2. Bersama Satukan Bangsa: Merajut Ukhuwah Islamiyah dan Wathaniyah</h2>
+            <p class="card-excerpt">
+              Pandangan Islam mengenai pentingnya menjaga persatuan, toleransi antarwarga, dan harmoni sosial dalam bingkai Negara Kesatuan Republik Indonesia.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">KUA Semparuk • 31 Des 2026</div>
+            <a href="kajian-bersama-satukan-bangsa.html" class="btn-read">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="back-wrapper">
+        <a href="index.html" class="btn-back">← Kembali ke Beranda KUA Semparuk</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
