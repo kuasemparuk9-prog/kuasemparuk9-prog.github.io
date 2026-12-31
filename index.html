@@ -1882,9 +1882,12 @@ nav {
 
 header .nav-dropdown,
 .nav-dropdown {
-    display: inline-flex !important;
+    display: flex !important;
     align-items: center !important;
+    justify-content: center !important;
     margin: 0 !important;
+    padding: 0 !important;
+    height: 36px !important;
     flex-shrink: 0 !important;
 }
 
@@ -1892,11 +1895,17 @@ header nav > a,
 nav > a,
 header .nav-dropdown > a,
 .nav-dropdown > a {
-    display: inline-block !important;
-    padding: 8px 6px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 36px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    padding: 0 6px !important;
     font-size: 13px !important;
     white-space: nowrap !important;
     flex-shrink: 0 !important;
+    box-sizing: border-box !important;
 }
  
 </style>
