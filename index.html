@@ -4491,30 +4491,31 @@ header .nav-dropdown > a,
    JARAK & PERATAAN 2 KOTAK TENGAH (#kabar-utama)
    ========================================================= */
 
-/* 1. Beri jarak antara slider utama & kotak hijau Tema HAB */
-.col-center-slider {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 14px !important; /* Celah antara gambar slider & kotak hijau HAB */
-    width: 100% !important;
-}
-
+/* 1. Beri jarak tegas pada kotak hijau Tema HAB (apapun pembungkus di atasnya) */
 .col-center-slider .kua-slider-box {
-    margin-bottom: 0 !important;
+    margin-bottom: 14px !important; /* Celah pemisah antara slider & kotak hijau HAB */
     border-radius: 14px !important;
 }
 
+/* Tambahan pengaman jika pembungkus dalamnya berbentuk div */
+.col-center-slider > div > :last-child,
 .col-center-slider > :last-child {
-    margin-top: 0 !important;
+    margin-top: 14px !important;
     border-radius: 12px !important;
 }
 
-/* 2. Paksa container 2 kotak bawah (Dokumentasi & Berita) agar sejajar lurus dengan kotak tengah atas */
+/* 2. Beri sedikit ruang napas agar tidak terlalu ngepres dengan kotak bawah */
+#kabar-utama {
+    padding-bottom: 24px !important;
+    margin-bottom: 12px !important;
+}
+
+/* 3. Jaga lebar container 2 kotak bawah tetap lurus sejajar dengan kotak tengah atas */
 #kabar-utama + section > div,
 #kabar-utama + div > div,
 .kua-bottom-grid,
 .main-content-grid {
-    max-width: 1180px !important; /* Lebar persis sama dengan kolom tengah atas */
+    max-width: 1180px !important;
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
@@ -4522,6 +4523,7 @@ header .nav-dropdown > a,
     padding-right: 0 !important;
     box-sizing: border-box !important;
 }
+
 
 /* Menyesuaikan tinggi slider tengah agar proporsional & tidak terlalu tinggi */
 .col-center-slider .kua-slider-box {
