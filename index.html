@@ -2486,6 +2486,58 @@ header .nav-dropdown > a,
           .kua-news-info a:hover {
             color: #fde047;
           }
+          /* === MEMBUAT KOTAK 1 (DOKUMENTASI) & KOTAK 2 (BERITA) LEBIH HIDUP & CERAH === */
+.kua-split-layout > div,
+.kua-split-layout > aside {
+  background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%) !important;
+  border: 1px solid #bbf7d0 !important;
+  border-top: 4px solid #047857 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 18px rgba(6, 95, 70, 0.08) !important;
+}
+
+/* Memperjelas judul, subjudul & teks di dalam Kotak 1 & 2 */
+.kua-split-layout h3,
+.kua-split-layout h4 {
+  color: #064e3b !important;
+}
+
+.kua-split-layout span,
+.kua-split-layout p,
+.kua-split-layout small {
+  color: #334155 !important;
+}
+
+/* Membuat setiap baris daftar berita di Kotak 2 tampak bersih seperti kartu */
+.kua-news-list-thumbs li {
+  background: #ffffff !important;
+  border: 1px solid #dcfce7 !important;
+  border-radius: 10px !important;
+  padding: 10px 12px !important;
+  margin-bottom: 10px !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+
+.kua-news-list-thumbs li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(6, 95, 70, 0.1) !important;
+  border-color: #34d399 !important;
+}
+
+/* Mengubah label kategori kuning pudar menjadi hijau zamrud tegas */
+.kua-news-info .kua-news-meta {
+  color: #047857 !important;
+}
+
+/* Mengubah judul berita putih menjadi hitam pekat agar tajam terbaca */
+.kua-news-info a {
+  color: #0f172a !important;
+}
+
+.kua-news-info a:hover {
+  color: #047857 !important;
+}
+
         </style>
 
         <div class="kua-news-minimal-header">
