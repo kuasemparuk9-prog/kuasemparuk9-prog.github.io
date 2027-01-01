@@ -4416,42 +4416,49 @@ header .nav-dropdown > a,
   .badge-wajib { background: #fee2e2; color: #991b1b; }
   .badge-kondisi { background: #fef3c7; color: #92400e; }
   .badge-meterai { background: #e0e7ff; color: #1e40af; }
-  /* === PENYELARASAN PRESISI GRID ATAS & BAWAH === */
-#kabar-utama {
-  padding-bottom: 35px !important; /* Memberi jarak aman ke kotak Dokumentasi & Berita di bawah */
-  margin-bottom: 10px !important;
+/* === PERBAIKAN PRESISI LAYOUT & CELAH WIDGET === */
+section#kabar-utama {
+  padding-bottom: 40px !important; /* Memberi jarak bawah agar tidak menempel kotak berita */
+  margin-bottom: 16px !important;
 }
 
-#kabar-utama .container-3col {
+section#kabar-utama > .container-3col {
   display: grid !important;
-  /* Kolom kiri 250px, Tengah mengikuti lebar konten bawah (maks 960px), Kanan 250px */
-  grid-template-columns: 250px minmax(0, 960px) 250px !important;
-  justify-content: center !important; /* Memusatkan seluruh blok dengan celah kiri-kanan seimbang */
-  gap: 24px !important; /* Memberi celah tegas antara widget dan kotak tengah */
-  max-width: 1520px !important;
+  /* Kolom kiri 250px, Tengah 900px (sejajar berita bawah), Kanan 250px */
+  grid-template-columns: 250px minmax(0, 900px) 250px !important;
+  justify-content: center !important;
+  gap: 24px !important; /* Celah kiri & kanan agar widget tidak menempel ke kotak berita */
+  max-width: 1480px !important;
   width: 96% !important;
-  margin: 0 auto !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 32px !important; /* Jarak tegas ke baris Sorotan Layanan & Kabar Terkini */
   align-items: stretch !important;
 }
 
-/* Memastikan Widget Hijriyah & Hadits rapi dan tidak melebar keluar */
-.kua-side-widget,
-.col-left-hijriyah {
-  max-width: 100% !important;
+/* Memastikan kolom tengah & banner HAB selebar 100% dari 900px */
+section#kabar-utama .col-center-slider {
   width: 100% !important;
-  height: 100% !important;
-  box-sizing: border-box !important;
+  max-width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
 }
 
-/* Responsif untuk layar laptop kecil / HP */
+/* Memastikan Widget Hijriyah & Hadits rapi */
+section#kabar-utama .kua-side-widget {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 100% !important;
+}
+
 @media (max-width: 1100px) {
-  #kabar-utama .container-3col {
+  section#kabar-utama > .container-3col {
     grid-template-columns: 1fr !important;
+  }
+}
 
 </style>
-    }
-}
-
 
 <div id="modal-aiw" onclick="tutupModalAIW(event)" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.7); z-index: 99999; align-items: center; justify-content: center; padding: 16px;">
   <div style="background: #fff; width: 100%; max-width: 780px; max-height: 88vh; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); display: flex; flex-direction: column; overflow: hidden; font-family: inherit;">
