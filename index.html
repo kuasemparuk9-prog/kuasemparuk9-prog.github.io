@@ -4417,6 +4417,42 @@ header .nav-dropdown > a,
   .badge-kondisi { background: #fef3c7; color: #92400e; }
   .badge-meterai { background: #e0e7ff; color: #1e40af; }
 </style>
+      /* === PENYELARASAN LEBAR KOLOM TENGAH DENGAN KONTEN BAWAH & JARAK BAWAH === */
+#kabar-utama {
+    padding-bottom: 32px !important;
+    margin-bottom: 10px !important;
+}
+
+#kabar-utama .container-3col {
+    max-width: 1680px !important;
+    width: 96% !important;
+    grid-template-columns: 1fr minmax(auto, 1140px) 1fr !important;
+    gap: 20px !important;
+}
+
+.kua-side-widget {
+    max-width: 260px;
+    width: 100%;
+}
+
+.col-left-hijriyah {
+    justify-self: end;
+}
+
+.col-right-hadits {
+    justify-self: start;
+}
+
+@media (max-width: 1100px) {
+    #kabar-utama .container-3col {
+        grid-template-columns: 1fr !important;
+        max-width: 900px !important;
+    }
+    .kua-side-widget {
+        max-width: 100% !important;
+    }
+}
+
 
 <div id="modal-aiw" onclick="tutupModalAIW(event)" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.7); z-index: 99999; align-items: center; justify-content: center; padding: 16px;">
   <div style="background: #fff; width: 100%; max-width: 780px; max-height: 88vh; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); display: flex; flex-direction: column; overflow: hidden; font-family: inherit;">
