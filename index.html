@@ -4416,6 +4416,40 @@ header .nav-dropdown > a,
   .badge-wajib { background: #fee2e2; color: #991b1b; }
   .badge-kondisi { background: #fef3c7; color: #92400e; }
   .badge-meterai { background: #e0e7ff; color: #1e40af; }
+  /* === PENYELARASAN PRESISI GRID ATAS & BAWAH === */
+#kabar-utama {
+  padding-bottom: 35px !important; /* Memberi jarak aman ke kotak Dokumentasi & Berita di bawah */
+  margin-bottom: 10px !important;
+}
+
+#kabar-utama .container-3col {
+  display: grid !important;
+  /* Kolom kiri 250px, Tengah mengikuti lebar konten bawah (maks 960px), Kanan 250px */
+  grid-template-columns: 250px minmax(0, 960px) 250px !important;
+  justify-content: center !important; /* Memusatkan seluruh blok dengan celah kiri-kanan seimbang */
+  gap: 24px !important; /* Memberi celah tegas antara widget dan kotak tengah */
+  max-width: 1520px !important;
+  width: 96% !important;
+  margin: 0 auto !important;
+  align-items: stretch !important;
+}
+
+/* Memastikan Widget Hijriyah & Hadits rapi dan tidak melebar keluar */
+.kua-side-widget,
+.col-left-hijriyah {
+  max-width: 100% !important;
+  width: 100% !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Responsif untuk layar laptop kecil / HP */
+@media (max-width: 1100px) {
+  #kabar-utama .container-3col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 </style>
     }
 }
