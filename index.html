@@ -2141,99 +2141,47 @@ header .nav-dropdown > a,
 
    <!-- BAGIAN SLIDER & KABAR TERKINI (MENGGANTIKAN POSISI LAYANAN UTAMA) -->
   <section id="kabar-utama" style="padding-top: 24px;">
-    <div class="container-3col">
-       
-                      <!-- KOLOM KIRI: WIDGET KALENDER HIJRIYAH -->
-        <aside class="kua-side-widget col-left-hijriyah">
-            <div class="kua-widget-head">
-                <h4>🌙 KALENDER HIJRIYAH</h4>
-                <span>Penanggalan Islam Hari Ini</span>
-            </div>
-            <div class="kua-widget-body">
-                <div class="hijri-box-highlight">
-                    <div id="hijri-date-display" class="hijri-main-date">23 Rajab 1448 H</div>
-                    <div id="masehi-date-display" class="hijri-masehi-sub">Jumat, 1 Januari 2027 M</div>
-                </div>
-                   <div class="hijri-agenda-box">
-                    <span class="hijri-agenda-title">Agenda &amp; Hari Besar Islam:</span>
-                    <ul class="hijri-agenda-list">
-                        <li><strong>Isra Mi'raj (27 Rajab):</strong> 5 Jan 2027</li>
-                        <li><strong>Awal Sya'ban 1448 H:</strong> 8 Feb 2027</li>
-                        <li><strong>Puasa Ayyamul Bidh:</strong> Tgl 13, 14, 15 Hijriyah</li>
-                    </ul>
-                </div>
-                <div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #e2e8f0; font-size: 0.74rem; color: #065f46; font-weight: 600;">
-                    📅 Kalender Hijriyah Kemenag RI
-                </div>
-        </aside>
-
-        <!-- KOLOM TENGAH: SLIDER BERITA UTAMA (KODE ASLI ANDA) -->
-        <div class="col-center-slider">
-            <!-- SLIDER 5 BERITA & KEGIATAN KUA SEMPARUK -->
-            <div id="kua-slider-utama" class="kua-slider-box">
-                <div class="kua-slider-overlay">
-                    <!-- Panah Kiri -->
-                    <button type="button" class="kua-slide-arrow kua-prev" onclick="geserSlide(-1)">&#10094;</button>
-
-                    <!-- Konten Berita -->
-                    <div class="kua-slider-content">
-                        <span id="slide-kategori" class="kua-banner-badge">✨ Keluarga Sakinah</span>
-                        <h3>
-                            <a id="slide-judul-link" href="javascript:void(0)" class="kua-slide-title">
-                                “Mewujudkan Keluarga Sakinah, Mawaddah, Warahmah”
-                            </a>
-                        </h3>
-                        <div id="slide-tanggal" class="kua-slide-date">KUA Kecamatan Semparuk</div>
-                        <p id="slide-ringkasan" class="kua-slide-desc">
-                            Melayani masyarakat Kecamatan Semparuk dengan sepenuh hati, transparan, dan berbasis layanan digital.
-                        </p>
-                    </div>
-
-                    <!-- Panah Kanan -->
-                    <button type="button" class="kua-slide-arrow kua-next" onclick="geserSlide(1)">&#10095;</button>
-                </div>
-
-                <!-- 5 Titik Indikator Bawah -->
-                <div id="kua-slide-dots" class="kua-slide-dots"></div>
-            </div>
-
-           <!-- PITA TEMA RESMI HAB KE-81 KEMENAG RI -->
-<!-- PITA TEMA RESMI HAB KE-81 KEMENAG RI -->
-<div style="margin-top: 12px; border-radius: 12px; background: linear-gradient(90deg, #065f46 0%, #047857 50%, #065f46 100%); color: #ffffff; padding: 12px 16px;">
-  <div style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #fde047; text-transform: uppercase; margin-bottom: 4px;">
-    🕊️ Tema Hari Amal Bakti (HAB) ke-81 Kementerian Agama RI Tahun 2027
-  </div>
-  <div style="font-size: 15px; font-weight: 600; line-height: 1.4;">
-    "Bersama dalam Harmoni, Berdampak untuk Negeri, Wujudkan Indonesia Maju"
-  </div>
-</div>
-
-        </div><!-- Penutup Kolom Tengah -->
-
-        <!-- KOLOM KANAN: MUTIARA HADITS KUTUBUS SITTAH -->
-        <aside class="kua-side-widget col-right-hadits">
-            <div class="kua-widget-head">
-                <h4>📖 MUTIARA HADITS</h4>
-                <span>Kutubus Sittah (6 Kitab Induk)</span>
-            </div>
-            <div class="kua-widget-body">
-                <div>
-                    <div id="hadits-arab-text" class="hadits-arab">خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي</div>
-                    <div id="hadits-arti-text" class="hadits-arti">"Sebaik-baik kalian adalah yang paling baik terhadap keluarganya, dan aku adalah yang paling baik di antara kalian terhadap keluargaku."</div>
-                </div>
-                <div>
-                    <span id="hadits-perawi-text" class="hadits-perawi">HR. Tirmidzi &amp; Ibnu Majah</span><br>
-                    <button type="button" class="btn-next-hadits" onclick="gantiHaditsKutubusSittah()">Hadits Berikutnya &rarr;</button>
-                </div>
-            </div>
-        </aside>
-
-    </div><!-- Penutup container-3col -->
-
-    <!-- PEMBUNGKUS BAGIAN BAWAH (KARTU SOROTAN & KABAR TERKINI) -->
     <div class="container">
 
-           <!-- KOLOM KANAN: KABAR TERKINI MINIMALIS (TANPA KOTAK) -->
+       
+         <!-- SLIDER 5 BERITA & KEGIATAN KUA SEMPARUK -->
+      <div id="kua-slider-utama" class="kua-slider-box">
+        <div class="kua-slider-overlay">
+          <!-- Panah Kiri -->
+          <button type="button" class="kua-slide-arrow kua-prev" onclick="geserSlide(-1)">&#10094;</button>
+
+          <!-- Konten Berita -->
+          <div class="kua-slider-content">
+            <span id="slide-kategori" class="kua-banner-badge">✨ Keluarga Sakinah</span>
+            <h3>
+              <a id="slide-judul-link" href="javascript:void(0)" class="kua-slide-title">
+                “Mewujudkan Keluarga Sakinah, Mawaddah, Warahmah”
+              </a>
+            </h3>
+            <div id="slide-tanggal" class="kua-slide-date">KUA Kecamatan Semparuk</div>
+            <p id="slide-ringkasan" class="kua-slide-desc">
+              Melayani masyarakat Kecamatan Semparuk dengan sepenuh hati, transparan, dan berbasis layanan digital.
+            </p>
+          </div>
+
+          <!-- Panah Kanan -->
+          <button type="button" class="kua-slide-arrow kua-next" onclick="geserSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- 5 Titik Indikator Bawah -->
+        <div id="kua-slide-dots" class="kua-slide-dots"></div>
+      </div>
+    <!-- PITA TEMA RESMI HAB KE-81 KEMENAG RI -->
+    <div style="margin: 12px 0 18px 0; background: linear-gradient(90deg, #065f46 0%, #047857 50%, #065f46 100%); color: #ffffff; padding: 12px 20px; border-radius: 10px; border-left: 5px solid #facc15; border-right: 5px solid #facc15; box-shadow: 0 4px 12px rgba(6, 95, 70, 0.15); text-align: center;">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #fde047; text-transform: uppercase; margin-bottom: 4px;">
+        🎉 Tema Hari Amal Bakti (HAB) ke-81 Kementerian Agama RI Tahun 2027
+      </div>
+      <div style="font-size: 15px; font-weight: 600; line-height: 1.4;">
+        “Bersama dalam Harmoni, Berdampak untuk Negeri, Wujudkan Indonesia Maju”
+      </div>
+    </div>
+
+      <!-- KOLOM KANAN: KABAR TERKINI MINIMALIS (TANPA KOTAK) -->
 
             <!-- PEMBUNGKUS 2 KOLOM DI BAWAH BANNER -->
       <div class="kua-bottom-grid">
@@ -3794,214 +3742,7 @@ header .nav-dropdown > a,
     .kua-slide-title { font-size: 1.35rem; }
     .kua-slider-overlay { padding: 24px 12px 44px 12px; }
   }
-/* === LAYOUT 3 KOLOM SLIDER UTAMA (LEGA & KONTRAS TINGGI) === */
-#kabar-utama {
-    padding-left: 12px !important;
-    padding-right: 12px !important;
-}
 
-#kabar-utama .container-3col {
-    max-width: 1520px;
-    width: 98%;
-    margin: 0 auto;
-    padding: 0;
-    display: grid;
-    grid-template-columns: 245px minmax(0, 1fr) 255px;
-    gap: 16px;
-    align-items: stretch;
-}
-
-.kua-side-widget {
-    background: #ffffff;
-    border-radius: 16px;
-    border: 1px solid #cbd5e1;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-}
-
-.kua-widget-head {
-    background: linear-gradient(135deg, #065f46, #047857) !important;
-    color: #ffffff !important;
-    padding: 12px 14px;
-    text-align: center;
-    border-bottom: 3px solid #eab308;
-}
-
-.kua-widget-head h4 {
-    margin: 0 !important;
-    font-size: 0.92rem !important;
-    font-weight: 700 !important;
-    color: #ffffff !important;
-    letter-spacing: 0.4px;
-}
-
-.kua-widget-head span {
-    font-size: 0.74rem !important;
-    color: #fde047 !important;
-    display: block;
-    margin-top: 2px;
-}
-
-.kua-widget-body {
-    padding: 16px 14px;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
-}
-
-/* Widget Hijriyah (Finishing) */
-.hijri-box-highlight {
-    background: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 100%);
-    border: 1px solid #6ee7b7;
-    border-radius: 12px;
-    padding: 18px 10px;
-    margin-bottom: 12px;
-}
-
-.hijri-main-date {
-    font-size: 1.55rem;
-    font-weight: 800;
-    color: #065f46;
-    margin: 0 0 6px 0;
-    line-height: 1.25;
-}
-
-.hijri-masehi-sub {
-    font-size: 0.85rem;
-    color: #334155;
-    font-weight: 600;
-}
-
-.hijri-agenda-box {
-    text-align: left;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
-    padding: 12px;
-    font-size: 0.82rem;
-}
-
-.hijri-agenda-title {
-    font-weight: 700;
-    color: #065f46;
-    margin-bottom: 8px;
-    display: block;
-    border-bottom: 1px dashed #cbd5e1;
-    padding-bottom: 4px;
-}
-
-.hijri-agenda-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    color: #334155;
-}
-
-.hijri-agenda-list li {
-    margin-bottom: 7px;
-    padding-left: 14px;
-    position: relative;
-    line-height: 1.45;
-}
-
-.hijri-agenda-list li:last-child {
-    margin-bottom: 0;
-}
-
-.hijri-agenda-list li::before {
-    content: "•";
-    color: #059669;
-    font-weight: bold;
-    position: absolute;
-    left: 0;
-}
-
-/* Widget Hadits Kutubus Sittah (Finishing) */
-.col-right-hadits .kua-widget-body {
-    justify-content: center;
-    gap: 14px;
-    padding: 20px 16px;
-}
-
-.hadits-arab {
-    font-family: 'Amiri', 'Traditional Arabic', serif;
-    font-size: 1.45rem;
-    line-height: 1.95;
-    direction: rtl;
-    color: #0f172a;
-    margin-bottom: 10px;
-    font-weight: 700;
-}
-
-.hadits-arti {
-    font-size: 0.86rem;
-    font-style: italic;
-    color: #334155;
-    line-height: 1.55;
-    margin-bottom: 4px;
-}
-
-.hadits-perawi {
-    display: inline-block;
-    background: #ecfdf5;
-    color: #065f46;
-    font-size: 0.76rem;
-    font-weight: 700;
-    padding: 4px 12px;
-    border-radius: 50px;
-    border: 1px solid #a7f3d0;
-    margin-bottom: 10px;
-}
-
-.btn-next-hadits {
-    background: linear-gradient(135deg, #065f46, #047857);
-    color: #ffffff;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    font-size: 0.82rem;
-    font-weight: 600;
-    cursor: pointer;
-    box-shadow: 0 2px 6px rgba(6, 95, 70, 0.25);
-    transition: transform 0.15s, background 0.2s;
-}
-
-.btn-next-hadits:hover {
-    background: #047857;
-    transform: translateY(-1px);
-}
-/* === PENYEJAJAR RATA BAWAH KOLOM TENGAH DENGAN KOTAK KIRI & KANAN === */
-.col-center-slider {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.col-center-slider .kua-slider-box {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.col-center-slider .kua-slider-overlay {
-    flex: 1;
-}
-
-/* Responsif untuk Tablet & HP */
-@media (max-width: 1100px) {
-    #kabar-utama .container-3col {
-        grid-template-columns: 1fr;
-        max-width: 900px;
-    }
-    .col-center-slider { order: 1; }
-    .col-left-hijriyah { order: 2; }
-    .col-right-hadits { order: 3; }
-}
-  
 </style>
 
 <script>
@@ -4405,7 +4146,6 @@ header .nav-dropdown > a,
     <span>Hubungi KUA Semparuk</span>
   </button>
 </div>
-      
 <!-- POP-UP PERSYARATAN AIW -->
 <style>
   .aiw-tab-bar { display: flex; gap: 8px; padding: 12px 24px; background: #f0fdf4; border-bottom: 1px solid #dcfce7; overflow-x: auto; }
@@ -4421,152 +4161,6 @@ header .nav-dropdown > a,
   .badge-wajib { background: #fee2e2; color: #991b1b; }
   .badge-kondisi { background: #fef3c7; color: #92400e; }
   .badge-meterai { background: #e0e7ff; color: #1e40af; }
-  
-/* === FINAL TUNING: PRESISI SEPERTI ILUSTRASI GAMBAR 2 === */
-#kabar-utama {
-    padding-top: 24px !important;
-    padding-bottom: 28px !important;
-    margin-bottom: 0 !important;
-}
-
-#kabar-utama .container-3col {
-    max-width: 1720px !important;
-    width: 97% !important;
-    margin: 0 auto !important;
-    /* Kolom tengah dikunci pas 1100px agar garis tepinya 100% lurus dengan kotak bawah */
-    grid-template-columns: 1fr 1100px 1fr !important;
-    gap: 20px !important;
-    align-items: stretch !important;
-}
-
-.kua-side-widget {
-    max-width: 265px !important;
-    width: 100% !important;
-    background: #ffffff !important;
-    border-radius: 14px !important;
-    border: 1px solid #cbd5e1 !important;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
-}
-
-.col-left-hijriyah {
-    justify-self: end !important;
-}
-
-.col-right-hadits {
-    justify-self: start !important;
-}
-
-/* Merapatkan isi di dalam kotak Hijriyah & Hadits agar tidak melar ke bawah */
-.kua-side-widget .kua-widget-body {
-    padding: 16px 14px !important;
-    justify-content: space-between !important;
-    gap: 10px !important;
-}
-
-.hijri-box-highlight {
-    padding: 14px 8px !important;
-    margin-bottom: 6px !important;
-}
-
-.hijri-main-date {
-    font-size: 1.4rem !important;
-}
-
-/* Memadatkan isi kotak Hadits agar posisi teks & tombol pas di tengah */
-.col-right-hadits .kua-widget-body {
-    justify-content: center !important;
-    gap: 12px !important;
-}
-
-.hadits-arab {
-    font-size: 1.38rem !important;
-    line-height: 1.85 !important;
-    margin-bottom: 8px !important;
-}
-
-.hadits-arti {
-    font-size: 0.84rem !important;
-    line-height: 1.5 !important;
-}
-/* =========================================================
-   FIX FINAL: KOTAK TENGAH, PITA TEMA HAB & GRID BAWAH
-   ========================================================= */
-
-/* 1. Bebaskan tinggi kotak tengah agar Pita Tema HAB tidak terpotong ke bawah */
-.col-center-slider,
-.col-center-slider > div,
-.kua-slider-box {
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
-}
-
-/* 2. Beri sudut membulat rapi pada gambar slider saja */
-.kua-slider-box .swiper,
-.kua-slider-box .carousel,
-.kua-slider-box > div:first-child {
-    border-radius: 14px !important;
-    overflow: hidden !important;
-}
-
-/* 3. Pisahkan Pita Tema HAB dari gambar slider di atasnya */
-div[style*="#065f46"],
-div[style*="065f46"] {
-    margin-top: 14px !important;
-    border-radius: 12px !important;
-    position: relative !important;
-    z-index: 5 !important;
-}
-
-/* 4. Hapus tarikan ke atas (margin negatif) pada kotak bawah & beri jarak yang lega */
-#kabar-utama {
-    padding-bottom: 30px !important;
-    margin-bottom: 0 !important;
-}
-
-#kabar-utama + section,
-#kabar-utama + div,
-#kabar-utama ~ section:first-of-type {
-    margin-top: 10px !important;
-    padding-top: 0 !important;
-    position: relative !important;
-    z-index: 2 !important;
-}
-
-/* 5. Samakan lebar kotak bawah agar lurus 100% dengan kotak tengah atas (panah merah) */
-#kabar-utama + section > .container,
-#kabar-utama + div > .container,
-#kabar-utama ~ section:first-of-type > .container {
-    max-width: 1180px !important; /* Samakan dengan lebar .col-center-slider */
-    width: 100% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-}
-
-/* Menyesuaikan tinggi slider tengah agar proporsional & tidak terlalu tinggi */
-.col-center-slider .kua-slider-box {
-    min-height: 295px !important;
-}
-
-/* Responsif untuk layar laptop sedang & HP */
-@media (max-width: 1550px) {
-    #kabar-utama .container-3col {
-        grid-template-columns: 245px minmax(0, 1fr) 245px !important;
-    }
-}
-
-@media (max-width: 1100px) {
-    #kabar-utama .container-3col {
-        grid-template-columns: 1fr !important;
-        max-width: 900px !important;
-    }
-    .kua-side-widget {
-        max-width: 100% !important;
-    }
-}
-
 </style>
 
 <div id="modal-aiw" onclick="tutupModalAIW(event)" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.7); z-index: 99999; align-items: center; justify-content: center; padding: 16px;">
@@ -4650,105 +4244,8 @@ function toggleCekAIW(el) {
     document.getElementById('aiw-cek-count').textContent = document.querySelectorAll('#modal-aiw input:checked').length;
   }, 10);
 }
-    <script>
-    // === SCRIPT KALENDER HIJRIYAH & HADITS KUTUBUS SITTAH ===
-    (function() {
-        // 1. Kalender Hijriyah Otomatis
-        const sekarang = new Date();
-        const opsiHijriyah = { day: 'numeric', month: 'long', year: 'numeric' };
-        const opsiMasehi = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+</script>
 
-        const hijriEl = document.getElementById('hijri-date-display');
-        const masehiEl = document.getElementById('masehi-date-display');
-
-        if (hijriEl && masehiEl) {
-            try {
-                hijriEl.textContent = new Intl.DateTimeFormat('id-ID-u-ca-islamic-umalqura', opsiHijriyah).format(sekarang);
-            } catch (e) {
-                hijriEl.textContent = "Kalender Islam";
-            }
-            masehiEl.textContent = new Intl.DateTimeFormat('id-ID', opsiMasehi).format(sekarang) + " M";
-        }
-
-           <script>
-    // === SCRIPT KALENDER HIJRIYAH & HADITS KUTUBUS SITTAH ===
-    (function() {
-        // 1. Kalender Hijriyah Otomatis
-        const sekarang = new Date();
-        const opsiHijriyah = { day: 'numeric', month: 'long', year: 'numeric' };
-        const opsiMasehi = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
-
-        const hijriEl = document.getElementById('hijri-date-display');
-        const masehiEl = document.getElementById('masehi-date-display');
-
-        if (hijriEl && masehiEl) {
-            try {
-                hijriEl.textContent = new Intl.DateTimeFormat('id-ID-u-ca-islamic-umalqura', opsiHijriyah).format(sekarang);
-            } catch (e) {
-                hijriEl.textContent = "22 Rajab 1448 H";
-            }
-            masehiEl.textContent = new Intl.DateTimeFormat('id-ID', opsiMasehi).format(sekarang) + " M";
-        }
-
-        // 2. Data Hadits Pilihan dari Kutubus Sittah (Bukhari, Muslim, Abu Dawud, Tirmidzi, Nasa'i, Ibnu Majah)
-        window.daftarHaditsSittah = [
-            {
-                arab: "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
-                arti: "\"Sebaik-baik kalian adalah yang paling baik terhadap keluarganya, dan aku adalah yang paling baik di antara kalian terhadap keluargaku.\"",
-                perawi: "HR. Tirmidzi & Ibnu Majah"
-            },
-            {
-                arab: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
-                arti: "\"Sesungguhnya setiap amal perbuatan tergantung pada niatnya, dan setiap orang akan mendapatkan sesuai dengan apa yang ia niatkan.\"",
-                perawi: "HR. Bukhari & Muslim"
-            },
-            {
-                arab: "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
-                arti: "\"Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya.\"",
-                perawi: "HR. Bukhari (dalam Tarikh) & Thabrani"
-            },
-            {
-                arab: "الدِّينُ النَّصِيحَةُ",
-                arti: "\"Agama itu adalah nasihat (ketulusan dan kebaikan).\"",
-                perawi: "HR. Muslim & Abu Dawud"
-            },
-            {
-                arab: "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
-                arti: "\"Barangsiapa menempuh jalan untuk mencari ilmu, maka Allah akan mudahkan baginya jalan menuju surga.\"",
-                perawi: "HR. Muslim, Abu Dawud & Tirmidzi"
-            },
-            {
-                arab: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
-                arti: "\"Senyummu di hadapan saudaramu adalah sedekah bagimu.\"",
-                perawi: "HR. Tirmidzi & Ibnu Hibban"
-            },
-            {
-                arab: "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا",
-                arti: "\"Permudahlah dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari.\"",
-                perawi: "HR. Bukhari, Muslim & An-Nasa'i"
-            }
-        ];
-
-        let indeksHadits = new Date().getDate() % window.daftarHaditsSittah.length;
-
-        window.gantiHaditsKutubusSittah = function() {
-            indeksHadits = (indeksHadits + 1) % window.daftarHaditsSittah.length;
-            const item = window.daftarHaditsSittah[indeksHadits];
-            document.getElementById('hadits-arab-text').textContent = item.arab;
-            document.getElementById('hadits-arti-text').textContent = item.arti;
-            document.getElementById('hadits-perawi-text').textContent = item.perawi;
-        };
-
-        // Tampilkan hadits sesuai hari saat halaman pertama kali dibuka
-        const haditsAwal = window.daftarHaditsSittah[indeksHadits];
-        if (document.getElementById('hadits-arab-text')) {
-            document.getElementById('hadits-arab-text').textContent = haditsAwal.arab;
-            document.getElementById('hadits-arti-text').textContent = haditsAwal.arti;
-            document.getElementById('hadits-perawi-text').textContent = haditsAwal.perawi;
-        }
-    })();
-    </script>
 
 </body>
 </html>
-
