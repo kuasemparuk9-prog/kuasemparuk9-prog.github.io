@@ -3849,40 +3849,45 @@ header .nav-dropdown > a,
     text-align: center;
 }
 
-/* Widget Hijriyah */
+/* Widget Hijriyah (Finishing) */
 .hijri-box-highlight {
-    background: #ecfdf5;
-    border: 1px solid #a7f3d0;
+    background: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 100%);
+    border: 1px solid #6ee7b7;
     border-radius: 12px;
-    padding: 12px 8px;
-    margin-bottom: 10px;
+    padding: 18px 10px;
+    margin-bottom: 12px;
 }
 
 .hijri-main-date {
-    font-size: 1.3rem;
+    font-size: 1.55rem;
     font-weight: 800;
     color: #065f46;
-    margin: 0 0 4px 0;
-    line-height: 1.3;
+    margin: 0 0 6px 0;
+    line-height: 1.25;
 }
 
 .hijri-masehi-sub {
-    font-size: 0.8rem;
-    color: #475569;
-    font-weight: 500;
+    font-size: 0.85rem;
+    color: #334155;
+    font-weight: 600;
 }
 
 .hijri-agenda-box {
     text-align: left;
-    margin-top: 6px;
-    font-size: 0.78rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 0.82rem;
 }
 
 .hijri-agenda-title {
     font-weight: 700;
-    color: #0f172a;
-    margin-bottom: 6px;
+    color: #065f46;
+    margin-bottom: 8px;
     display: block;
+    border-bottom: 1px dashed #cbd5e1;
+    padding-bottom: 4px;
 }
 
 .hijri-agenda-list {
@@ -3893,10 +3898,14 @@ header .nav-dropdown > a,
 }
 
 .hijri-agenda-list li {
-    margin-bottom: 5px;
-    padding-left: 12px;
+    margin-bottom: 7px;
+    padding-left: 14px;
     position: relative;
-    line-height: 1.4;
+    line-height: 1.45;
+}
+
+.hijri-agenda-list li:last-child {
+    margin-bottom: 0;
 }
 
 .hijri-agenda-list li::before {
@@ -3907,50 +3916,59 @@ header .nav-dropdown > a,
     left: 0;
 }
 
-/* Widget Hadits Kutubus Sittah */
+/* Widget Hadits Kutubus Sittah (Finishing) */
+.col-right-hadits .kua-widget-body {
+    justify-content: center;
+    gap: 14px;
+    padding: 20px 16px;
+}
+
 .hadits-arab {
     font-family: 'Amiri', 'Traditional Arabic', serif;
-    font-size: 1.2rem;
-    line-height: 1.8;
+    font-size: 1.45rem;
+    line-height: 1.95;
     direction: rtl;
     color: #0f172a;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
+    font-weight: 700;
 }
 
 .hadits-arti {
-    font-size: 0.8rem;
+    font-size: 0.86rem;
     font-style: italic;
     color: #334155;
-    line-height: 1.45;
-    margin-bottom: 10px;
+    line-height: 1.55;
+    margin-bottom: 4px;
 }
 
 .hadits-perawi {
     display: inline-block;
     background: #ecfdf5;
     color: #065f46;
-    font-size: 0.72rem;
+    font-size: 0.76rem;
     font-weight: 700;
-    padding: 3px 10px;
+    padding: 4px 12px;
     border-radius: 50px;
     border: 1px solid #a7f3d0;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .btn-next-hadits {
-    background: #065f46;
+    background: linear-gradient(135deg, #065f46, #047857);
     color: #ffffff;
     border: none;
-    padding: 7px 14px;
+    padding: 8px 16px;
     border-radius: 8px;
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.2s;
+    box-shadow: 0 2px 6px rgba(6, 95, 70, 0.25);
+    transition: transform 0.15s, background 0.2s;
 }
 
 .btn-next-hadits:hover {
     background: #047857;
+    transform: translateY(-1px);
 }
 
 /* Responsif untuk Tablet & HP */
