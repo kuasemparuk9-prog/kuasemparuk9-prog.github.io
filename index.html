@@ -4402,6 +4402,7 @@ header .nav-dropdown > a,
     <span>Hubungi KUA Semparuk</span>
   </button>
 </div>
+      
 <!-- POP-UP PERSYARATAN AIW -->
 <style>
   .aiw-tab-bar { display: flex; gap: 8px; padding: 12px 24px; background: #f0fdf4; border-bottom: 1px solid #dcfce7; overflow-x: auto; }
@@ -4418,81 +4419,93 @@ header .nav-dropdown > a,
   .badge-kondisi { background: #fef3c7; color: #92400e; }
   .badge-meterai { background: #e0e7ff; color: #1e40af; }
   
-/* === PENYELARASAN PRESISI FINAL 3 KOLOM & PITA HAB === */
-section#kabar-utama {
-  padding-bottom: 36px !important;
-  margin-bottom: 12px !important;
+/* === FINAL TUNING: PRESISI SEPERTI ILUSTRASI GAMBAR 2 === */
+#kabar-utama {
+    padding-top: 24px !important;
+    padding-bottom: 28px !important;
+    margin-bottom: 0 !important;
 }
 
-section#kabar-utama > .container-3col {
-  display: grid !important;
-  grid-template-columns: 250px minmax(0, 900px) 250px !important;
-  justify-content: center !important;
-  gap: 24px !important;
-  max-width: 1480px !important;
-  width: 96% !important;
-  margin: 0 auto 28px auto !important;
-  align-items: stretch !important; /* Menyamakan tinggi total ke-3 kolom */
+#kabar-utama .container-3col {
+    max-width: 1720px !important;
+    width: 97% !important;
+    margin: 0 auto !important;
+    /* Kolom tengah dikunci pas 1160px agar garis tepinya 100% lurus dengan kotak bawah */
+    grid-template-columns: 1fr 1160px 1fr !important;
+    gap: 20px !important;
+    align-items: stretch !important;
 }
 
-/* 1. Kolom Tengah (Slider + Pita HAB) */
-section#kabar-utama .col-center-slider {
-  width: 100% !important;
-  max-width: 100% !important;
-  height: 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: space-between !important;
-  gap: 6px !important; /* Rapat 6px antara slider berita dan pita HAB */
+.kua-side-widget {
+    max-width: 265px !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    border-radius: 14px !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
 }
 
-/* 2. Kotak Slider Utama (#kua-slider-utama) mengisi sisa ruang agar rata bawah */
-#kua-slider-utama.kua-slider-box {
-  flex: 1 1 auto !important;
-  height: auto !important;
-  min-height: 290px !important;
-  margin-bottom: 0 !important;
+.col-left-hijriyah {
+    justify-self: end !important;
 }
 
-/* 3. Menimpa inline style margin: 12px pada Pita Tema HAB */
-section#kabar-utama .col-center-slider > div:last-child {
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-  flex-shrink: 0 !important;
+.col-right-hadits {
+    justify-self: start !important;
 }
 
-/* 4. Widget Kiri (Hijriyah) & Kanan (Hadits) rata tinggi penuh */
-section#kabar-utama .kua-side-widget {
-  width: 100% !important;
-  max-width: 100% !important;
-  height: 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: space-between !important;
-  margin: 0 !important;
+/* Merapatkan isi di dalam kotak Hijriyah & Hadits agar tidak melar ke bawah */
+.kua-side-widget .kua-widget-body {
+    padding: 16px 14px !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+}
+
+.hijri-box-highlight {
+    padding: 14px 8px !important;
+    margin-bottom: 6px !important;
+}
+
+.hijri-main-date {
+    font-size: 1.4rem !important;
+}
+
+/* Memadatkan isi kotak Hadits agar posisi teks & tombol pas di tengah */
+.col-right-hadits .kua-widget-body {
+    justify-content: center !important;
+    gap: 12px !important;
+}
+
+.hadits-arab {
+    font-size: 1.38rem !important;
+    line-height: 1.85 !important;
+    margin-bottom: 8px !important;
+}
+
+.hadits-arti {
+    font-size: 0.84rem !important;
+    line-height: 1.5 !important;
+}
+
+/* Menyesuaikan tinggi slider tengah agar proporsional & tidak terlalu tinggi */
+.col-center-slider .kua-slider-box {
+    min-height: 295px !important;
+}
+
+/* Responsif untuk layar laptop sedang & HP */
+@media (max-width: 1550px) {
+    #kabar-utama .container-3col {
+        grid-template-columns: 245px minmax(0, 1fr) 245px !important;
+    }
 }
 
 @media (max-width: 1100px) {
-  section#kabar-utama > .container-3col {
-    grid-template-columns: 1fr !important;
-  }
-}
-
-/* Memastikan Widget Hijriyah & Hadits rata tinggi penuh */
-section#kabar-utama .kua-side-widget {
-  width: 100% !important;
-  max-width: 100% !important;
-  height: 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: space-between !important;
-  margin: 0 !important;
-}
-
-@media (max-width: 1100px) {
-  section#kabar-utama > .container-3col {
-    grid-template-columns: 1fr !important;
-  }
+    #kabar-utama .container-3col {
+        grid-template-columns: 1fr !important;
+        max-width: 900px !important;
+    }
+    .kua-side-widget {
+        max-width: 100% !important;
+    }
 }
 
 </style>
