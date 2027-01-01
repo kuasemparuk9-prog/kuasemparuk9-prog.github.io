@@ -2125,6 +2125,199 @@ header .nav-dropdown > a,
     left: auto !important;
     right: 0 !important;
 }
+/* === TAMPILAN 3 KOLOM DENGAN KOTAK TENGAH TERKUNCI SEJAJAR AGENDA === */
+.kua-tiga-kolom-wrapper {
+  width: 100%;
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 16px 20px 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+/* Mengunci kotak tengah agar ukuran aslinya TIDAK mengecil sama sekali */
+.kua-kolom-tengah-asli {
+  width: 100%;
+  max-width: 1140px; /* Menyamakan persis dengan lebar .container Agenda Kegiatan */
+  flex-shrink: 0;    /* Mencegah kotak tengah tertekan/mengecil oleh widget samping */
+}
+
+/* Desain Widget Kiri & Kanan (Kalender Hijriyah & Mutiara Hadits) */
+.kua-widget-samping {
+  width: 250px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.kua-widget-header {
+  background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 12px;
+  border-bottom: 3px solid #eab308;
+}
+
+.kua-widget-header h4 {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.kua-widget-header span {
+  display: block;
+  font-size: 12px;
+  color: #fde047;
+}
+
+.kua-widget-body {
+  padding: 16px 14px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Khusus Kotak Tanggal Hijriyah */
+.hijri-box-utama {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 16px 10px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.hijri-tgl-besar {
+  font-size: 21px;
+  font-weight: 800;
+  color: #065f46;
+  margin-bottom: 4px;
+}
+
+.masehi-tgl-sub {
+  font-size: 12.5px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.hijri-agenda-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 12.5px;
+  color: #334155;
+}
+
+.hijri-agenda-box strong {
+  display: block;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.hijri-agenda-box ul {
+  margin: 0;
+  padding-left: 16px;
+  line-height: 1.5;
+}
+
+.hijri-agenda-box li {
+  margin-bottom: 6px;
+}
+
+.hijri-footer-link {
+  text-align: center;
+  padding-top: 12px;
+  margin-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 12px;
+  color: #047857;
+  font-weight: 600;
+}
+
+/* Khusus Kotak Mutiara Hadits */
+.hadits-arab {
+  font-size: 19px;
+  line-height: 1.9;
+  text-align: center;
+  color: #0f172a;
+  font-weight: 700;
+  margin: 8px 0 12px 0;
+  direction: rtl;
+}
+
+.hadits-arti {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #475569;
+  font-style: italic;
+  text-align: center;
+  margin: 0 0 14px 0;
+}
+
+.hadits-perawi {
+  display: inline-block;
+  margin: 0 auto 12px auto;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+.btn-hadits-next {
+  display: block;
+  width: 100%;
+  background: #065f46;
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-hadits-next:hover {
+  background: #047857;
+}
+
+/* Responsif: Jika dibuka di Laptop kecil / Tablet / HP, kotak tengah TETAP UTUH dan widget samping turun rapi ke bawah */
+@media (max-width: 1680px) {
+  .kua-tiga-kolom-wrapper {
+    flex-wrap: wrap;
+  }
+  .kua-kolom-tengah-asli {
+    order: 1; /* Kotak tengah tetap tampil paling atas & utuh 100% */
+    max-width: 1140px;
+  }
+  .kua-widget-samping {
+    order: 2; /* Kedua widget turun berdampingan di bawah kotak tengah */
+    width: calc(50% - 10px);
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kua-widget-samping {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 
 </style>
    <!-- BAGIAN SLIDER & KABAR TERKINI (MENGGANTIKAN POSISI LAYANAN UTAMA) -->
