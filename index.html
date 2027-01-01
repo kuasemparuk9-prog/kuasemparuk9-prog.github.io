@@ -2353,7 +2353,40 @@ header .nav-dropdown > a,
         <div id="kua-slide-dots" class="kua-slide-dots"></div>
       </div>
       </div>
-    <div class="container" style="padding-top: 12px;">
+        
+       <!-- WADAH 3 KOLOM (KIRI: HIJRIYAH | TENGAH: KONTEN UTAMA | KANAN: HADITS) -->
+    <div class="kua-tiga-kolom-wrapper">
+
+      <!-- 1. WIDGET KIRI: KALENDER HIJRIYAH OTOMATIS -->
+      <aside class="kua-widget-samping">
+        <div class="kua-widget-header">
+          <h4>🌙 KALENDER HIJRIYAH</h4>
+          <span>Penanggalan Islam Hari Ini</span>
+        </div>
+        <div class="kua-widget-body">
+          <div>
+            <div class="hijri-box-utama">
+              <div id="hijri-tgl-otomatis" class="hijri-tgl-besar">Memuat...</div>
+              <div id="masehi-tgl-otomatis" class="masehi-tgl-sub">Memuat tanggal...</div>
+            </div>
+            <div class="hijri-agenda-box">
+              <strong>Agenda &amp; Hari Besar Islam:</strong>
+              <ul>
+                <li><span style="color:#065f46; font-weight:700;">Isra Mi'raj (27 Rajab):</span> 5 Jan 2027</li>
+                <li><span style="color:#065f46; font-weight:700;">Awal Sya'ban 1448 H:</span> 8 Feb 2027</li>
+                <li><span style="color:#065f46; font-weight:700;">Puasa Ayyamul Bidh:</span> Tgl 13, 14, 15 Hijriyah</li>
+              </ul>
+            </div>
+          </div>
+          <div class="hijri-footer-link">
+            📅 Kalender Hijriyah Kemenag RI
+          </div>
+        </div>
+      </aside>
+
+      <!-- 2. KOLOM TENGAH: TEMA HAB, DOKUMENTASI & BERITA (UKURAN TERKUNCI UTUH) -->
+      <div class="container kua-kolom-tengah-asli" style="padding: 0; margin: 0;">
+
     <!-- PITA TEMA RESMI HAB KE-81 KEMENAG RI -->
     <div style="margin: 12px 0 18px 0; background: linear-gradient(90deg, #065f46 0%, #047857 50%, #065f46 100%); color: #ffffff; padding: 12px 20px; border-radius: 10px; border-left: 5px solid #facc15; border-right: 5px solid #facc15; box-shadow: 0 4px 12px rgba(6, 95, 70, 0.15); text-align: center;">
       <div style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #fde047; text-transform: uppercase; margin-bottom: 4px;">
@@ -2498,6 +2531,36 @@ header .nav-dropdown > a,
 
               </div> <!-- Penutup kua-bottom-grid -->
     </div> <!-- Penutup kua-split-layout -->
+              </div> <!-- Penutup kua-bottom-grid -->
+    </div> <!-- Penutup kua-split-layout -->
+
+      </div> <!-- Penutup Kolom Tengah -->
+
+      <!-- 3. WIDGET KANAN: MUTIARA HADITS (KUTUBUS SITTAH) -->
+      <aside class="kua-widget-samping">
+        <div class="kua-widget-header">
+          <h4>📖 MUTIARA HADITS</h4>
+          <span>Kutubus Sittah (6 Kitab Induk)</span>
+        </div>
+        <div class="kua-widget-body" style="text-align: center;">
+          <div>
+            <div id="hadits-arab-teks" class="hadits-arab">
+              خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي
+            </div>
+            <p id="hadits-arti-teks" class="hadits-arti">
+              "Sebaik-baik kalian adalah yang paling baik terhadap keluarganya, dan aku adalah yang paling baik di antara kalian terhadap keluargaku."
+            </p>
+          </div>
+          <div>
+            <div id="hadits-perawi-teks" class="hadits-perawi">HR. Tirmidzi &amp; Ibnu Majah</div>
+            <button type="button" class="btn-hadits-next" onclick="gantiHaditsBerikutnya()">
+              Hadits Berikutnya &rarr;
+            </button>
+          </div>
+        </div>
+      </aside>
+
+    </div> <!-- Penutup kua-tiga-kolom-wrapper -->
   </section>
 
  <!-- AGENDA KEGIATAN -->
