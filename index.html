@@ -4485,7 +4485,27 @@ function toggleCekAIW(el) {
             masehiEl.textContent = new Intl.DateTimeFormat('id-ID', opsiMasehi).format(sekarang) + " M";
         }
 
-        // 2. Data Hadits Pilihan dari Kutubus Sittah
+           <script>
+    // === SCRIPT KALENDER HIJRIYAH & HADITS KUTUBUS SITTAH ===
+    (function() {
+        // 1. Kalender Hijriyah Otomatis
+        const sekarang = new Date();
+        const opsiHijriyah = { day: 'numeric', month: 'long', year: 'numeric' };
+        const opsiMasehi = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+
+        const hijriEl = document.getElementById('hijri-date-display');
+        const masehiEl = document.getElementById('masehi-date-display');
+
+        if (hijriEl && masehiEl) {
+            try {
+                hijriEl.textContent = new Intl.DateTimeFormat('id-ID-u-ca-islamic-umalqura', opsiHijriyah).format(sekarang);
+            } catch (e) {
+                hijriEl.textContent = "22 Rajab 1448 H";
+            }
+            masehiEl.textContent = new Intl.DateTimeFormat('id-ID', opsiMasehi).format(sekarang) + " M";
+        }
+
+        // 2. Data Hadits Pilihan dari Kutubus Sittah (Bukhari, Muslim, Abu Dawud, Tirmidzi, Nasa'i, Ibnu Majah)
         window.daftarHaditsSittah = [
             {
                 arab: "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
@@ -4543,6 +4563,7 @@ function toggleCekAIW(el) {
         }
     })();
     </script>
+
 </body>
 </html>
 
