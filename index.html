@@ -2141,45 +2141,32 @@ header .nav-dropdown > a,
 
    <!-- BAGIAN SLIDER & KABAR TERKINI (MENGGANTIKAN POSISI LAYANAN UTAMA) -->
   <section id="kabar-utama" style="padding-top: 24px;">
-    <div class="container">
-
+    <div class="container-3col">
        
-         <!-- SLIDER 5 BERITA & KEGIATAN KUA SEMPARUK -->
-      <div id="kua-slider-utama" class="kua-slider-box">
-        <div class="kua-slider-overlay">
-          <!-- Panah Kiri -->
-          <button type="button" class="kua-slide-arrow kua-prev" onclick="geserSlide(-1)">&#10094;</button>
+               <!-- KOLOM KIRI: WIDGET KALENDER HIJRIYAH -->
+        <aside class="kua-side-widget col-left-hijriyah">
+            <div class="kua-widget-head">
+                <h4>🌙 KALENDER HIJRIYAH</h4>
+                <span>Penanggalan Islam Hari Ini</span>
+            </div>
+            <div class="kua-widget-body">
+                <div>
+                    <div id="hijri-date-display" class="hijri-main-date">Memuat...</div>
+                    <div id="masehi-date-display" class="hijri-masehi-sub">-</div>
+                </div>
+                <div class="hijri-agenda-box">
+                    <span class="hijri-agenda-title">Info Ibadah &amp; Hari Besar:</span>
+                    <ul class="hijri-agenda-list">
+                        <li><strong>Puasa Ayyamul Bidh:</strong> Tanggal 13, 14, 15 setiap bulan Hijriyah</li>
+                        <li><strong>Puasa Sunnah:</strong> Setiap hari Senin &amp; Kamis</li>
+                        <li><strong>Layanan KUA:</strong> Senin–Jumat (07.30–16.00 WIB)</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
 
-          <!-- Konten Berita -->
-          <div class="kua-slider-content">
-            <span id="slide-kategori" class="kua-banner-badge">✨ Keluarga Sakinah</span>
-            <h3>
-              <a id="slide-judul-link" href="javascript:void(0)" class="kua-slide-title">
-                “Mewujudkan Keluarga Sakinah, Mawaddah, Warahmah”
-              </a>
-            </h3>
-            <div id="slide-tanggal" class="kua-slide-date">KUA Kecamatan Semparuk</div>
-            <p id="slide-ringkasan" class="kua-slide-desc">
-              Melayani masyarakat Kecamatan Semparuk dengan sepenuh hati, transparan, dan berbasis layanan digital.
-            </p>
-          </div>
-
-          <!-- Panah Kanan -->
-          <button type="button" class="kua-slide-arrow kua-next" onclick="geserSlide(1)">&#10095;</button>
-        </div>
-
-        <!-- 5 Titik Indikator Bawah -->
-        <div id="kua-slide-dots" class="kua-slide-dots"></div>
-      </div>
-    <!-- PITA TEMA RESMI HAB KE-81 KEMENAG RI -->
-    <div style="margin: 12px 0 18px 0; background: linear-gradient(90deg, #065f46 0%, #047857 50%, #065f46 100%); color: #ffffff; padding: 12px 20px; border-radius: 10px; border-left: 5px solid #facc15; border-right: 5px solid #facc15; box-shadow: 0 4px 12px rgba(6, 95, 70, 0.15); text-align: center;">
-      <div style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #fde047; text-transform: uppercase; margin-bottom: 4px;">
-        🎉 Tema Hari Amal Bakti (HAB) ke-81 Kementerian Agama RI Tahun 2027
-      </div>
-      <div style="font-size: 15px; font-weight: 600; line-height: 1.4;">
-        “Bersama dalam Harmoni, Berdampak untuk Negeri, Wujudkan Indonesia Maju”
-      </div>
-    </div>
+        <!-- KOLOM TENGAH: SLIDER BERITA UTAMA (KODE ASLI ANDA) -->
+        <div class="col-center-slider">
 
       <!-- KOLOM KANAN: KABAR TERKINI MINIMALIS (TANPA KOTAK) -->
 
@@ -3742,6 +3729,166 @@ header .nav-dropdown > a,
     .kua-slide-title { font-size: 1.35rem; }
     .kua-slider-overlay { padding: 24px 12px 44px 12px; }
   }
+/* === LAYOUT 3 KOLOM SLIDER UTAMA (HIJRIYAH - SLIDER - HADITS) === */
+#kabar-utama .container-3col {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: 270px 1fr 290px;
+    gap: 18px;
+    align-items: stretch;
+}
+
+.kua-side-widget {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.kua-widget-head {
+    background: linear-gradient(135deg, #065f46, #047857);
+    color: #ffffff;
+    padding: 12px 14px;
+    text-align: center;
+    border-bottom: 3px solid #eab308;
+}
+
+.kua-widget-head h4 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.kua-widget-head span {
+    font-size: 0.75rem;
+    color: #d1fae5;
+    display: block;
+    margin-top: 2px;
+}
+
+.kua-widget-body {
+    padding: 16px 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+/* Widget Hijriyah */
+.hijri-main-date {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #065f46;
+    margin: 6px 0 4px 0;
+    line-height: 1.3;
+}
+
+.hijri-masehi-sub {
+    font-size: 0.82rem;
+    color: #64748b;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #cbd5e1;
+}
+
+.hijri-agenda-box {
+    text-align: left;
+    margin-top: 10px;
+    font-size: 0.8rem;
+}
+
+.hijri-agenda-title {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.hijri-agenda-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #334155;
+}
+
+.hijri-agenda-list li {
+    margin-bottom: 5px;
+    padding-left: 12px;
+    position: relative;
+    line-height: 1.4;
+}
+
+.hijri-agenda-list li::before {
+    content: "•";
+    color: #059669;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Widget Hadits Kutubus Sittah */
+.hadits-arab {
+    font-family: 'Amiri', 'Traditional Arabic', serif;
+    font-size: 1.25rem;
+    line-height: 1.85;
+    direction: rtl;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.hadits-arti {
+    font-size: 0.82rem;
+    font-style: italic;
+    color: #334155;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.hadits-perawi {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #065f46;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 50px;
+    border: 1px solid #a7f3d0;
+    margin-bottom: 10px;
+}
+
+.btn-next-hadits {
+    background: #065f46;
+    color: #ffffff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-next-hadits:hover {
+    background: #047857;
+}
+
+/* Responsif untuk Tablet & HP (Otomatis susun vertikal rapi) */
+@media (max-width: 1024px) {
+    #kabar-utama .container-3col {
+        grid-template-columns: 1fr;
+        max-width: 900px;
+    }
+    /* Di layar HP: Slider tetap di paling atas, diikuti Hijriyah, lalu Hadits */
+    .col-center-slider { order: 1; }
+    .col-left-hijriyah { order: 2; }
+    .col-right-hadits { order: 3; }
+}
 
 </style>
 
