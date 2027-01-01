@@ -4488,43 +4488,62 @@ header .nav-dropdown > a,
     font-size: 0.84rem !important;
     line-height: 1.5 !important;
 }
- /* =========================================================
-   JARAK & PERATAAN 2 KOTAK TENGAH (#kabar-utama)
+/* =========================================================
+   FIX FINAL: KOTAK TENGAH, PITA TEMA HAB & GRID BAWAH
    ========================================================= */
 
-/* 1. Beri jarak tegas pada kotak hijau Tema HAB (apapun pembungkus di atasnya) */
-.col-center-slider .kua-slider-box {
-    margin-bottom: 14px !important; /* Celah pemisah antara slider & kotak hijau HAB */
-    border-radius: 14px !important;
+/* 1. Bebaskan tinggi kotak tengah agar Pita Tema HAB tidak terpotong ke bawah */
+.col-center-slider,
+.col-center-slider > div,
+.kua-slider-box {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
 }
 
-/* Tambahan pengaman jika pembungkus dalamnya berbentuk div */
-.col-center-slider > div > :last-child,
-.col-center-slider > :last-child {
+/* 2. Beri sudut membulat rapi pada gambar slider saja */
+.kua-slider-box .swiper,
+.kua-slider-box .carousel,
+.kua-slider-box > div:first-child {
+    border-radius: 14px !important;
+    overflow: hidden !important;
+}
+
+/* 3. Pisahkan Pita Tema HAB dari gambar slider di atasnya */
+div[style*="#065f46"],
+div[style*="065f46"] {
     margin-top: 14px !important;
     border-radius: 12px !important;
+    position: relative !important;
+    z-index: 5 !important;
 }
 
-/* 2. Beri sedikit ruang napas agar tidak terlalu ngepres dengan kotak bawah */
+/* 4. Hapus tarikan ke atas (margin negatif) pada kotak bawah & beri jarak yang lega */
 #kabar-utama {
-    padding-bottom: 24px !important;
-    margin-bottom: 12px !important;
+    padding-bottom: 30px !important;
+    margin-bottom: 0 !important;
 }
 
-/* 3. Jaga lebar container 2 kotak bawah tetap lurus sejajar dengan kotak tengah atas */
-#kabar-utama + section > div,
-#kabar-utama + div > div,
-.kua-bottom-grid,
-.main-content-grid {
-    max-width: 1180px !important;
+#kabar-utama + section,
+#kabar-utama + div,
+#kabar-utama ~ section:first-of-type {
+    margin-top: 10px !important;
+    padding-top: 0 !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* 5. Samakan lebar kotak bawah agar lurus 100% dengan kotak tengah atas (panah merah) */
+#kabar-utama + section > .container,
+#kabar-utama + div > .container,
+#kabar-utama ~ section:first-of-type > .container {
+    max-width: 1180px !important; /* Samakan dengan lebar .col-center-slider */
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
-    box-sizing: border-box !important;
 }
-
 
 /* Menyesuaikan tinggi slider tengah agar proporsional & tidak terlalu tinggi */
 .col-center-slider .kua-slider-box {
