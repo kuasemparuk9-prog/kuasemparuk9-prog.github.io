@@ -2526,15 +2526,11 @@ header .nav-dropdown > a,
               <a href="javascript:void(0)" onclick="bukaBerita('berita6'); return false;">Pelayanan Ikrar Syahadat &amp; Pembinaan Mualaf Semparuk</a>
             </div>
           </li>
-        </ul>
-      </aside>
+          </ul>
+        </aside>
 
-              </div> <!-- Penutup kua-bottom-grid -->
-    </div> <!-- Penutup kua-split-layout -->
-              </div> <!-- Penutup kua-bottom-grid -->
-    </div> <!-- Penutup kua-split-layout -->
-
-      </div> <!-- Penutup Kolom Tengah -->
+      </div> <!-- Penutup kua-bottom-grid -->
+    </div> <!-- Penutup Kolom Tengah (kua-kolom-tengah-asli) -->
 
       <!-- 3. WIDGET KANAN: MUTIARA HADITS (KUTUBUS SITTAH) -->
       <aside class="kua-widget-samping">
@@ -4490,6 +4486,79 @@ function toggleCekAIW(el) {
     document.getElementById('aiw-cek-count').textContent = document.querySelectorAll('#modal-aiw input:checked').length;
   }, 10);
 }
+</script>
+<script>
+  function jalankanWidgetKUA() {
+    const sekarang = new Date();
+    const opsiMasehi = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+    const teksMasehi = sekarang.toLocaleDateString('id-ID', opsiMasehi) + ' M';
+
+    let teksHijri = '';
+    try {
+      const formatHijri = new Intl.DateTimeFormat('id-TN-u-ca-islamic-umalqura', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+      });
+      teksHijri = formatHijri.format(sekarang).replace('AH', 'H').replace('H.', 'H');
+      if (!teksHijri.includes('H')) teksHijri += ' H';
+    } catch (e) {
+      teksHijri = '23 Rajab 1448 H';
+    }
+
+    const elHijri = document.getElementById('hijri-tgl-otomatis');
+    const elMasehi = document.getElementById('masehi-tgl-otomatis');
+    if (elHijri) elHijri.textContent = teksHijri;
+    if (elMasehi) elMasehi.textContent = teksMasehi;
+  }
+
+  const daftarHaditsKUA = [
+    {
+      arab: "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
+      arti: "\"Sebaik-baik kalian adalah yang paling baik terhadap keluarganya, dan aku adalah yang paling baik di antara kalian terhadap keluargaku.\"",
+      perawi: "HR. Tirmidzi & Ibnu Majah"
+    },
+    {
+      arab: "إِذَا تَزَوَّجَ الْعَبْدُ فَقَدِ اسْتَكْمَلَ نِصْفَ الدِّينِ فَلْيَتَّقِ اللَّهَ فِي النِّصْفِ الْبَاقِي",
+      arti: "\"Apabila seorang hamba menikah, maka sungguh ia telah menyempurnakan separuh agamanya; hendaklah ia bertakwa kepada Allah pada separuh sisanya.\"",
+      perawi: "HR. Baihaqi (Syu'abul Iman)"
+    },
+    {
+      arab: "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
+      arti: "\"Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya.\"",
+      perawi: "HR. Ahmad & Thabrani"
+    },
+    {
+      arab: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      arti: "\"Barangsiapa beriman kepada Allah dan hari akhir, hendaklah ia berkata yang baik atau diam.\"",
+      perawi: "HR. Bukhari & Muslim"
+    },
+    {
+      arab: "يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+      arti: "\"Permudahlah urusan manusia dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari.\"",
+      perawi: "HR. Bukhari & Muslim"
+    }
+  ];
+
+  let indeksHaditsSaatIni = new Date().getDate() % daftarHaditsKUA.length;
+
+  function tampilkanHadits(index) {
+    const item = daftarHaditsKUA[index];
+    const elArab = document.getElementById('hadits-arab-teks');
+    const elArti = document.getElementById('hadits-arti-teks');
+    const elPerawi = document.getElementById('hadits-perawi-teks');
+    if (elArab) elArab.textContent = item.arab;
+    if (elArti) elArti.textContent = item.arti;
+    if (elPerawi) elPerawi.textContent = item.perawi;
+  }
+
+  function gantiHaditsBerikutnya() {
+    indeksHaditsSaatIni = (indeksHaditsSaatIni + 1) % daftarHaditsKUA.length;
+    tampilkanHadits(indeksHaditsSaatIni);
+  }
+
+  jalankanWidgetKUA();
+  tampilkanHadits(indeksHaditsSaatIni);
 </script>
 
 
