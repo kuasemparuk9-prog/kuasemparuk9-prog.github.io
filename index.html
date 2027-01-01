@@ -4487,6 +4487,36 @@ header .nav-dropdown > a,
     font-size: 0.84rem !important;
     line-height: 1.5 !important;
 }
+ /* =========================================================
+   JARAK & PERATAAN 2 KOTAK TENGAH (#kabar-utama)
+   ========================================================= */
+
+/* 1. Pembungkus kolom tengah (menargetkan elemen tengah di dalam .container-3col) */
+#kabar-utama .container-3col > :nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 12px !important; /* Memberi jarak pemisah tipis antar 2 kotak */
+    width: 100% !important;
+    max-width: 1180px !important; /* Kunci lebar persis sama dengan lebar total 2 kotak bawah */
+    height: 100% !important;
+}
+
+/* 2. Kotak pertama (Banner/Slider Utama) mengambil sisa ruang atas */
+#kabar-utama .container-3col > :nth-child(2) > :first-child {
+    flex: 1 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+}
+
+/* 3. Kotak kedua (Banner Hijau Tema HAB) rapi di bagian bawah */
+#kabar-utama .container-3col > :nth-child(2) > :last-child {
+    margin: 0 !important;
+    width: 100% !important;
+    border-radius: 12px !important;
+} 
 
 /* Menyesuaikan tinggi slider tengah agar proporsional & tidak terlalu tinggi */
 .col-center-slider .kua-slider-box {
