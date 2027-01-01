@@ -4453,8 +4453,84 @@ function toggleCekAIW(el) {
     document.getElementById('aiw-cek-count').textContent = document.querySelectorAll('#modal-aiw input:checked').length;
   }, 10);
 }
-</script>
+    <script>
+    // === SCRIPT KALENDER HIJRIYAH & HADITS KUTUBUS SITTAH ===
+    (function() {
+        // 1. Kalender Hijriyah Otomatis
+        const sekarang = new Date();
+        const opsiHijriyah = { day: 'numeric', month: 'long', year: 'numeric' };
+        const opsiMasehi = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
 
+        const hijriEl = document.getElementById('hijri-date-display');
+        const masehiEl = document.getElementById('masehi-date-display');
 
+        if (hijriEl && masehiEl) {
+            try {
+                hijriEl.textContent = new Intl.DateTimeFormat('id-ID-u-ca-islamic-umalqura', opsiHijriyah).format(sekarang);
+            } catch (e) {
+                hijriEl.textContent = "Kalender Islam";
+            }
+            masehiEl.textContent = new Intl.DateTimeFormat('id-ID', opsiMasehi).format(sekarang) + " M";
+        }
+
+        // 2. Data Hadits Pilihan dari Kutubus Sittah
+        window.daftarHaditsSittah = [
+            {
+                arab: "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ وَأَنَا خَيْرُكُمْ لِأَهْلِي",
+                arti: "\"Sebaik-baik kalian adalah yang paling baik terhadap keluarganya, dan aku adalah yang paling baik di antara kalian terhadap keluargaku.\"",
+                perawi: "HR. Tirmidzi & Ibnu Majah"
+            },
+            {
+                arab: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+                arti: "\"Sesungguhnya setiap amal perbuatan tergantung pada niatnya, dan setiap orang akan mendapatkan sesuai dengan apa yang ia niatkan.\"",
+                perawi: "HR. Bukhari & Muslim"
+            },
+            {
+                arab: "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
+                arti: "\"Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya.\"",
+                perawi: "HR. Bukhari (dalam Tarikh) & Thabrani"
+            },
+            {
+                arab: "الدِّينُ النَّصِيحَةُ",
+                arti: "\"Agama itu adalah nasihat (ketulusan dan kebaikan).\"",
+                perawi: "HR. Muslim & Abu Dawud"
+            },
+            {
+                arab: "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+                arti: "\"Barangsiapa menempuh jalan untuk mencari ilmu, maka Allah akan mudahkan baginya jalan menuju surga.\"",
+                perawi: "HR. Muslim, Abu Dawud & Tirmidzi"
+            },
+            {
+                arab: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+                arti: "\"Senyummu di hadapan saudaramu adalah sedekah bagimu.\"",
+                perawi: "HR. Tirmidzi & Ibnu Hibban"
+            },
+            {
+                arab: "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+                arti: "\"Permudahlah dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari.\"",
+                perawi: "HR. Bukhari, Muslim & An-Nasa'i"
+            }
+        ];
+
+        let indeksHadits = new Date().getDate() % window.daftarHaditsSittah.length;
+
+        window.gantiHaditsKutubusSittah = function() {
+            indeksHadits = (indeksHadits + 1) % window.daftarHaditsSittah.length;
+            const item = window.daftarHaditsSittah[indeksHadits];
+            document.getElementById('hadits-arab-text').textContent = item.arab;
+            document.getElementById('hadits-arti-text').textContent = item.arti;
+            document.getElementById('hadits-perawi-text').textContent = item.perawi;
+        };
+
+        // Tampilkan hadits sesuai hari saat halaman pertama kali dibuka
+        const haditsAwal = window.daftarHaditsSittah[indeksHadits];
+        if (document.getElementById('hadits-arab-text')) {
+            document.getElementById('hadits-arab-text').textContent = haditsAwal.arab;
+            document.getElementById('hadits-arti-text').textContent = haditsAwal.arti;
+            document.getElementById('hadits-perawi-text').textContent = haditsAwal.perawi;
+        }
+    })();
+    </script>
 </body>
 </html>
+
