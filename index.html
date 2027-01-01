@@ -2486,10 +2486,10 @@ header .nav-dropdown > a,
           .kua-news-info a:hover {
             color: #fde047;
           }
-          /* === MEMBUAT KOTAK 1 (DOKUMENTASI) & KOTAK 2 (BERITA) LEBIH HIDUP & CERAH === */
+     /* === MEMBUAT KOTAK 1 (DOKUMENTASI) & KOTAK 2 (BERITA) LEBIH HIDUP & CERAH === */
+.kua-highlight-card,
+.kua-news-minimal,
 .kua-split-layout > div,
-.kua-split-layout > div > div:first-child,
-.kua-doc-box,
 .kua-split-layout > aside {
   background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%) !important;
   border: 1px solid #bbf7d0 !important;
@@ -2498,16 +2498,27 @@ header .nav-dropdown > a,
   box-shadow: 0 6px 18px rgba(6, 95, 70, 0.08) !important;
 }
 
-/* Memperjelas judul, subjudul & teks di dalam Kotak 1 & 2 */
-.kua-split-layout h3,
-.kua-split-layout h4 {
+/* Merapikan kotak foto utama di bagian bawah Dokumentasi KUA */
+.kua-highlight-box {
+  background: #ffffff !important;
+  border: 1px solid #dcfce7 !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+}
+
+/* Memperjelas semua judul & label di dalam Kotak Dokumentasi & Berita */
+.kua-highlight-card h3,
+.kua-news-minimal h3 {
   color: #064e3b !important;
 }
 
-.kua-split-layout span,
-.kua-split-layout p,
-.kua-split-layout small {
-  color: #334155 !important;
+.kua-highlight-card .kua-news-meta,
+#kua-auto-kategori {
+  color: #047857 !important;
+}
+
+#kua-auto-judul {
+  color: #0f172a !important;
 }
 
 /* Membuat setiap baris daftar berita di Kotak 2 tampak bersih seperti kartu */
