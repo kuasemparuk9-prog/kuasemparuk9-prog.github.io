@@ -4646,23 +4646,37 @@ function toggleCekAIW(el) {
       perawi: "HR. Bukhari & Muslim"
     },
     {
-      arab: "يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا",
-      arti: "\"Permudahlah urusan manusia dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari.\"",
-      perawi: "HR. Bukhari & Muslim"
-    }
-  ];
+    arab: "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+    arti: "\"Permudahlah urusan manusia dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari (menjauh).\"",
+    perawi: "HR. Bukhari & Muslim",
+    faidah: "Prinsip pelayanan dan dakwah Islam: bersikap ramah, menenangkan, serta mempermudah urusan sesama.",
+    status: "shahih",
+    derajat: "Derajat: Hadits Shahih (Muttafaqun 'Alaih)"
+  }
+];
 
   let indeksHaditsSaatIni = new Date().getDate() % daftarHaditsKUA.length;
 
-  function tampilkanHadits(index) {
-    const item = daftarHaditsKUA[index];
-    const elArab = document.getElementById('hadits-arab-teks');
-    const elArti = document.getElementById('hadits-arti-teks');
-    const elPerawi = document.getElementById('hadits-perawi-teks');
-    if (elArab) elArab.textContent = item.arab;
-    if (elArti) elArti.textContent = item.arti;
-    if (elPerawi) elPerawi.textContent = item.perawi;
+ function tampilkanHadits(index) {
+  const item = daftarHaditsKUA[index];
+  const elArab = document.getElementById('hadits-arab-teks');
+  const elArti = document.getElementById('hadits-arti-teks');
+  const elPerawi = document.getElementById('hadits-perawi-teks');
+  const elFaidah = document.getElementById('hadits-faidah');
+  const elDerajat = document.getElementById('hadits-derajat');
+
+  if (elArab) elArab.textContent = item.arab;
+  if (elArti) elArti.textContent = item.arti;
+  if (elPerawi) elPerawi.textContent = item.perawi;
+
+  if (elFaidah) {
+    elFaidah.innerHTML = '<strong>💡 Faidah Singkat:</strong> ' + (item.faidah || 'Kandungan hadis mulia sebagai pedoman akhlak dan ibadah sehari-hari.');
   }
+  if (elDerajat) {
+    elDerajat.textContent = item.derajat || 'Derajat: Hadits Shahih / Hasan';
+    elDerajat.className = 'hadits-derajat derajat-' + (item.status || 'shahih');
+  }
+}
 
   function gantiHaditsBerikutnya() {
     indeksHaditsSaatIni = (indeksHaditsSaatIni + 1) % daftarHaditsKUA.length;
